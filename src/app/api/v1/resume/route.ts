@@ -42,10 +42,11 @@ export async function GET() {
       category: proj.category,
       techStack: proj.stack,
       summary: {
-        problem: proj.problem,
-        solution: proj.solution,
-        result: proj.result,
+        problem: typeof proj.problem === 'string' ? proj.problem : proj.shortProblem || '',
+        solution: typeof proj.solution === 'string' ? proj.solution : proj.shortSolution || '',
+        result: typeof proj.result === 'string' ? proj.result : proj.shortResult || '',
       },
+      metrics: proj.metrics,
       url: proj.url,
     })),
     education: education.map((edu) => ({

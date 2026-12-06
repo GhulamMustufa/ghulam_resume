@@ -55,8 +55,10 @@ export default async function ProjectPage({ params }: Props) {
     },
     author: {
       '@type': 'Person',
-      name: 'Ghulam Mustafa'
-    }
+      '@id': 'https://ghulam-mustafa.com/#person',
+      name: 'Ghulam Mustafa',
+      url: 'https://ghulam-mustafa.com',
+    },
   }
 
   return (

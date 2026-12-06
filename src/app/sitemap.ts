@@ -6,11 +6,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://ghulam-mustafa.com'
 
   // Only canonical indexable 200 OK pages (excluding /scanned redirect and /qr utility)
-  const staticRoutes = ['', '/about'].map((route) => ({
+  const staticRoutes = ['', '/about', '/projects'].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
-    priority: route === '' ? 1 : 0.8,
+    priority: route === '' ? 1 : route === '/projects' ? 0.85 : 0.8,
   }))
 
   const projectRoutes = projects.map((project) => ({

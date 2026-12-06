@@ -69,7 +69,9 @@ export default async function ServicePage({ params }: Props) {
     description: service.description,
     provider: {
       '@type': 'Person',
-      name: 'Ghulam Mustafa'
+      '@id': 'https://ghulam-mustafa.com/#person',
+      name: 'Ghulam Mustafa',
+      url: 'https://ghulam-mustafa.com',
     },
     serviceType: service.title
   }

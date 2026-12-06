@@ -72,6 +72,9 @@ export const projects: Project[] = [
     slug: 'devfix',
     title: 'DevFix 🛠️',
     category: 'Autonomous AI Agent',
+    track: 'ai-systems',
+    showOnHomepage: true,
+    repoUrl: 'https://github.com/GhulamMustufa/devfix',
     problem: (
       <div className="flex flex-col gap-4">
         <p>The dreaded <i>&quot;It works on my machine&quot;</i> syndrome. When a developer clones a repository and the build fails due to missing dependencies, cryptic errors, or lockfile mismatches, they spend hours Googling stack traces.</p>
@@ -115,6 +118,9 @@ export const projects: Project[] = [
     slug: 'omnibid',
     title: 'OmniBid Intelligence Engine',
     category: 'AI Pipeline & SaaS',
+    track: 'ai-systems',
+    showOnHomepage: true,
+    repoUrl: 'https://github.com/GhulamMustufa/omnibid',
     problem: (
       <div className="flex flex-col gap-4">
         <p>Finding good freelance jobs on platforms like Upwork is exhausting. Many jobs are scams, have insulting budgets, or use legacy technologies. Applying to them wastes hours of time and real money (Connects).</p>
@@ -159,6 +165,9 @@ export const projects: Project[] = [
     slug: 'borderless-ai',
     title: 'Borderless AI Copilot',
     category: 'Full-Stack RAG Product',
+    track: 'ai-systems',
+    showOnHomepage: true,
+    repoUrl: 'https://github.com/GhulamMustufa/borderless-ai',
     problem: (
       <div className="flex flex-col gap-4">
         <p>Immigration rules are overly complex, constantly changing, and vary drastically across 70+ countries. Finding out which visas you qualify for requires hiring expensive lawyers, and most free online assessments are lead-generation scams.</p>
@@ -202,6 +211,8 @@ export const projects: Project[] = [
     slug: 'lumida-wealth',
     title: 'Lumida Wealth Investor Platform',
     category: 'AI + Fintech SaaS',
+    track: 'client',
+    showOnHomepage: true,
     problem:
       'High-net-worth investors needed reliable portfolio visibility, secure access, and faster decision support across web and mobile.',
     solution:
@@ -217,6 +228,8 @@ export const projects: Project[] = [
     slug: 'udhaar-book',
     title: 'Udhaar Book Ledger & Payment Flows',
     category: 'B2B Mobile Product',
+    track: 'client',
+    showOnHomepage: true,
     problem:
       'SMB users faced slow app startup and unstable sessions while handling daily credit and payment operations on low-bandwidth networks.',
     solution:
@@ -232,6 +245,8 @@ export const projects: Project[] = [
     slug: 'unilever-roll',
     title: "Unilever 'Roll' Retail Platform",
     category: 'Enterprise Mobile',
+    track: 'client',
+    showOnHomepage: true,
     problem:
       'Distributor ordering operations needed reliability and better UX to drive retailer engagement across Pakistan.',
     solution:
@@ -247,6 +262,8 @@ export const projects: Project[] = [
     slug: 'dastgyr',
     title: 'Dastgyr Multi-App Commerce Engine',
     category: 'Operational Commerce Infrastructure',
+    track: 'client',
+    showOnHomepage: true,
     problem:
       'High-order-volume operations needed faster APIs and stable app performance across retailer, picker, and driver experiences.',
     solution:
@@ -259,9 +276,85 @@ export const projects: Project[] = [
     image: '/projects/dastgyr.jpg',
   },
   {
+    slug: 'agentic-business-os',
+    title: 'Agentic Business OS — Deterministic Ledger',
+    category: 'Fintech Infra · Agentic OS',
+    track: 'ai-systems',
+    showOnHomepage: true,
+    repoUrl: 'https://github.com/GhulamMustufa/agentic_crm',
+    problem:
+      'Finance and operations teams waste hundreds of hours manually parsing bank statements, reconciling invoices, and catching duplicate entries — yet letting an unconstrained LLM directly mutate financial balances risks silent accounting corruption.',
+    solution:
+      'Architected a multi-tenant Agentic Business OS enforcing one hard rule: AI suggests, deterministic math decides. LLM extraction proposes invoice matches while strict double-entry code guarantees Debits always equal Credits, routing sub-95% confidence entries to a 1-click human approval inbox.',
+    result:
+      'Automated end-to-end bank reconciliation and exception triage with strict tenant isolation, immutable audit trails, and CI-verified deterministic financial invariants.',
+    shortProblem:
+      'Unconstrained LLMs cannot safely mutate accounting ledgers without risking silent balance corruption or multi-tenant leaks.',
+    shortSolution:
+      'Built a multi-tenant back-office OS pairing LLM extraction with deterministic double-entry math invariants and a <95% confidence human review queue.',
+    shortResult:
+      'Zero silent balance mutations across automated reconciliation flows, backed by immutable audit logs and CI checks.',
+    metrics: ['Debits == Credits Invariant', '<95% Confidence Gate', 'Multi-Tenant Isolation', 'Immutable Audit Trail'],
+    stack: ['TypeScript', 'Node.js', 'Double-Entry Ledger', 'Agentic Workflows', 'GitHub Actions'],
+    url: 'https://github.com/GhulamMustufa/agentic_crm',
+  },
+  {
+    slug: 'townshippulse',
+    title: 'TownshipPulse — Autonomous Ops Copilot',
+    category: 'Smart Infrastructure · AI Vision',
+    track: 'enterprise-rd',
+    showOnHomepage: false,
+    repoUrl: 'https://github.com/GhulamMustufa/townshippulse',
+    problem:
+      'Large-scale master-planned townships face 72-hour lags between resident defect reports, duplicate contractor dispatches, and flood-risk escalation across thousands of acres.',
+    solution:
+      'Engineered a 4-agent autonomous pipeline ingesting WhatsApp & Web PWA reports: multimodal Vision verifies defects, 50m Haversine clustering merges duplicates, live Open-Meteo radar escalates storm risks (>30mm/h), JKR Schedule of Rates auto-computes repair budgets, and Before/After Vision audits work before escrow release.',
+    result:
+      'Replaced 72-hour manual triage with a 4-second autonomous pipeline modeled on 9,000+ acre Malaysian township topologies at under RM 100/month infrastructure cost.',
+    metrics: ['4s Autonomous Pipeline', '50m Spatial Deduplication', 'JKR Costing Engine', 'Playwright E2E Suite'],
+    stack: ['Next.js', 'TypeScript', 'OpenAI Vision', 'Gemini Flash', 'Neon PostgreSQL', 'Open-Meteo'],
+    url: 'https://townshippulse.vercel.app',
+  },
+  {
+    slug: 'asean-poc-architect',
+    title: 'ASEAN POC-Architect — Pilot Governance Engine',
+    category: 'Enterprise GovTech · Matching Systems',
+    track: 'enterprise-rd',
+    showOnHomepage: false,
+    repoUrl: 'https://github.com/GhulamMustufa/asean-poc-architect',
+    problem:
+      'Enterprise innovation teams and regulated banks spend 4–9 months scoping vendor pilots, often discovering PDPA, BNM RMIT, or MAS TRM compliance blockers too late.',
+    solution:
+      'Built an explainable 5-dimension deterministic vendor matching and pilot-governance engine covering skills, security posture, data residency, and live Singapore ACRA registry checks — enforcing draft/review/approval state transitions, field-level provenance tags, and structured 60-day RACI PDF exports.',
+    result:
+      'Compressed months of fragmented startup vetting and compliance scoping into deterministic, audit-ready 60-day pilot blueprints backed by 28/28 passing automated tests.',
+    metrics: ['28/28 Automated Tests', '5-Dimension Deterministic Match', 'Live data.gov.sg ACRA API', 'PDPA / MAS TRM / RMIT'],
+    stack: ['Next.js 16', 'TypeScript', 'Turbopack', 'jsPDF', 'data.gov.sg ACRA API'],
+    url: 'https://github.com/GhulamMustufa/asean-poc-architect',
+  },
+  {
+    slug: 'leadiq-ai',
+    title: 'LeadIQ AI — Distributed Revenue Intelligence',
+    category: 'Distributed AI · B2B SaaS',
+    track: 'ai-systems',
+    showOnHomepage: false,
+    repoUrl: 'https://github.com/GhulamMustufa/LeadIQ-Platform',
+    problem:
+      'B2B outbound teams burn hours manually researching prospect websites and scoring account fit, while naive single-prompt scrapers hit rate limits and hallucinate capabilities.',
+    solution:
+      'Architected a Turborepo monorepo combining Next.js 14 and NestJS with Redis/BullMQ worker queues and a dual-model pipeline: gpt-4o-mini extracts structured DOM facts while DeepSeek scores strategic opportunity fit against a Stripe-backed credit ledger.',
+    result:
+      'Concurrent batch prospecting pipeline decoupling scraping, structured fact extraction, and strategic scoring with zero UI blocking and strict billing enforcement.',
+    metrics: ['Turborepo + NestJS', 'Redis + BullMQ Queues', 'Dual-Model AI Pipeline', 'Stripe Credit Ledger'],
+    stack: ['Next.js 14', 'NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Stripe'],
+    url: 'https://github.com/GhulamMustufa/LeadIQ-Platform',
+  },
+  {
     slug: 'satolearn',
     title: 'Satolearn — Bitcoin Education Platform',
     category: 'EdTech · Web3 · Blockchain',
+    track: 'client',
+    showOnHomepage: false,
     problem:
       'Blockchain engineers are in critical global shortage, yet most learning resources are passive and theory-heavy — disconnected from real development environments and impossible to act on without external tooling.',
     solution:
@@ -277,6 +370,8 @@ export const projects: Project[] = [
     slug: 'saddar',
     title: 'Saddar — B2B Wholesale Marketplace',
     category: 'B2B E-Commerce · Marketplace',
+    track: 'client',
+    showOnHomepage: false,
     problem:
       "Pakistan's retail supply chain was fragmented across opaque wholesale channels — retailers had no reliable way to verify supplier authenticity, compare prices transparently, or place bulk orders without physically visiting wholesale markets.",
     solution:

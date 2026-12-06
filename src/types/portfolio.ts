@@ -17,6 +17,9 @@ export type Project = {
   slug: string
   title: string
   category: string
+  track?: 'client' | 'ai-systems' | 'enterprise-rd'
+  showOnHomepage?: boolean
+  repoUrl?: string
   problem: React.ReactNode
   solution: React.ReactNode
   result: React.ReactNode

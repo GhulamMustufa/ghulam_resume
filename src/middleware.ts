@@ -29,6 +29,16 @@ export function middleware(request: NextRequest) {
         request: { headers: requestHeaders },
       })
     }
+    if (url.pathname === '/llms.txt') {
+      return NextResponse.rewrite(new URL('/api/agency-llms', request.url), {
+        request: { headers: requestHeaders },
+      })
+    }
+    if (url.pathname === '/llms-full.txt') {
+      return NextResponse.rewrite(new URL('/api/agency-llms?full=1', request.url), {
+        request: { headers: requestHeaders },
+      })
+    }
     if (url.pathname === '/agency' || url.pathname === '/agency/') {
       url.pathname = '/'
       return NextResponse.redirect(url, 301)

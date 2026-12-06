@@ -56,6 +56,7 @@ export function AgencyHeader() {
         <nav className="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
           <Link href="/agency#services" className="hover:text-white transition-colors">Practice Areas</Link>
           <Link href="/agency#case-studies" className="hover:text-white transition-colors">Client Work</Link>
+          <Link href="/agency#accelerators" className="hover:text-white transition-colors">AI R&amp;D</Link>
           <Link href="/agency#engagement" className="hover:text-white transition-colors">Engagement Models</Link>
           <Link href="/agency#process" className="hover:text-white transition-colors">Process</Link>
           <Link href="/agency#founder" className="hover:text-white transition-colors">Founder</Link>
@@ -107,6 +108,13 @@ export function AgencyHeader() {
                 className="px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/[0.06] hover:text-white transition-colors"
               >
                 Client Work &amp; Case Studies
+              </Link>
+              <Link
+                href="/agency#accelerators"
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/[0.06] hover:text-white transition-colors"
+              >
+                Proprietary AI Accelerators
               </Link>
               <Link
                 href="/agency#engagement"

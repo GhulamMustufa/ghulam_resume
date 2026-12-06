@@ -21,6 +21,7 @@ import {
   agencyStats, 
   agencyServices, 
   agencyCaseStudies, 
+  agencyAccelerators,
   engagementModels, 
   agencyProcess,
   agencyTechStack,
@@ -60,6 +61,7 @@ export default function AgencyHomePage() {
   const orgJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
+    '@id': 'https://agency.ghulam-mustafa.com/#organization',
     name: 'GM Labs',
     alternateName: 'GM Labs Technology Consulting',
     url: 'https://agency.ghulam-mustafa.com',
@@ -68,6 +70,7 @@ export default function AgencyHomePage() {
     description: agencyBrand.subheadline,
     founder: {
       '@type': 'Person',
+      '@id': 'https://ghulam-mustafa.com/#person',
       name: 'Ghulam Mustafa',
       jobTitle: 'Founder & Principal Systems Architect',
       url: 'https://ghulam-mustafa.com',
@@ -273,6 +276,79 @@ export default function AgencyHomePage() {
                     {tech}
                   </span>
                 ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* ─────────────────────────────────────────
+          2B. PROPRIETARY AI R&D ACCELERATORS
+      ───────────────────────────────────────── */}
+      <section id="accelerators" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
+          <div>
+            <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-emerald-400 uppercase tracking-widest mb-1">
+              PRE-BUILT ENGINEERING IP
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+              Proprietary AI R&amp;D Accelerators
+            </h2>
+          </div>
+          <p className="text-xs sm:text-sm text-slate-400 max-w-md">
+            Start on Day 1 with verified guardrails, ledger invariants, and RAG architectures—cutting AI delivery cycles in half.
+          </p>
+        </div>
+
+        <div className="grid gap-4 sm:gap-6 md:grid-cols-3">
+          {agencyAccelerators.map((acc) => (
+            <article
+              key={acc.id}
+              className="rounded-2xl sm:rounded-3xl border border-emerald-500/20 bg-gradient-to-b from-emerald-950/15 via-white/[0.02] to-transparent p-5 sm:p-6 flex flex-col justify-between hover:border-emerald-400/40 transition-colors"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <span className="text-[0.64rem] font-mono font-semibold px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+                    {acc.eyebrow}
+                  </span>
+                </div>
+                <h3 className="text-base sm:text-lg font-bold text-white tracking-tight mb-1.5">
+                  {acc.title}
+                </h3>
+                <p className="text-[0.72rem] font-mono font-semibold text-blue-400 mb-3">
+                  {acc.proofMetric}
+                </p>
+                <p className="text-xs text-slate-300 leading-relaxed mb-4">
+                  {acc.description}
+                </p>
+
+                <div className="space-y-1.5 mb-5">
+                  {acc.capabilities.map((cap) => (
+                    <div key={cap} className="flex items-start gap-2 text-xs text-slate-400">
+                      <CheckCircle2 size={12} className="text-emerald-400 shrink-0 mt-0.5" />
+                      <span>{cap}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="pt-3.5 border-t border-white/[0.06] flex items-center justify-between gap-2">
+                <a
+                  href={acc.referenceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-mono text-slate-300 hover:text-white inline-flex items-center gap-1 transition-colors"
+                >
+                  Architecture Spec
+                  <ExternalLink size={11} />
+                </a>
+                <a
+                  href="#contact"
+                  className="text-xs font-mono font-semibold text-blue-400 hover:text-blue-300 inline-flex items-center gap-1 transition-colors"
+                >
+                  Deploy
+                  <ArrowRight size={12} />
+                </a>
               </div>
             </article>
           ))}

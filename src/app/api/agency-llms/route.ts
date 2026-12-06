@@ -1,0 +1,88 @@
+import { NextResponse } from 'next/server'
+import {
+  agencyBrand,
+  agencyStats,
+  agencyServices,
+  agencyCaseStudies,
+  agencyAccelerators,
+  engagementModels,
+  agencyTechStack,
+  agencyFaqs,
+} from '@/data/agencyData'
+
+export async function GET(request: Request) {
+  const { searchParams } = new URL(request.url)
+  const isFull = searchParams.get('full') === '1'
+
+  const baseLines: string[] = [
+    `# ${agencyBrand.name} — High-Performance Software & Autonomous AI Studio`,
+    '',
+    `> ${agencyBrand.subheadline}`,
+    '',
+    '## Studio Overview',
+    `- Entity: ${agencyBrand.legalName}`,
+    `- Founder & Principal Systems Architect: ${agencyBrand.founder} (https://ghulam-mustafa.com)`,
+    `- Operational Hubs: ${agencyBrand.hubs}`,
+    `- Direct Email: ${agencyBrand.email}`,
+    `- WhatsApp (MY / PK): ${agencyBrand.whatsappMY} / ${agencyBrand.whatsappPK}`,
+    '- Zero Junior Handoffs: Principal-led system design, implementation, and production release governance.',
+    '- Security & IP Guarantees: 100% Client IP ownership upon settlement, bilateral NDA, Zero Public AI Training Guarantee, 30-day post-launch warranty.',
+    '',
+    '## Proven Production Metrics',
+    ...agencyStats.map((s) => `- **${s.value}**: ${s.label}`),
+    '',
+    '## Primary Links',
+    '- [GM Labs Storefront](https://agency.ghulam-mustafa.com)',
+    '- [Commercial Terms of Service](https://agency.ghulam-mustafa.com/terms)',
+    '- [Privacy Policy (GDPR/CCPA)](https://agency.ghulam-mustafa.com/privacy)',
+    '- [Founder Engineering Portfolio](https://ghulam-mustafa.com)',
+    '- [Full Case Studies Vault](https://ghulam-mustafa.com/projects)',
+    '- [Full Studio Specification (llms-full.txt)](https://agency.ghulam-mustafa.com/llms-full.txt)',
+    '',
+    '## Core Practice Areas',
+    ...agencyServices.map(
+      (s) => `- **${s.title}** (${s.eyebrow}): ${s.description} [Stack: ${s.technologies.join(', ')}]`,
+    ),
+    '',
+    '## Selected Client Case Studies',
+    ...agencyCaseStudies.map(
+      (cs) => `- **${cs.title}** (${cs.client} — ${cs.metric}): ${cs.outcome}`,
+    ),
+    '',
+    '## Proprietary GM Labs AI Accelerators',
+    ...agencyAccelerators.map(
+      (acc) => `- **${acc.title}** (${acc.proofMetric}): ${acc.description}`,
+    ),
+    '',
+    '## Engagement Models',
+    ...engagementModels.map(
+      (m) => `- **${m.title}** (${m.duration} · ${m.badge}): ${m.description} Best for: ${m.idealFor}`,
+    ),
+  ]
+
+  if (isFull) {
+    baseLines.push(
+      '',
+      '## Enterprise Stack',
+      ...agencyTechStack.map((t) => `- ${t.name} (${t.category})`),
+      '',
+      '## Service Deliverables Breakdown',
+      ...agencyServices.flatMap((s) => [
+        `### ${s.title}`,
+        s.description,
+        ...s.deliverables.map((d) => `- ${d}`),
+        '',
+      ]),
+      '## Commercial & Technical FAQs',
+      ...agencyFaqs.flatMap((f) => [`### ${f.question}`, f.answer, '']),
+    )
+  }
+
+  return new NextResponse(baseLines.join('\n'), {
+    status: 200,
+    headers: {
+      'Content-Type': 'text/plain; charset=utf-8',
+      'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400',
+    },
+  })
+}

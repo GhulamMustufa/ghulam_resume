@@ -247,6 +247,61 @@ export const agencyTechStack: AgencyTechItem[] = [
   { name: 'Stripe API', category: 'Payments' },
 ]
 
+export interface AgencyAccelerator {
+  id: string
+  eyebrow: string
+  title: string
+  proofMetric: string
+  description: string
+  capabilities: string[]
+  referenceUrl: string
+}
+
+export const agencyAccelerators: AgencyAccelerator[] = [
+  {
+    id: 'deterministic-ledger-os',
+    eyebrow: 'FINTECH AI ACCELERATOR',
+    title: 'Deterministic Ledger & Exception Guardrails',
+    proofMetric: 'Debits == Credits · <95% Human Gate',
+    description:
+      'Pre-built financial AI architecture where LLMs extract statements and propose matches while strict deterministic code enforces double-entry accounting invariants and multi-tenant isolation.',
+    capabilities: [
+      'Automated sub-95% confidence review queues & 1-click approvals',
+      'Immutable audit logs & strict tenant data boundaries',
+      'Zero silent balance mutations by probabilistic models',
+    ],
+    referenceUrl: 'https://ghulam-mustafa.com/projects/agentic-business-os',
+  },
+  {
+    id: 'sandboxed-verification-gates',
+    eyebrow: 'AGENTIC RELIABILITY LAB',
+    title: 'Sandboxed Verification & Anti-Hallucination Loops',
+    proofMetric: '96.4% Golden Accuracy · 80% Sandbox Recovery',
+    description:
+      'Production-hardened agent guardrails featuring pre-LLM scam/injection gates, frozen claim verification, and isolated Docker execution loops that prove fixes before deployment.',
+    capabilities: [
+      'Deterministic pre-LLM gates eliminating prompt injection attacks',
+      'Frozen-state claim verifiers stripping LLM hallucinations',
+      'Ephemeral Docker sandboxing & Model Context Protocol (MCP) tools',
+    ],
+    referenceUrl: 'https://ghulam-mustafa.com/projects/omnibid',
+  },
+  {
+    id: 'multimodal-ops-rag',
+    eyebrow: 'ENTERPRISE OPS & RAG',
+    title: 'Multimodal Ops & Compliance-Grounded RAG',
+    proofMetric: '1,454 Pathways · 28/28 Verified Tests',
+    description:
+      'Reusable blueprint combining pgvector semantic retrieval, deterministic compliance scoring (PDPA, MAS TRM, BNM RMIT), and multimodal Vision pipelines for rapid enterprise rollouts.',
+    capabilities: [
+      'Neon pgvector hybrid RAG anchored in official policy documents',
+      'Multimodal vision triage with Haversine spatial deduplication',
+      'Live corporate registry lookups & human-governed RACI exports',
+    ],
+    referenceUrl: 'https://ghulam-mustafa.com/projects/asean-poc-architect',
+  },
+]
+
 export interface AgencyFAQ {
   question: string
   answer: string

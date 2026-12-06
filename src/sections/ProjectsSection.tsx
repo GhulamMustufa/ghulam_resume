@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { track } from '@vercel/analytics/react'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import clsx from 'clsx'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -13,6 +13,7 @@ import { fadeInUp, staggerContainer } from '@/lib/motion'
 export function ProjectsSection() {
   const { theme } = useTheme()
   const isDark = theme.includes('dark')
+  const featuredProjects = projects.filter((p) => p.showOnHomepage !== false)
 
   return (
     <section id="projects" className="section-space scroll-mt-20">
@@ -32,12 +33,13 @@ export function ProjectsSection() {
             Production case studies
           </h2>
         </div>
-        <span
-          className="text-mono hidden sm:inline"
+        <Link
+          href="/projects"
+          className="text-mono hidden sm:inline-flex items-center gap-1.5 transition-colors hover:text-[var(--color-text-main)]"
           style={{ color: 'var(--color-text-muted)', fontSize: '0.65rem', letterSpacing: '0.14em' }}
         >
-          {projects.length} PROJECTS
-        </span>
+          {featuredProjects.length} FEATURED · VIEW ALL {projects.length} →
+        </Link>
       </div>
 
       {/* Projects — two-column bento on desktop */}
@@ -48,7 +50,7 @@ export function ProjectsSection() {
         viewport={{ once: true, margin: '-60px' }}
         className="grid gap-3 sm:grid-cols-2"
       >
-        {projects.map((project, index) => (
+        {featuredProjects.map((project, index) => (
           <motion.article
             key={project.title}
             variants={fadeInUp}
@@ -185,6 +187,20 @@ export function ProjectsSection() {
           </motion.article>
         ))}
       </motion.div>
+
+      {/* Vault Link Banner */}
+      <div className="mt-5 flex flex-col sm:flex-row items-center justify-between gap-3 rounded-xl px-4 py-3" style={{ background: 'var(--color-bg-subtle)', border: '1px solid var(--color-border-default)' }}>
+        <p className="text-xs sm:text-sm" style={{ color: 'var(--color-text-secondary)' }}>
+          Showing <strong style={{ color: 'var(--color-text-main)' }}>{featuredProjects.length}</strong> flagship systems. View {projects.length - featuredProjects.length} more AI R&amp;D, smart infrastructure &amp; enterprise builds in the archive.
+        </p>
+        <Link
+          href="/projects"
+          className="subtle-button shrink-0 inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold"
+        >
+          View All {projects.length} Systems
+          <ArrowRight size={13} />
+        </Link>
+      </div>
     </section>
   )
 }
