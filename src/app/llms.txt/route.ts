@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import { projects, services } from '@/data/portfolioData'
 import { seoServices } from '@/data/seoServices'
 import { agencyBrand } from '@/data/agencyData'
+import { blogPosts } from '@/data/blogPosts'
 
 export async function GET() {
   const clientProjects = projects.filter((p) => p.track === 'client')
@@ -23,10 +24,16 @@ export async function GET() {
     '## Primary Endpoints',
     '- [Personal Portfolio](https://ghulam-mustafa.com): Overview, achievements, featured case studies, and engineering experience',
     '- [GM Labs Agency Storefront](https://agency.ghulam-mustafa.com): Commercial software consulting & autonomous AI studio',
+    '- [Engineering Blog & Architecture Deep-Dives](https://ghulam-mustafa.com/blog): Technical benchmarks, deterministic AI patterns & mobile performance',
     '- [Engineering Projects Vault](https://ghulam-mustafa.com/projects): Full archive of enterprise production systems and AI R&D engines',
     '- [About Ghulam Mustafa](https://ghulam-mustafa.com/about): Career background, verified metrics, and education',
     '- [Full Context Index (llms-full.txt)](https://ghulam-mustafa.com/llms-full.txt): Complete structured Markdown profile for deep retrieval',
     '- [Machine-Readable JSON Resume](https://ghulam-mustafa.com/api/v1/resume): Live CORS-enabled JSON resume API',
+    '',
+    '## Engineering Deep-Dives & Architecture Notes',
+    ...blogPosts.map(
+      (post) => `- [${post.title}](https://ghulam-mustafa.com/blog/${post.slug}): (${post.pillar}) ${post.subtitle}`,
+    ),
     '',
     '## Enterprise Production Case Studies',
     ...clientProjects.map(

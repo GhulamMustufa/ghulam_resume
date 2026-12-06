@@ -9,6 +9,7 @@ import {
 } from '@/data/portfolioData'
 import { seoServices } from '@/data/seoServices'
 import { agencyBrand, agencyServices, agencyAccelerators, agencyFaqs } from '@/data/agencyData'
+import { blogPosts } from '@/data/blogPosts'
 import type { Project } from '@/types/portfolio'
 
 function textOf(primary: Project['problem'], fallback?: string): string {
@@ -86,6 +87,14 @@ export async function GET() {
     '',
     '## Frequently Asked Questions (GM Labs)',
     ...agencyFaqs.flatMap((f) => [`### ${f.question}`, f.answer, '']),
+    '## Engineering Architecture Blog Posts',
+    ...blogPosts.flatMap((post) => [
+      `### ${post.title} (${post.pillar})`,
+      `- URL: https://ghulam-mustafa.com/blog/${post.slug}`,
+      `- Invariant: ${post.invariant}`,
+      ...post.tldr.map((t) => `- Key Finding: ${t}`),
+      '',
+    ]),
   ]
 
   return new NextResponse(lines.join('\n'), {

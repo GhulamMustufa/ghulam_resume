@@ -9,6 +9,7 @@ import {
   agencyTechStack,
   agencyFaqs,
 } from '@/data/agencyData'
+import { blogPosts } from '@/data/blogPosts'
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url)
@@ -36,6 +37,7 @@ export async function GET(request: Request) {
     '- [Commercial Terms of Service](https://agency.ghulam-mustafa.com/terms)',
     '- [Privacy Policy (GDPR/CCPA)](https://agency.ghulam-mustafa.com/privacy)',
     '- [Founder Engineering Portfolio](https://ghulam-mustafa.com)',
+    '- [Engineering Architecture Blog](https://ghulam-mustafa.com/blog)',
     '- [Full Case Studies Vault](https://ghulam-mustafa.com/projects)',
     '- [Full Studio Specification (llms-full.txt)](https://agency.ghulam-mustafa.com/llms-full.txt)',
     '',
@@ -75,6 +77,10 @@ export async function GET(request: Request) {
       ]),
       '## Commercial & Technical FAQs',
       ...agencyFaqs.flatMap((f) => [`### ${f.question}`, f.answer, '']),
+      '## Engineering Proof & Technical Deep-Dives',
+      ...blogPosts.map(
+        (post) => `- [${post.title}](https://ghulam-mustafa.com/blog/${post.slug}): ${post.invariant}`,
+      ),
     )
   }
 

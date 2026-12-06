@@ -29,7 +29,9 @@ export function SiteHeader() {
       return
     }
 
-    const ids = navItems.map((item) => item.href.split('#')[1])
+    const ids = navItems
+      .map((item) => (item.href.includes('#') ? item.href.split('#')[1] : undefined))
+      .filter((id): id is string => Boolean(id))
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -76,8 +78,10 @@ export function SiteHeader() {
         {/* Desktop nav */}
         <nav className="hidden items-center gap-1 md:flex" aria-label="Main navigation">
           {navItems.map((item) => {
-            const sectionId = item.href.split('#')[1]
-            const isActive = activeSection === sectionId
+            const sectionId = item.href.includes('#') ? item.href.split('#')[1] : undefined
+            const isActive = sectionId
+              ? activeSection === sectionId
+              : pathname === item.href || pathname?.startsWith(`${item.href}/`)
             return (
               <Link
                 key={item.label}
@@ -170,14 +174,16 @@ export function SiteHeader() {
             >
 
               {navItems.map((item) => {
-                const sectionId = item.href.split('#')[1]
-                const isActive = activeSection === sectionId
+                const sectionId = item.href.includes('#') ? item.href.split('#')[1] : undefined
+                const isActive = sectionId
+                  ? activeSection === sectionId
+                  : pathname === item.href || pathname?.startsWith(`${item.href}/`)
                 return (
                   <Link
                     key={item.label}
                     href={item.href}
                     onClick={(e) => {
-                      if (pathname === '/') {
+                      if (pathname === '/' && sectionId) {
                         e.preventDefault()
                         setMobileOpen(false)
                         setTimeout(() => {

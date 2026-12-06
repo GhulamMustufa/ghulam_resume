@@ -20,9 +20,9 @@ export const navItems = [
   { label: 'Services', href: '/#services' },
   { label: 'Skills', href: '/#skills' },
   { label: 'Experience', href: '/#experience' },
-  { label: 'Education', href: '/#education' },
   { label: 'Testimonials', href: '/#testimonials' },
   { label: 'AI Focus', href: '/#ai-focus' },
+  { label: 'Blog', href: '/blog' },
   { label: 'Contact', href: '/#contact' },
 ]
 

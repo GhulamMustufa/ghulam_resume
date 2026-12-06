@@ -175,6 +175,15 @@ export function AgencyHeader() {
                 <span>Ghulam&apos;s Personal Portfolio</span>
                 <ExternalLink size={13} />
               </a>
+              <a
+                href="https://ghulam-mustafa.com/blog"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-3 py-2 rounded-xl text-xs font-medium text-slate-300 hover:bg-white/[0.06] hover:text-white transition-colors flex items-center justify-between"
+              >
+                <span>Engineering Architecture Blog</span>
+                <ExternalLink size={13} />
+              </a>
             </div>
           </nav>
 
