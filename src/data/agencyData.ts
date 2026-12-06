@@ -109,9 +109,9 @@ export const agencyServices: AgencyService[] = [
 
 export const agencyCaseStudies: AgencyCaseStudy[] = [
   {
-    id: 'lumida-wealth',
+    id: 'us-wealthtech-platform',
     title: 'AI-Powered Wealth Management Platform',
-    client: 'Lumida Wealth (US WealthTech)',
+    client: 'US WealthTech Platform · Led by Founder',
     category: 'Fintech · AI Intelligence · Mobile & Web',
     metric: '99.9% SLA · Zero Rollbacks',
     context:
@@ -121,9 +121,9 @@ export const agencyCaseStudies: AgencyCaseStudy[] = [
     technologies: ['React Native', 'Node.js', 'OpenAI API', 'PostgreSQL', 'OAuth2'],
   },
   {
-    id: 'udhaar-book',
+    id: 'smb-fintech-ledger',
     title: 'High-Concurrency Digital Ledger Engine',
-    client: 'Udhaar Book (Pakistan #1 Fintech)',
+    client: 'SMB Fintech Platform · 100K+ Active Users',
     category: 'SMB Fintech · Offline-First · High Volume',
     metric: '100K+ Active Users · 40% Faster Startup',
     context:
@@ -133,9 +133,9 @@ export const agencyCaseStudies: AgencyCaseStudy[] = [
     technologies: ['React Native', 'Firebase', 'Hermes', 'Flipper', 'Node.js'],
   },
   {
-    id: 'dastgyr',
+    id: 'b2b-supply-chain',
     title: 'B2B Commerce & Order Processing Infrastructure',
-    client: 'Dastgyr (B2B Supply Chain)',
+    client: 'Regional B2B Supply Chain · 10K+ Daily Orders',
     category: 'Logistics · High-Throughput APIs',
     metric: '50% API Latency Drop · 3× Volume Scaled',
     context:
@@ -145,9 +145,9 @@ export const agencyCaseStudies: AgencyCaseStudy[] = [
     technologies: ['Node.js', 'PostgreSQL', 'React Native', 'Crashlytics', 'AWS'],
   },
   {
-    id: 'unilever-roll',
+    id: 'enterprise-fmcg-retail',
     title: 'Enterprise Distributor Retail Network',
-    client: 'Unilever Pakistan',
+    client: 'Multinational FMCG B2B Network · Nationwide',
     category: 'Enterprise B2B · Nationwide Network',
     metric: '30% Engagement Growth · 99.9% Uptime',
     context:
@@ -367,7 +367,7 @@ export const agencyFaqs: AgencyFAQ[] = [
     category: 'Services',
     question: 'Can GM Labs help audit and optimize an existing slow or legacy application?',
     answer:
-      'Yes. We specialize in deep-dive performance profiling, database index optimization, and API restructuring. In past engagements (such as Lumida Wealth and Udhaar Book), we have reduced API latency by up to 50% and slashed server infrastructure costs.',
+      'Yes. We specialize in deep-dive performance profiling, database index optimization, and API restructuring. Across past enterprise fintech and B2B commerce systems led by our founder, we have reduced API latency by up to 50% and slashed mobile startup times by 40%.',
   },
   {
     category: 'Delivery & Process',

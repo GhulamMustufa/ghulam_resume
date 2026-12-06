@@ -22,7 +22,7 @@ export interface BlogPost {
   updatedAt: string
   readingTime: string
   tags: string[]
-  relatedProjectSlug: string
+  relatedProjectSlug?: string
   relatedServiceSlug: string
   invariant: string
   tldr: string[]

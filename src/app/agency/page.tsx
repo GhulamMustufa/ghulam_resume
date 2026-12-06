@@ -223,14 +223,14 @@ export default function AgencyHomePage() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
           <div>
             <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">
-              PROVEN RESULTS
+              PROVEN PRODUCTION TRACK RECORD
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-              Selected Client Case Studies
+              Enterprise Systems Led by Our Founder
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-slate-400 max-w-md">
-            Production systems engineered to handle enterprise traffic, strict SLAs, and zero rollbacks.
+            Anonymized benchmarks from mission-critical platforms architected by Ghulam Mustafa prior to and alongside GM Labs.
           </p>
         </div>
 

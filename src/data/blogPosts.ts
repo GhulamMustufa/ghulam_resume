@@ -385,30 +385,29 @@ export const blogPosts: BlogPost[] = [
     slug: 'offline-first-react-native-hermes-100k-users',
     title: 'Scaling React Native to 100K+ Users: Hermes Tuning & Offline-First Sync',
     subtitle:
-      'Production field notes on cutting mobile startup time by 40%, reducing drop-offs by 25%, and halving crash rates across 3 apps.',
+      'Reference architecture for cutting mobile startup time by 40%, reducing session drop-offs by 25%, and halving crash rates across multi-app fleets.',
     description:
-      'Practical React Native performance architecture from scaling Udhaar Book (100K+ SMBs) and Dastgyr (10K+ daily orders): Hermes engine tuning, WatermelonDB offline-first sync, Flipper profiling, and Crashlytics triage.',
+      'Production React Native performance architecture for scaling high-volume B2B ledger and logistics apps: Hermes engine tuning, WatermelonDB offline-first sync, Flipper profiling, and Crashlytics triage.',
     pillar: 'Mobile & Cloud',
     publishedAt: '2026-12-07',
     updatedAt: '2026-12-07',
     readingTime: '7 min read',
     tags: ['React Native', 'Hermes', 'Offline-First', 'WatermelonDB', 'Mobile Performance'],
-    relatedProjectSlug: 'udhaar-book',
     relatedServiceSlug: 'react-native-performance-optimization-expert',
     invariant: 'Design mobile data flows for 2G/offline reality first; fast 5G devices become effortless by default.',
     tldr: [
-      'Migrating core ledger flows to an offline-first WatermelonDB & Firebase sync layer cut user session drop-offs by 25% across low-bandwidth SMB networks.',
-      'Hermes bytecode tuning, screen-level lazy loading, FlatList virtualization, and strategic memoisation reduced app startup time by 40% for 100K+ active users.',
-      'Systematic Crashlytics telemetry and native bridge fixes lowered multi-app production crash rates from 5% down to 2%.',
+      'Migrating core ledger flows to an offline-first WatermelonDB & background sync layer cuts user session drop-offs by 25% across low-bandwidth SMB networks.',
+      'Hermes bytecode tuning, screen-level lazy loading, FlatList virtualization, and strategic memoisation reduce app startup time by 40% at 100K+ MAU scale.',
+      'Systematic Crashlytics telemetry and native bridge fixes halve multi-app production crash rates from 5% down to 2%.',
     ],
     comparisonTable: {
-      caption: 'Measured Impact Across Production Mobile Systems',
-      headers: ['Optimization Lever', 'Target Bottleneck', 'Observed Production Outcome'],
+      caption: 'Reference Optimization Matrix for High-Scale Mobile Systems',
+      headers: ['Optimization Lever', 'Target Bottleneck', 'Expected Production Outcome'],
       rows: [
-        ['Hermes + Lazy Screen Splitting', 'Cold boot JS parse & bundle bloat', '40% faster app startup (Udhaar Book)'],
-        ['WatermelonDB Offline Data Layer', 'Dropped requests on flaky 3G networks', '25% session drop-off reduction (100K+ users)'],
+        ['Hermes + Lazy Screen Splitting', 'Cold boot JS parse & bundle bloat', 'Up to 40% faster app startup'],
+        ['WatermelonDB Offline Data Layer', 'Dropped requests on flaky 3G networks', '~25% session drop-off reduction at 100K+ scale'],
         ['FlatList Virtualization + Memoisation', 'JS thread frame drops on large ledgers', 'Sub-200ms UI interaction latency'],
-        ['Crashlytics + Native Module Audits', 'Unhandled bridge exceptions on Android', 'Crash rate halved from 5% to 2% (Dastgyr)'],
+        ['Crashlytics + Native Module Audits', 'Unhandled bridge exceptions on Android', 'Crash rate reduced from 5% to 2%'],
       ],
     },
     sections: [
@@ -436,8 +435,8 @@ export const blogPosts: BlogPost[] = [
         id: 'halving-crash-rates',
         heading: 'Halving Production Crash Rates Across Multi-App Fleets',
         paragraphs: [
-          'Across three concurrent React Native applications at Dastgyr (Retailer, Warehouse Picker, and Fleet Driver processing 10K+ daily orders), most 5% crash rates came from unguarded native modules and memory pressure on mid-tier Android handsets—not JavaScript syntax bugs.',
-          'Combining structured JS error boundaries with Crashlytics stack-trace triage, strict native permission guards, and 50% faster Node.js/PostgreSQL APIs stabilized both client memory and retry storms.',
+          'Across concurrent multi-app logistics fleets (retailer, warehouse picker, and driver apps processing 10K+ daily orders), most 5% crash rates come from unguarded native modules and memory pressure on mid-tier Android handsets—not JavaScript syntax bugs.',
+          'Combining structured JS error boundaries with Crashlytics stack-trace triage, strict native permission guards, and 50% faster Node.js/PostgreSQL APIs stabilizes both client memory and retry storms.',
         ],
       },
     ],
@@ -450,7 +449,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'How much startup improvement can Hermes and bundle splitting deliver?',
         answer:
-          'In production on Udhaar Book (100K+ active users), combining Hermes tuning with lazy screen loading, FlatList virtualization, and memoisation reduced startup times by 40%.',
+          'At 100K+ active-user scale in B2B ledger applications, combining Hermes tuning with lazy screen loading, FlatList virtualization, and memoisation can reduce cold startup times by up to 40%.',
       },
     ],
   },
