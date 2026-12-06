@@ -4,10 +4,10 @@
     "domain": "dial911fordesign.com",
     "performance_score": 47,
     "metrics": {
-      "LCP": "7.0 s",
-      "FCP": "3.6 s",
-      "Speed Index": "10.6 s",
-      "Total Blocking Time": "530 ms",
+      "LCP": "7.0\u00a0s",
+      "FCP": "3.6\u00a0s",
+      "Speed Index": "10.6\u00a0s",
+      "Total Blocking Time": "530\u00a0ms",
       "Cumulative Layout Shift": "0.001"
     },
     "scraped_at": "2026-08-17 22:00:51"
@@ -17,10 +17,10 @@
     "domain": "vabulous.com",
     "performance_score": 49,
     "metrics": {
-      "LCP": "12.6 s",
-      "FCP": "4.1 s",
-      "Speed Index": "12.2 s",
-      "Total Blocking Time": "320 ms",
+      "LCP": "12.6\u00a0s",
+      "FCP": "4.1\u00a0s",
+      "Speed Index": "12.2\u00a0s",
+      "Total Blocking Time": "320\u00a0ms",
       "Cumulative Layout Shift": "0.078"
     },
     "scraped_at": "2026-08-17 22:01:38"
@@ -30,23 +30,23 @@
     "domain": "mainstreetroi.com",
     "performance_score": 37,
     "metrics": {
-      "LCP": "8.5 s",
-      "FCP": "4.4 s",
-      "Speed Index": "9.7 s",
-      "Total Blocking Time": "940 ms",
+      "LCP": "8.5\u00a0s",
+      "FCP": "4.4\u00a0s",
+      "Speed Index": "9.7\u00a0s",
+      "Total Blocking Time": "940\u00a0ms",
       "Cumulative Layout Shift": "0.016"
     },
     "scraped_at": "2026-08-17 22:02:16"
   },
   "clickmen.us": {
-    "company_name": "Clickmen™ Digital Marketing Agency",
+    "company_name": "Clickmen\u2122 Digital Marketing Agency",
     "domain": "clickmen.us",
     "performance_score": 60,
     "metrics": {
-      "LCP": "8.4 s",
-      "FCP": "3.9 s",
-      "Speed Index": "8.5 s",
-      "Total Blocking Time": "0 ms",
+      "LCP": "8.4\u00a0s",
+      "FCP": "3.9\u00a0s",
+      "Speed Index": "8.5\u00a0s",
+      "Total Blocking Time": "0\u00a0ms",
       "Cumulative Layout Shift": "0"
     },
     "scraped_at": "2026-08-17 22:02:43"
@@ -56,10 +56,10 @@
     "domain": "digital-marketing-usa.com",
     "performance_score": 60,
     "metrics": {
-      "LCP": "2.7 s",
-      "FCP": "2.7 s",
-      "Speed Index": "10.2 s",
-      "Total Blocking Time": "730 ms",
+      "LCP": "2.7\u00a0s",
+      "FCP": "2.7\u00a0s",
+      "Speed Index": "10.2\u00a0s",
+      "Total Blocking Time": "730\u00a0ms",
       "Cumulative Layout Shift": "0.137"
     },
     "scraped_at": "2026-08-17 22:04:50"
@@ -468,7 +468,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "gudsport.net": {
-    "company_name": "GÜDSPORT at ARENA ONE",
+    "company_name": "G\u00dcDSPORT at ARENA ONE",
     "domain": "gudsport.net",
     "performance_score": 38,
     "metrics": {
@@ -1222,7 +1222,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "squarecirclenewyork.com": {
-    "company_name": "Square Circle® New York",
+    "company_name": "Square Circle\u00ae New York",
     "domain": "squarecirclenewyork.com",
     "performance_score": 37,
     "metrics": {
@@ -2353,7 +2353,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "bom-nyc.com": {
-    "company_name": "bōm",
+    "company_name": "b\u014dm",
     "domain": "bom-nyc.com",
     "performance_score": 54,
     "metrics": {
@@ -2730,7 +2730,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "unclelounyc.com": {
-    "company_name": "Uncle Lou 快樂人",
+    "company_name": "Uncle Lou \u5feb\u6a02\u4eba",
     "domain": "unclelounyc.com",
     "performance_score": 53,
     "metrics": {
@@ -2756,7 +2756,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "filenyc.com": {
-    "company_name": "Filé Gumbo Bar",
+    "company_name": "Fil\u00e9 Gumbo Bar",
     "domain": "filenyc.com",
     "performance_score": 55,
     "metrics": {
@@ -3081,7 +3081,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cafecarmellini.com": {
-    "company_name": "Café Carmellini",
+    "company_name": "Caf\u00e9 Carmellini",
     "domain": "cafecarmellini.com",
     "performance_score": 61,
     "metrics": {
@@ -3510,7 +3510,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "lindustriebk.com": {
-    "company_name": "L’industrie Pizzeria - Little Italy",
+    "company_name": "L\u2019industrie Pizzeria - Little Italy",
     "domain": "lindustriebk.com",
     "performance_score": 65,
     "metrics": {
@@ -3705,7 +3705,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cesar.restaurant": {
-    "company_name": "César",
+    "company_name": "C\u00e9sar",
     "domain": "cesar.restaurant",
     "performance_score": 39,
     "metrics": {
@@ -3757,7 +3757,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "olioepiu.com": {
-    "company_name": "OLIO E PIÙ",
+    "company_name": "OLIO E PI\u00d9",
     "domain": "olioepiu.com",
     "performance_score": 59,
     "metrics": {
@@ -4173,7 +4173,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "lamoreristorante.com": {
-    "company_name": "L’Amore Restaurant",
+    "company_name": "L\u2019Amore Restaurant",
     "domain": "lamoreristorante.com",
     "performance_score": 58,
     "metrics": {
@@ -4446,7 +4446,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "joespizzanyc.com": {
-    "company_name": "Joe’s Pizza",
+    "company_name": "Joe\u2019s Pizza",
     "domain": "joespizzanyc.com",
     "performance_score": 64,
     "metrics": {
@@ -5005,7 +5005,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "anejotribeca.com": {
-    "company_name": "Añejo Tribeca",
+    "company_name": "A\u00f1ejo Tribeca",
     "domain": "anejotribeca.com",
     "performance_score": 45,
     "metrics": {
@@ -5434,7 +5434,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "labeille.nyc": {
-    "company_name": "l’abeille",
+    "company_name": "l\u2019abeille",
     "domain": "labeille.nyc",
     "performance_score": 53,
     "metrics": {
@@ -5577,7 +5577,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "bluestonelane.com": {
-    "company_name": "Bluestone Lane Tribeca Café",
+    "company_name": "Bluestone Lane Tribeca Caf\u00e9",
     "domain": "bluestonelane.com",
     "performance_score": 38,
     "metrics": {
@@ -5629,7 +5629,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "dripdrop.nyc": {
-    "company_name": "Drip Drop Café, coffee shop",
+    "company_name": "Drip Drop Caf\u00e9, coffee shop",
     "domain": "dripdrop.nyc",
     "performance_score": 48,
     "metrics": {
@@ -5642,7 +5642,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "sundaysoffcafe.com": {
-    "company_name": "Sundays Off Café",
+    "company_name": "Sundays Off Caf\u00e9",
     "domain": "sundaysoffcafe.com",
     "performance_score": 45,
     "metrics": {
@@ -5694,7 +5694,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "korecoffee.nyc": {
-    "company_name": "Koré Coffee",
+    "company_name": "Kor\u00e9 Coffee",
     "domain": "korecoffee.nyc",
     "performance_score": 56,
     "metrics": {
@@ -5915,7 +5915,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "rivercafe.com": {
-    "company_name": "The River Café",
+    "company_name": "The River Caf\u00e9",
     "domain": "rivercafe.com",
     "performance_score": 52,
     "metrics": {
@@ -6071,7 +6071,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "lecafelvnyc.com": {
-    "company_name": "Le Café Louis Vuitton NYC",
+    "company_name": "Le Caf\u00e9 Louis Vuitton NYC",
     "domain": "lecafelvnyc.com",
     "performance_score": 47,
     "metrics": {
@@ -6266,7 +6266,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "anechocoffee.com": {
-    "company_name": "Anechó Coffee",
+    "company_name": "Anech\u00f3 Coffee",
     "domain": "anechocoffee.com",
     "performance_score": 38,
     "metrics": {
@@ -6383,7 +6383,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cafeintegral.com": {
-    "company_name": "Café Integral",
+    "company_name": "Caf\u00e9 Integral",
     "domain": "cafeintegral.com",
     "performance_score": 67,
     "metrics": {
@@ -6409,7 +6409,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "pave46.com": {
-    "company_name": "Pavé",
+    "company_name": "Pav\u00e9",
     "domain": "pave46.com",
     "performance_score": 54,
     "metrics": {
@@ -6448,7 +6448,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cafegrumpy.com": {
-    "company_name": "Café Grumpy - Fashion District",
+    "company_name": "Caf\u00e9 Grumpy - Fashion District",
     "domain": "cafegrumpy.com",
     "performance_score": 51,
     "metrics": {
@@ -6591,7 +6591,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "smilespace.com": {
-    "company_name": "SmileSpace™",
+    "company_name": "SmileSpace\u2122",
     "domain": "smilespace.com",
     "performance_score": 60,
     "metrics": {
@@ -6656,7 +6656,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cafelyria.com": {
-    "company_name": "Café Lyria",
+    "company_name": "Caf\u00e9 Lyria",
     "domain": "cafelyria.com",
     "performance_score": 49,
     "metrics": {
@@ -6682,7 +6682,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "devocion.com": {
-    "company_name": "Devoción",
+    "company_name": "Devoci\u00f3n",
     "domain": "devocion.com",
     "performance_score": 42,
     "metrics": {
@@ -6734,7 +6734,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "threejewels.org": {
-    "company_name": "Three Jewels Café",
+    "company_name": "Three Jewels Caf\u00e9",
     "domain": "threejewels.org",
     "performance_score": 54,
     "metrics": {
@@ -6747,7 +6747,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "oldfashioncafenyc.com": {
-    "company_name": "Old Fashion Café",
+    "company_name": "Old Fashion Caf\u00e9",
     "domain": "oldfashioncafenyc.com",
     "performance_score": 56,
     "metrics": {
@@ -9282,7 +9282,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "saloncheriecheri.com": {
-    "company_name": "Salon Chérie Chéri",
+    "company_name": "Salon Ch\u00e9rie Ch\u00e9ri",
     "domain": "saloncheriecheri.com",
     "performance_score": 40,
     "metrics": {
@@ -9607,7 +9607,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "mghairartistic.com": {
-    "company_name": "MG Hair Artistic Salon - Manhattan (MG Hair Artistic美发沙龙)",
+    "company_name": "MG Hair Artistic Salon - Manhattan (MG Hair Artistic\u7f8e\u53d1\u6c99\u9f99)",
     "domain": "mghairartistic.com",
     "performance_score": 40,
     "metrics": {
@@ -9880,7 +9880,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "rezosalon.com": {
-    "company_name": "Rëzo Hair Salon",
+    "company_name": "R\u00ebzo Hair Salon",
     "domain": "rezosalon.com",
     "performance_score": 60,
     "metrics": {
@@ -10465,7 +10465,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "messlook.com": {
-    "company_name": "MESSLOOK 亂剪® HAIR & SPA",
+    "company_name": "MESSLOOK \u4e82\u526a\u00ae HAIR & SPA",
     "domain": "messlook.com",
     "performance_score": 40,
     "metrics": {
@@ -10621,7 +10621,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "simahairnyc.glossgenius.com": {
-    "company_name": "Sima Hair NYC – Blonde & Balayage Specialist in Chelsea",
+    "company_name": "Sima Hair NYC \u2013 Blonde & Balayage Specialist in Chelsea",
     "domain": "simahairnyc.glossgenius.com",
     "performance_score": 64,
     "metrics": {
@@ -14820,7 +14820,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "brianscorp.com": {
-    "company_name": "Brian’s Contractor Corp Roofing & Chimney Westchester NY",
+    "company_name": "Brian\u2019s Contractor Corp Roofing & Chimney Westchester NY",
     "domain": "brianscorp.com",
     "performance_score": 59,
     "metrics": {
@@ -15067,7 +15067,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "xteriorproroofsiding.com": {
-    "company_name": "Xterior PRO™ ROOFING & SIDING",
+    "company_name": "Xterior PRO\u2122 ROOFING & SIDING",
     "domain": "xteriorproroofsiding.com",
     "performance_score": 45,
     "metrics": {
@@ -15834,7 +15834,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "moesautocenters.com": {
-    "company_name": "Moe’s Auto Center",
+    "company_name": "Moe\u2019s Auto Center",
     "domain": "moesautocenters.com",
     "performance_score": 37,
     "metrics": {
@@ -17394,7 +17394,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "signatureautoworld.com": {
-    "company_name": "Signature Auto Group‎",
+    "company_name": "Signature Auto Group\u200e",
     "domain": "signatureautoworld.com",
     "performance_score": 59,
     "metrics": {
@@ -20046,7 +20046,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "eosfitness.com": {
-    "company_name": "EōS Fitness",
+    "company_name": "E\u014dS Fitness",
     "domain": "eosfitness.com",
     "performance_score": 40,
     "metrics": {
@@ -20735,7 +20735,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "republiquela.com": {
-    "company_name": "République",
+    "company_name": "R\u00e9publique",
     "domain": "republiquela.com",
     "performance_score": 68,
     "metrics": {
@@ -21437,7 +21437,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "bar-ama.com": {
-    "company_name": "le dräQ by Bar Amá & Bäco Mercat",
+    "company_name": "le dr\u00e4Q by Bar Am\u00e1 & B\u00e4co Mercat",
     "domain": "bar-ama.com",
     "performance_score": 49,
     "metrics": {
@@ -21619,7 +21619,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "etra.la": {
-    "company_name": "Ètra",
+    "company_name": "\u00c8tra",
     "domain": "etra.la",
     "performance_score": 46,
     "metrics": {
@@ -21697,7 +21697,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "aulac.com": {
-    "company_name": "Âu Lạc",
+    "company_name": "\u00c2u L\u1ea1c",
     "domain": "aulac.com",
     "performance_score": 55,
     "metrics": {
@@ -21840,7 +21840,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "casalena.la": {
-    "company_name": "Casaléna",
+    "company_name": "Casal\u00e9na",
     "domain": "casalena.la",
     "performance_score": 35,
     "metrics": {
@@ -22074,7 +22074,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "joansonthird.com": {
-    "company_name": "Joan’s on Third",
+    "company_name": "Joan\u2019s on Third",
     "domain": "joansonthird.com",
     "performance_score": 54,
     "metrics": {
@@ -22269,7 +22269,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "hotelperla.com": {
-    "company_name": "Ristorante Per L’Ora",
+    "company_name": "Ristorante Per L\u2019Ora",
     "domain": "hotelperla.com",
     "performance_score": 41,
     "metrics": {
@@ -22594,7 +22594,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "wurstkuche.com": {
-    "company_name": "Wurstküche",
+    "company_name": "Wurstk\u00fcche",
     "domain": "wurstkuche.com",
     "performance_score": 48,
     "metrics": {
@@ -22646,7 +22646,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "flemingssteakhouse.com": {
-    "company_name": "Fleming’s Prime Steakhouse & Wine Bar",
+    "company_name": "Fleming\u2019s Prime Steakhouse & Wine Bar",
     "domain": "flemingssteakhouse.com",
     "performance_score": 44,
     "metrics": {
@@ -22672,7 +22672,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "moonlarksla.com": {
-    "company_name": "Moonlark’s Dinette",
+    "company_name": "Moonlark\u2019s Dinette",
     "domain": "moonlarksla.com",
     "performance_score": 66,
     "metrics": {
@@ -22724,7 +22724,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "fogodechao.com": {
-    "company_name": "Fogo de Chão Brazilian Steakhouse",
+    "company_name": "Fogo de Ch\u00e3o Brazilian Steakhouse",
     "domain": "fogodechao.com",
     "performance_score": 67,
     "metrics": {
@@ -23036,7 +23036,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "dalianscafe.com": {
-    "company_name": "Dalian's Café",
+    "company_name": "Dalian's Caf\u00e9",
     "domain": "dalianscafe.com",
     "performance_score": 67,
     "metrics": {
@@ -23075,7 +23075,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "fleurcafe.com": {
-    "company_name": "Fleur Café",
+    "company_name": "Fleur Caf\u00e9",
     "domain": "fleurcafe.com",
     "performance_score": 38,
     "metrics": {
@@ -23114,7 +23114,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "musocoffee.com": {
-    "company_name": "mu.sō coffee",
+    "company_name": "mu.s\u014d coffee",
     "domain": "musocoffee.com",
     "performance_score": 43,
     "metrics": {
@@ -23205,7 +23205,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "blueelephantcafe.com": {
-    "company_name": "Blue Elephant Café",
+    "company_name": "Blue Elephant Caf\u00e9",
     "domain": "blueelephantcafe.com",
     "performance_score": 48,
     "metrics": {
@@ -23283,7 +23283,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "ilcaffe.la": {
-    "company_name": "ilcaffè",
+    "company_name": "ilcaff\u00e8",
     "domain": "ilcaffe.la",
     "performance_score": 44,
     "metrics": {
@@ -23361,7 +23361,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "zinccafe.com": {
-    "company_name": "Zinc Café & Bar",
+    "company_name": "Zinc Caf\u00e9 & Bar",
     "domain": "zinccafe.com",
     "performance_score": 36,
     "metrics": {
@@ -23686,7 +23686,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "garconsdecafe.square.site": {
-    "company_name": "Garçons de Café",
+    "company_name": "Gar\u00e7ons de Caf\u00e9",
     "domain": "garconsdecafe.square.site",
     "performance_score": 37,
     "metrics": {
@@ -23751,7 +23751,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cafetondo.com": {
-    "company_name": "Café Tondo",
+    "company_name": "Caf\u00e9 Tondo",
     "domain": "cafetondo.com",
     "performance_score": 63,
     "metrics": {
@@ -23777,7 +23777,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "homeboyindustries.org": {
-    "company_name": "Homegirl Café",
+    "company_name": "Homegirl Caf\u00e9",
     "domain": "homeboyindustries.org",
     "performance_score": 36,
     "metrics": {
@@ -24882,7 +24882,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cafetelegrama.com": {
-    "company_name": "Café Telegrama",
+    "company_name": "Caf\u00e9 Telegrama",
     "domain": "cafetelegrama.com",
     "performance_score": 40,
     "metrics": {
@@ -25012,7 +25012,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "atelierbytiffany.com": {
-    "company_name": "Atelier by Tiffany ✂",
+    "company_name": "Atelier by Tiffany \u2702",
     "domain": "atelierbytiffany.com",
     "performance_score": 40,
     "metrics": {
@@ -25025,7 +25025,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "sonofelicebychristine.com": {
-    "company_name": "Sono Felice by Christine ✂",
+    "company_name": "Sono Felice by Christine \u2702",
     "domain": "sonofelicebychristine.com",
     "performance_score": 51,
     "metrics": {
@@ -25038,7 +25038,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "glossglamhairspa.com": {
-    "company_name": "GLOSS & GLAM Hair Salon & Head Spa ✂",
+    "company_name": "GLOSS & GLAM Hair Salon & Head Spa \u2702",
     "domain": "glossglamhairspa.com",
     "performance_score": 68,
     "metrics": {
@@ -25051,7 +25051,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "hairroinsalon.com": {
-    "company_name": "Hairroin Salon - Hair Salon - Los Angeles - Los Feliz ✂",
+    "company_name": "Hairroin Salon - Hair Salon - Los Angeles - Los Feliz \u2702",
     "domain": "hairroinsalon.com",
     "performance_score": 65,
     "metrics": {
@@ -25103,7 +25103,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "theodorahairstudio.com": {
-    "company_name": "Theodora Hair Studio Vermont ✂",
+    "company_name": "Theodora Hair Studio Vermont \u2702",
     "domain": "theodorahairstudio.com",
     "performance_score": 51,
     "metrics": {
@@ -25129,7 +25129,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "viveorganichairsalon.com": {
-    "company_name": "Vive Organic Hair Salon ✂",
+    "company_name": "Vive Organic Hair Salon \u2702",
     "domain": "viveorganichairsalon.com",
     "performance_score": 47,
     "metrics": {
@@ -25155,7 +25155,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "maneduosalon.com": {
-    "company_name": "Mane Duo Salon ✂",
+    "company_name": "Mane Duo Salon \u2702",
     "domain": "maneduosalon.com",
     "performance_score": 52,
     "metrics": {
@@ -25168,7 +25168,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "hairbossextensions.com": {
-    "company_name": "Hair Boss Salon ✂",
+    "company_name": "Hair Boss Salon \u2702",
     "domain": "hairbossextensions.com",
     "performance_score": 50,
     "metrics": {
@@ -25220,7 +25220,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "prettythings.la": {
-    "company_name": "You Pretty Things ✂",
+    "company_name": "You Pretty Things \u2702",
     "domain": "prettythings.la",
     "performance_score": 45,
     "metrics": {
@@ -25233,7 +25233,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "thehairparloron8th.com": {
-    "company_name": "𝖳𝗁𝖾 𝖧𝖠𝖨𝖱 PARLOR on 8th",
+    "company_name": "\ud835\uddb3\ud835\uddc1\ud835\uddbe \ud835\udda7\ud835\udda0\ud835\udda8\ud835\uddb1 PARLOR on 8th",
     "domain": "thehairparloron8th.com",
     "performance_score": 42,
     "metrics": {
@@ -25259,7 +25259,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "logunova.com": {
-    "company_name": "Logunova Beauty Salon | Los Angeles ✂",
+    "company_name": "Logunova Beauty Salon | Los Angeles \u2702",
     "domain": "logunova.com",
     "performance_score": 53,
     "metrics": {
@@ -25285,7 +25285,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "thehideoutsalondtla.com": {
-    "company_name": "The Hideout Salon ✂",
+    "company_name": "The Hideout Salon \u2702",
     "domain": "thehideoutsalondtla.com",
     "performance_score": 59,
     "metrics": {
@@ -25311,7 +25311,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "oliverrosesalon.com": {
-    "company_name": "Oliver Rose Salon ✂",
+    "company_name": "Oliver Rose Salon \u2702",
     "domain": "oliverrosesalon.com",
     "performance_score": 37,
     "metrics": {
@@ -25324,7 +25324,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "kimsunyoung.com": {
-    "company_name": "KSY Kim Sun Young Hair & Beauty Salon LA ✂",
+    "company_name": "KSY Kim Sun Young Hair & Beauty Salon LA \u2702",
     "domain": "kimsunyoung.com",
     "performance_score": 50,
     "metrics": {
@@ -25389,7 +25389,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "worksofarthairsalon.com": {
-    "company_name": "Works of Art Hair Salon ✂",
+    "company_name": "Works of Art Hair Salon \u2702",
     "domain": "worksofarthairsalon.com",
     "performance_score": 63,
     "metrics": {
@@ -25415,7 +25415,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "foxtailhair.com": {
-    "company_name": "Foxtail Salon ✂",
+    "company_name": "Foxtail Salon \u2702",
     "domain": "foxtailhair.com",
     "performance_score": 40,
     "metrics": {
@@ -25493,7 +25493,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "hairbyjulianne.com": {
-    "company_name": "Hair by Julianne ✂",
+    "company_name": "Hair by Julianne \u2702",
     "domain": "hairbyjulianne.com",
     "performance_score": 46,
     "metrics": {
@@ -25519,7 +25519,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "goldongrandsalon.com": {
-    "company_name": "Gold On Grand Salon ✂",
+    "company_name": "Gold On Grand Salon \u2702",
     "domain": "goldongrandsalon.com",
     "performance_score": 43,
     "metrics": {
@@ -25532,7 +25532,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "butterflyrosa.com": {
-    "company_name": "Hair Design By Rosa ✂",
+    "company_name": "Hair Design By Rosa \u2702",
     "domain": "butterflyrosa.com",
     "performance_score": 40,
     "metrics": {
@@ -25558,7 +25558,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "services.salondabala.com": {
-    "company_name": "Salon Daba ✂",
+    "company_name": "Salon Daba \u2702",
     "domain": "services.salondabala.com",
     "performance_score": 49,
     "metrics": {
@@ -25584,7 +25584,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "establishmentla.com": {
-    "company_name": "The Establishment Salon - ✂",
+    "company_name": "The Establishment Salon - \u2702",
     "domain": "establishmentla.com",
     "performance_score": 45,
     "metrics": {
@@ -25636,7 +25636,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "salonfolklore.com": {
-    "company_name": "Folklore Salon & Barber ✂💈",
+    "company_name": "Folklore Salon & Barber \u2702\ud83d\udc88",
     "domain": "salonfolklore.com",
     "performance_score": 56,
     "metrics": {
@@ -25675,7 +25675,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "amityhair.com": {
-    "company_name": "Amity Hair ✂",
+    "company_name": "Amity Hair \u2702",
     "domain": "amityhair.com",
     "performance_score": 62,
     "metrics": {
@@ -25701,7 +25701,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "mihairlounge.com": {
-    "company_name": "MI Hair Lounge ✂",
+    "company_name": "MI Hair Lounge \u2702",
     "domain": "mihairlounge.com",
     "performance_score": 52,
     "metrics": {
@@ -25766,7 +25766,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "salondollyla.com": {
-    "company_name": "Salon Dolly ✂",
+    "company_name": "Salon Dolly \u2702",
     "domain": "salondollyla.com",
     "performance_score": 41,
     "metrics": {
@@ -25831,7 +25831,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "lakhair.com": {
-    "company_name": "LAK’ hair 라끄헤어",
+    "company_name": "LAK\u2019 hair \ub77c\ub044\ud5e4\uc5b4",
     "domain": "lakhair.com",
     "performance_score": 50,
     "metrics": {
@@ -25987,7 +25987,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "brittneymadrid.glossgenius.com": {
-    "company_name": "Madrid Hair ✂",
+    "company_name": "Madrid Hair \u2702",
     "domain": "brittneymadrid.glossgenius.com",
     "performance_score": 65,
     "metrics": {
@@ -26000,7 +26000,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "hairhausla.com": {
-    "company_name": "HAIRHAUS ✂",
+    "company_name": "HAIRHAUS \u2702",
     "domain": "hairhausla.com",
     "performance_score": 37,
     "metrics": {
@@ -26065,7 +26065,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "raffinehair.com": {
-    "company_name": "Raffiné Hair And Beauty",
+    "company_name": "Raffin\u00e9 Hair And Beauty",
     "domain": "raffinehair.com",
     "performance_score": 62,
     "metrics": {
@@ -26078,7 +26078,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "shizusbeautysalon.com": {
-    "company_name": "Shizu’s Beauty Salon",
+    "company_name": "Shizu\u2019s Beauty Salon",
     "domain": "shizusbeautysalon.com",
     "performance_score": 64,
     "metrics": {
@@ -26117,7 +26117,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "doublehairsalon.com": {
-    "company_name": "double hair salon West Los Angeles ✂",
+    "company_name": "double hair salon West Los Angeles \u2702",
     "domain": "doublehairsalon.com",
     "performance_score": 46,
     "metrics": {
@@ -26247,7 +26247,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "ilovevirgo.com": {
-    "company_name": "Virgo ✂",
+    "company_name": "Virgo \u2702",
     "domain": "ilovevirgo.com",
     "performance_score": 59,
     "metrics": {
@@ -26273,7 +26273,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "impression-hairsalon.com": {
-    "company_name": "Impression Hair Salon ✂",
+    "company_name": "Impression Hair Salon \u2702",
     "domain": "impression-hairsalon.com",
     "performance_score": 59,
     "metrics": {
@@ -26286,7 +26286,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "landrsalon.com": {
-    "company_name": "L&R Salon ✂",
+    "company_name": "L&R Salon \u2702",
     "domain": "landrsalon.com",
     "performance_score": 67,
     "metrics": {
@@ -26299,7 +26299,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "hairbynico.com": {
-    "company_name": "Hair By Nico ✂",
+    "company_name": "Hair By Nico \u2702",
     "domain": "hairbynico.com",
     "performance_score": 53,
     "metrics": {
@@ -26351,7 +26351,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "saloncassio.com": {
-    "company_name": "Salon Cassio ✂",
+    "company_name": "Salon Cassio \u2702",
     "domain": "saloncassio.com",
     "performance_score": 36,
     "metrics": {
@@ -26481,7 +26481,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "aveda.ca": {
-    "company_name": "Hair By Nelson ✂",
+    "company_name": "Hair By Nelson \u2702",
     "domain": "aveda.ca",
     "performance_score": 60,
     "metrics": {
@@ -27118,7 +27118,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "daengkispa.com": {
-    "company_name": "Daengki Spa Los Angeles - 사우나 스파",
+    "company_name": "Daengki Spa Los Angeles - \uc0ac\uc6b0\ub098 \uc2a4\ud30c",
     "domain": "daengkispa.com",
     "performance_score": 46,
     "metrics": {
@@ -27222,7 +27222,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "vendomeclinique.com": {
-    "company_name": "Vendôme Clinique & Spa",
+    "company_name": "Vend\u00f4me Clinique & Spa",
     "domain": "vendomeclinique.com",
     "performance_score": 46,
     "metrics": {
@@ -27677,7 +27677,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "elleonspamassage.com": {
-    "company_name": "El León Spa",
+    "company_name": "El Le\u00f3n Spa",
     "domain": "elleonspamassage.com",
     "performance_score": 49,
     "metrics": {
@@ -28886,7 +28886,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "thesojournshermanoaks.com": {
-    "company_name": "The Sojourn Los Angeles – Sherman Oaks",
+    "company_name": "The Sojourn Los Angeles \u2013 Sherman Oaks",
     "domain": "thesojournshermanoaks.com",
     "performance_score": 61,
     "metrics": {
@@ -29172,7 +29172,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "kodohotel.com": {
-    "company_name": "kodō hotel",
+    "company_name": "kod\u014d hotel",
     "domain": "kodohotel.com",
     "performance_score": 36,
     "metrics": {
@@ -29692,7 +29692,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "goplumberlosangeles.com": {
-    "company_name": "Golden Plumber Los Angeles🔧",
+    "company_name": "Golden Plumber Los Angeles\ud83d\udd27",
     "domain": "goplumberlosangeles.com",
     "performance_score": 41,
     "metrics": {
@@ -29705,7 +29705,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "dxplumbing.com": {
-    "company_name": "DX Plumbing and Hydro Jetting Inc🔧",
+    "company_name": "DX Plumbing and Hydro Jetting Inc\ud83d\udd27",
     "domain": "dxplumbing.com",
     "performance_score": 68,
     "metrics": {
@@ -30654,7 +30654,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "electricalgarage.com": {
-    "company_name": "Electrical G‎‎a‎‎r‎‎‎‎a‎‎g‎‎e",
+    "company_name": "Electrical G\u200e\u200ea\u200e\u200er\u200e\u200e\u200e\u200ea\u200e\u200eg\u200e\u200ee",
     "domain": "electricalgarage.com",
     "performance_score": 65,
     "metrics": {
@@ -31447,7 +31447,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "vertexroofing.store": {
-    "company_name": "Vertex Roofing Solutions–LosAngeles",
+    "company_name": "Vertex Roofing Solutions\u2013LosAngeles",
     "domain": "vertexroofing.store",
     "performance_score": 42,
     "metrics": {
@@ -31746,7 +31746,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "supermanroofingnsolar.com": {
-    "company_name": "Superman Roofing LA 엘에이 루핑.",
+    "company_name": "Superman Roofing LA \uc5d8\uc5d0\uc774 \ub8e8\ud551.",
     "domain": "supermanroofingnsolar.com",
     "performance_score": 39,
     "metrics": {
@@ -33020,7 +33020,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "christysautobodyrepair.net": {
-    "company_name": "Christy’s Auto Body Repair",
+    "company_name": "Christy\u2019s Auto Body Repair",
     "domain": "christysautobodyrepair.net",
     "performance_score": 65,
     "metrics": {
@@ -34853,7 +34853,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "livebian.com": {
-    "company_name": "BIÂN | A Luxury Private Club",
+    "company_name": "BI\u00c2N | A Luxury Private Club",
     "domain": "livebian.com",
     "performance_score": 65,
     "metrics": {
@@ -36062,7 +36062,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "projectachilles.com": {
-    "company_name": "Project Achilles - Mixed Martial Arts - BJJ - Muay Thai - Self Defense - Concealed Carry Licence - Kid BJJ - Kid Muay Thaï",
+    "company_name": "Project Achilles - Mixed Martial Arts - BJJ - Muay Thai - Self Defense - Concealed Carry Licence - Kid BJJ - Kid Muay Tha\u00ef",
     "domain": "projectachilles.com",
     "performance_score": 60,
     "metrics": {
@@ -37193,7 +37193,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "eatatolivers.com": {
-    "company_name": "Oliver’s",
+    "company_name": "Oliver\u2019s",
     "domain": "eatatolivers.com",
     "performance_score": 53,
     "metrics": {
@@ -37752,7 +37752,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "jibaritosymas.net": {
-    "company_name": "Jibaritos y Más",
+    "company_name": "Jibaritos y M\u00e1s",
     "domain": "jibaritosymas.net",
     "performance_score": 55,
     "metrics": {
@@ -37882,7 +37882,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "geneandjudes.com": {
-    "company_name": "Gene’s & Jude's",
+    "company_name": "Gene\u2019s & Jude's",
     "domain": "geneandjudes.com",
     "performance_score": 68,
     "metrics": {
@@ -38272,7 +38272,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "lenabrava.com": {
-    "company_name": "Leña Brava",
+    "company_name": "Le\u00f1a Brava",
     "domain": "lenabrava.com",
     "performance_score": 61,
     "metrics": {
@@ -38376,7 +38376,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cruzblancachi.com": {
-    "company_name": "Cruz Blanca Taquería + Brewery",
+    "company_name": "Cruz Blanca Taquer\u00eda + Brewery",
     "domain": "cruzblancachi.com",
     "performance_score": 49,
     "metrics": {
@@ -38532,7 +38532,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "chapelstreet.cafe": {
-    "company_name": "Chapel Street Café and Restaurant",
+    "company_name": "Chapel Street Caf\u00e9 and Restaurant",
     "domain": "chapelstreet.cafe",
     "performance_score": 50,
     "metrics": {
@@ -38571,7 +38571,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "tinytapp.com": {
-    "company_name": "Tiny Tapp & Café",
+    "company_name": "Tiny Tapp & Caf\u00e9",
     "domain": "tinytapp.com",
     "performance_score": 51,
     "metrics": {
@@ -38623,7 +38623,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "kapejcoffee.com": {
-    "company_name": "Kapéj Coffee Roasters",
+    "company_name": "Kap\u00e9j Coffee Roasters",
     "domain": "kapejcoffee.com",
     "performance_score": 57,
     "metrics": {
@@ -38909,7 +38909,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cafepisolino-chicago.com": {
-    "company_name": "Café Pisolino",
+    "company_name": "Caf\u00e9 Pisolino",
     "domain": "cafepisolino-chicago.com",
     "performance_score": 59,
     "metrics": {
@@ -39117,7 +39117,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "order.spoton.com": {
-    "company_name": "Café Calidá",
+    "company_name": "Caf\u00e9 Calid\u00e1",
     "domain": "order.spoton.com",
     "performance_score": 40,
     "metrics": {
@@ -39169,7 +39169,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "bruchicago.com": {
-    "company_name": "Brü Chicago",
+    "company_name": "Br\u00fc Chicago",
     "domain": "bruchicago.com",
     "performance_score": 42,
     "metrics": {
@@ -39585,7 +39585,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "capitalone.com": {
-    "company_name": "Capital One Café",
+    "company_name": "Capital One Caf\u00e9",
     "domain": "capitalone.com",
     "performance_score": 64,
     "metrics": {
@@ -39728,7 +39728,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "chinacafemenu.com": {
-    "company_name": "China Cafe 开饭",
+    "company_name": "China Cafe \u5f00\u996d",
     "domain": "chinacafemenu.com",
     "performance_score": 67,
     "metrics": {
@@ -39806,7 +39806,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "allezcafechicago.com": {
-    "company_name": "Allez Café",
+    "company_name": "Allez Caf\u00e9",
     "domain": "allezcafechicago.com",
     "performance_score": 55,
     "metrics": {
@@ -42172,7 +42172,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "nuvahaus.com": {
-    "company_name": "Nūva Haus",
+    "company_name": "N\u016bva Haus",
     "domain": "nuvahaus.com",
     "performance_score": 65,
     "metrics": {
@@ -42562,7 +42562,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "facefoundrie.com": {
-    "company_name": "FACE FOUNDRIÉ - Chicago West Loop",
+    "company_name": "FACE FOUNDRI\u00c9 - Chicago West Loop",
     "domain": "facefoundrie.com",
     "performance_score": 54,
     "metrics": {
@@ -43823,7 +43823,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "salontre.glossgenius.com": {
-    "company_name": "Salone Trè",
+    "company_name": "Salone Tr\u00e8",
     "domain": "salontre.glossgenius.com",
     "performance_score": 57,
     "metrics": {
@@ -45240,7 +45240,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "electricserviceshomellc.com": {
-    "company_name": "Chicago Electrician – Electric Services Home LLC",
+    "company_name": "Chicago Electrician \u2013 Electric Services Home LLC",
     "domain": "electricserviceshomellc.com",
     "performance_score": 45,
     "metrics": {
@@ -50726,7 +50726,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "junbykin.com": {
-    "company_name": "Jūn",
+    "company_name": "J\u016bn",
     "domain": "junbykin.com",
     "performance_score": 36,
     "metrics": {
@@ -51207,7 +51207,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "chopnblok.co": {
-    "company_name": "ChòpnBlọk",
+    "company_name": "Ch\u00f2pnBl\u1ecdk",
     "domain": "chopnblok.co",
     "performance_score": 36,
     "metrics": {
@@ -51896,7 +51896,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "tiotrompo.com": {
-    "company_name": "Tío Trompo",
+    "company_name": "T\u00edo Trompo",
     "domain": "tiotrompo.com",
     "performance_score": 50,
     "metrics": {
@@ -51935,7 +51935,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "donalenatacos.com": {
-    "company_name": "Tacos Doña Lena",
+    "company_name": "Tacos Do\u00f1a Lena",
     "domain": "donalenatacos.com",
     "performance_score": 65,
     "metrics": {
@@ -52117,7 +52117,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "elreytaqueria.com": {
-    "company_name": "El Rey Taquería",
+    "company_name": "El Rey Taquer\u00eda",
     "domain": "elreytaqueria.com",
     "performance_score": 52,
     "metrics": {
@@ -52247,7 +52247,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "kimtai.top": {
-    "company_name": "Kim Tài",
+    "company_name": "Kim T\u00e0i",
     "domain": "kimtai.top",
     "performance_score": 60,
     "metrics": {
@@ -52624,7 +52624,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "cafeforth.com": {
-    "company_name": "Café Forth",
+    "company_name": "Caf\u00e9 Forth",
     "domain": "cafeforth.com",
     "performance_score": 48,
     "metrics": {
@@ -52715,7 +52715,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "fortecoffeetx.com": {
-    "company_name": "FORTÉ COFFEE",
+    "company_name": "FORT\u00c9 COFFEE",
     "domain": "fortecoffeetx.com",
     "performance_score": 68,
     "metrics": {
@@ -52845,7 +52845,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "empirecafe.com": {
-    "company_name": "Empire Café",
+    "company_name": "Empire Caf\u00e9",
     "domain": "empirecafe.com",
     "performance_score": 50,
     "metrics": {
@@ -53001,7 +53001,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "doordash.com": {
-    "company_name": "Las Perras Café",
+    "company_name": "Las Perras Caf\u00e9",
     "domain": "doordash.com",
     "performance_score": 38,
     "metrics": {
@@ -53495,7 +53495,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "emmcafe.com": {
-    "company_name": "Êmm Cafe",
+    "company_name": "\u00camm Cafe",
     "domain": "emmcafe.com",
     "performance_score": 56,
     "metrics": {
@@ -54795,7 +54795,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "82260620.eraagent.sg": {
-    "company_name": "Mandy Ei 梁文欣 – Singapore Property Agent 新加坡房地产经纪",
+    "company_name": "Mandy Ei \u6881\u6587\u6b23 \u2013 Singapore Property Agent \u65b0\u52a0\u5761\u623f\u5730\u4ea7\u7ecf\u7eaa",
     "domain": "82260620.eraagent.sg",
     "performance_score": 54,
     "metrics": {
@@ -54834,7 +54834,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "agents.huttonsgroup.com": {
-    "company_name": "Singapore Property Agent - Sam Chin | 新加坡房地产中介",
+    "company_name": "Singapore Property Agent - Sam Chin | \u65b0\u52a0\u5761\u623f\u5730\u4ea7\u4e2d\u4ecb",
     "domain": "agents.huttonsgroup.com",
     "performance_score": 60,
     "metrics": {
@@ -55172,7 +55172,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "kelvinconsult-property.com": {
-    "company_name": "Kelvin Neo 凯尔文 Property Agent Singapore",
+    "company_name": "Kelvin Neo \u51ef\u5c14\u6587 Property Agent Singapore",
     "domain": "kelvinconsult-property.com",
     "performance_score": 51,
     "metrics": {
@@ -55419,7 +55419,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "listsothebysrealty.sg": {
-    "company_name": "List Sotheby’s International Realty, Singapore",
+    "company_name": "List Sotheby\u2019s International Realty, Singapore",
     "domain": "listsothebysrealty.sg",
     "performance_score": 55,
     "metrics": {
@@ -55497,7 +55497,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "bit.ly": {
-    "company_name": "Singapore Property Agent - Michael Chin | 新加坡房地产中介 | Top Best Rated",
+    "company_name": "Singapore Property Agent - Michael Chin | \u65b0\u52a0\u5761\u623f\u5730\u4ea7\u4e2d\u4ecb | Top Best Rated",
     "domain": "bit.ly",
     "performance_score": 35,
     "metrics": {
@@ -55887,7 +55887,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "sepe.com.sg": {
-    "company_name": "Singapore Expat Property Experts – Rent, Buy Property - SEPE",
+    "company_name": "Singapore Expat Property Experts \u2013 Rent, Buy Property - SEPE",
     "domain": "sepe.com.sg",
     "performance_score": 64,
     "metrics": {
@@ -56095,7 +56095,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "locally-visible.de": {
-    "company_name": "Locally Visible - Agentur für lokales SEO - Atlas Marketing GmbH",
+    "company_name": "Locally Visible - Agentur f\u00fcr lokales SEO - Atlas Marketing GmbH",
     "domain": "locally-visible.de",
     "performance_score": 42,
     "metrics": {
@@ -56108,7 +56108,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "berliner-digitalbuero.de": {
-    "company_name": "Berliner Digitalbüro",
+    "company_name": "Berliner Digitalb\u00fcro",
     "domain": "berliner-digitalbuero.de",
     "performance_score": 52,
     "metrics": {
@@ -56277,7 +56277,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "thisismirage.com": {
-    "company_name": "Mirage – Creative Branding Agency",
+    "company_name": "Mirage \u2013 Creative Branding Agency",
     "domain": "thisismirage.com",
     "performance_score": 61,
     "metrics": {
@@ -56303,7 +56303,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "phiture.com": {
-    "company_name": "Phiture — Mobile Growth Consultancy & Agency",
+    "company_name": "Phiture \u2014 Mobile Growth Consultancy & Agency",
     "domain": "phiture.com",
     "performance_score": 52,
     "metrics": {
@@ -56472,7 +56472,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "muxmaeuschenwild.de": {
-    "company_name": "Agentur muxmäuschenwild",
+    "company_name": "Agentur muxm\u00e4uschenwild",
     "domain": "muxmaeuschenwild.de",
     "performance_score": 40,
     "metrics": {
@@ -56602,7 +56602,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "glueckberlin.de": {
-    "company_name": "Glück Berlin Werbeagentur GmbH",
+    "company_name": "Gl\u00fcck Berlin Werbeagentur GmbH",
     "domain": "glueckberlin.de",
     "performance_score": 60,
     "metrics": {
@@ -56654,7 +56654,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "fullstoppr.com": {
-    "company_name": "Fullstop PR – PR Agentur Berlin",
+    "company_name": "Fullstop PR \u2013 PR Agentur Berlin",
     "domain": "fullstoppr.com",
     "performance_score": 64,
     "metrics": {
@@ -56706,7 +56706,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "ad-social.eu": {
-    "company_name": "Ad Social - Wachstumspartner für E-Commerce & Brands - Marketing Agentur Berlin",
+    "company_name": "Ad Social - Wachstumspartner f\u00fcr E-Commerce & Brands - Marketing Agentur Berlin",
     "domain": "ad-social.eu",
     "performance_score": 46,
     "metrics": {
@@ -57434,7 +57434,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "digitalagenten.com": {
-    "company_name": "digitalagenten GmbH - Consulting Agentur für digitales Marketing",
+    "company_name": "digitalagenten GmbH - Consulting Agentur f\u00fcr digitales Marketing",
     "domain": "digitalagenten.com",
     "performance_score": 38,
     "metrics": {
@@ -57525,7 +57525,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "inboundbuzz.de": {
-    "company_name": "inboundBUZZ - Agentur für Online Marketing",
+    "company_name": "inboundBUZZ - Agentur f\u00fcr Online Marketing",
     "domain": "inboundbuzz.de",
     "performance_score": 40,
     "metrics": {
@@ -57629,7 +57629,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "mrbhps.com": {
-    "company_name": "MarcelRichter.Berlin – Marketing, Motivation & Mind Consulting/Coaching",
+    "company_name": "MarcelRichter.Berlin \u2013 Marketing, Motivation & Mind Consulting/Coaching",
     "domain": "mrbhps.com",
     "performance_score": 38,
     "metrics": {
@@ -57642,7 +57642,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "deptagency.com": {
-    "company_name": "DEPT®",
+    "company_name": "DEPT\u00ae",
     "domain": "deptagency.com",
     "performance_score": 37,
     "metrics": {
@@ -57668,7 +57668,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "kundenfuchs.de": {
-    "company_name": "Kundenfuchs - Marketing Büro in Berlin",
+    "company_name": "Kundenfuchs - Marketing B\u00fcro in Berlin",
     "domain": "kundenfuchs.de",
     "performance_score": 66,
     "metrics": {
@@ -57681,7 +57681,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "bookedoutdentist.de": {
-    "company_name": "BookedoutDentist – Praxismarketing für Zahnärzte",
+    "company_name": "BookedoutDentist \u2013 Praxismarketing f\u00fcr Zahn\u00e4rzte",
     "domain": "bookedoutdentist.de",
     "performance_score": 48,
     "metrics": {
@@ -58201,7 +58201,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "company-boost.com": {
-    "company_name": "Company Boost | SEO- und GEO-Agentur für lokale Unternehmen",
+    "company_name": "Company Boost | SEO- und GEO-Agentur f\u00fcr lokale Unternehmen",
     "domain": "company-boost.com",
     "performance_score": 59,
     "metrics": {
@@ -58266,7 +58266,7 @@
     "scraped_at": "2026-08-25 12:38:46"
   },
   "allcodesarebeautiful.com": {
-    "company_name": "ACB. allcodesarebeautiful Webagentur • Branding & Webdesign",
+    "company_name": "ACB. allcodesarebeautiful Webagentur \u2022 Branding & Webdesign",
     "domain": "allcodesarebeautiful.com",
     "performance_score": 49,
     "metrics": {
@@ -58526,7 +58526,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "netsurit.com": {
-    "company_name": "Netsurit – NYC Managed IT Services Company",
+    "company_name": "Netsurit \u2013 NYC Managed IT Services Company",
     "domain": "netsurit.com",
     "performance_score": 53,
     "metrics": {
@@ -59345,7 +59345,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "marinovco.com": {
-    "company_name": "Marinov & Company – Management Consulting Firm",
+    "company_name": "Marinov & Company \u2013 Management Consulting Firm",
     "domain": "marinovco.com",
     "performance_score": 44,
     "metrics": {
@@ -60333,7 +60333,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "topsudioproduction.com": {
-    "company_name": "TopStudio Production N.Y- Strugë",
+    "company_name": "TopStudio Production N.Y- Strug\u00eb",
     "domain": "topsudioproduction.com",
     "performance_score": 37,
     "metrics": {
@@ -61165,7 +61165,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "washingtonsquaredentalgroup.com": {
-    "company_name": "Washington Square Dental Group, P.C.🦷",
+    "company_name": "Washington Square Dental Group, P.C.\ud83e\uddb7",
     "domain": "washingtonsquaredentalgroup.com",
     "performance_score": 49,
     "metrics": {
@@ -61828,7 +61828,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "nymillenniumdental.com": {
-    "company_name": "Millennium Dental of NY PC | Implant dentist in NYC | 뉴욕 임플란트 치과, 뉴욕 한인 치과, 교정 치과",
+    "company_name": "Millennium Dental of NY PC | Implant dentist in NYC | \ub274\uc695 \uc784\ud50c\ub780\ud2b8 \uce58\uacfc, \ub274\uc695 \ud55c\uc778 \uce58\uacfc, \uad50\uc815 \uce58\uacfc",
     "domain": "nymillenniumdental.com",
     "performance_score": 49,
     "metrics": {
@@ -63076,7 +63076,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "industrialandland.com.my": {
-    "company_name": "Property Realtor Scott Seow 房产中介，厂房中介",
+    "company_name": "Property Realtor Scott Seow \u623f\u4ea7\u4e2d\u4ecb\uff0c\u5382\u623f\u4e2d\u4ecb",
     "domain": "industrialandland.com.my",
     "performance_score": 44,
     "metrics": {
@@ -63401,7 +63401,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "wecare.properties": {
-    "company_name": "WËCÅRE Property Management",
+    "company_name": "W\u00cbC\u00c5RE Property Management",
     "domain": "wecare.properties",
     "performance_score": 45,
     "metrics": {
@@ -63622,7 +63622,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "shijieproperty.com.my": {
-    "company_name": "Shijie Property 世界地產",
+    "company_name": "Shijie Property \u4e16\u754c\u5730\u7522",
     "domain": "shijieproperty.com.my",
     "performance_score": 41,
     "metrics": {
@@ -63895,7 +63895,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "mostnyc.com": {
-    "company_name": "Most NYC Realty 뉴욕부동산",
+    "company_name": "Most NYC Realty \ub274\uc695\ubd80\ub3d9\uc0b0",
     "domain": "mostnyc.com",
     "performance_score": 52,
     "metrics": {
@@ -63908,7 +63908,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "novemre.com": {
-    "company_name": "NŌVEM Real Estate | Top 1% NYC Realtors",
+    "company_name": "N\u014cVEM Real Estate | Top 1% NYC Realtors",
     "domain": "novemre.com",
     "performance_score": 51,
     "metrics": {
@@ -64376,7 +64376,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "longislandrealestatecouple.com": {
-    "company_name": "John & Kerri Passamenti, Real Estate Agents – Realty Connect USA",
+    "company_name": "John & Kerri Passamenti, Real Estate Agents \u2013 Realty Connect USA",
     "domain": "longislandrealestatecouple.com",
     "performance_score": 66,
     "metrics": {
@@ -64597,7 +64597,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "factrealestate.com": {
-    "company_name": "Jerry Wang Real Estate Broker 紐約房產經紀仲介 Fact Real Estate",
+    "company_name": "Jerry Wang Real Estate Broker \u7d10\u7d04\u623f\u7522\u7d93\u7d00\u4ef2\u4ecb Fact Real Estate",
     "domain": "factrealestate.com",
     "performance_score": 54,
     "metrics": {
@@ -65416,7 +65416,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "muvrealestate.com": {
-    "company_name": "Müv Real Estate",
+    "company_name": "M\u00fcv Real Estate",
     "domain": "muvrealestate.com",
     "performance_score": 52,
     "metrics": {
@@ -65429,7 +65429,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "jdc.group": {
-    "company_name": "JDC Group – Julie & Chris Chesne, Chicago Realtors® | Compass",
+    "company_name": "JDC Group \u2013 Julie & Chris Chesne, Chicago Realtors\u00ae | Compass",
     "domain": "jdc.group",
     "performance_score": 54,
     "metrics": {
@@ -65650,7 +65650,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "phairhinton.com": {
-    "company_name": "Phair‑Hinton Group | Residential Real Estate Team",
+    "company_name": "Phair\u2011Hinton Group | Residential Real Estate Team",
     "domain": "phairhinton.com",
     "performance_score": 52,
     "metrics": {
@@ -65741,7 +65741,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "melissadondalski.com": {
-    "company_name": "Melissa Dondalski | Luxury Real Estate, Development & Investment – Chicago & Naples",
+    "company_name": "Melissa Dondalski | Luxury Real Estate, Development & Investment \u2013 Chicago & Naples",
     "domain": "melissadondalski.com",
     "performance_score": 66,
     "metrics": {
@@ -65767,7 +65767,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "rmluxurygroup.com": {
-    "company_name": "Rafael Murillo, RM Luxury Group — Luxury Chicago Real Estate",
+    "company_name": "Rafael Murillo, RM Luxury Group \u2014 Luxury Chicago Real Estate",
     "domain": "rmluxurygroup.com",
     "performance_score": 36,
     "metrics": {
@@ -67600,7 +67600,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "arizonahomesbythanaa.com": {
-    "company_name": "Thanaa Salloum Arizona REALTOR®",
+    "company_name": "Thanaa Salloum Arizona REALTOR\u00ae",
     "domain": "arizonahomesbythanaa.com",
     "performance_score": 55,
     "metrics": {
@@ -68432,7 +68432,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "lorrainegetz.com": {
-    "company_name": "Lorraine Getz - REALTOR® COMPASS",
+    "company_name": "Lorraine Getz - REALTOR\u00ae COMPASS",
     "domain": "lorrainegetz.com",
     "performance_score": 37,
     "metrics": {
@@ -69108,7 +69108,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "lacanada.evrealestate.com": {
-    "company_name": "Engel & Völkers La Cañada",
+    "company_name": "Engel & V\u00f6lkers La Ca\u00f1ada",
     "domain": "lacanada.evrealestate.com",
     "performance_score": 50,
     "metrics": {
@@ -69199,7 +69199,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "re38.com": {
-    "company_name": "Real Estate 38 | Zaid Hanna – San Jose Realtor",
+    "company_name": "Real Estate 38 | Zaid Hanna \u2013 San Jose Realtor",
     "domain": "re38.com",
     "performance_score": 53,
     "metrics": {
@@ -69810,7 +69810,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "foxroach.com": {
-    "company_name": "Andy Oei | Philadelphia’s Luxury Realtor",
+    "company_name": "Andy Oei | Philadelphia\u2019s Luxury Realtor",
     "domain": "foxroach.com",
     "performance_score": 48,
     "metrics": {
@@ -70005,7 +70005,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "houwzer.com": {
-    "company_name": "Houwzer | Realtors® & Title",
+    "company_name": "Houwzer | Realtors\u00ae & Title",
     "domain": "houwzer.com",
     "performance_score": 45,
     "metrics": {
@@ -70603,7 +70603,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "tamiprice.com": {
-    "company_name": "Tami Price, REALTOR®",
+    "company_name": "Tami Price, REALTOR\u00ae",
     "domain": "tamiprice.com",
     "performance_score": 61,
     "metrics": {
@@ -70616,7 +70616,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "gabrielandkristina.com": {
-    "company_name": "The Zachary Team San Antonio REALTORS®",
+    "company_name": "The Zachary Team San Antonio REALTORS\u00ae",
     "domain": "gabrielandkristina.com",
     "performance_score": 42,
     "metrics": {
@@ -70733,7 +70733,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "victorsolerrealtor.net": {
-    "company_name": "Victor Soler- San Antonio- REALTOR®",
+    "company_name": "Victor Soler- San Antonio- REALTOR\u00ae",
     "domain": "victorsolerrealtor.net",
     "performance_score": 58,
     "metrics": {
@@ -70889,7 +70889,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "justinbrickmanrealty.com": {
-    "company_name": "Justin Brickman, REALTOR® | San Antonio’s Trusted Agent",
+    "company_name": "Justin Brickman, REALTOR\u00ae | San Antonio\u2019s Trusted Agent",
     "domain": "justinbrickmanrealty.com",
     "performance_score": 59,
     "metrics": {
@@ -70993,7 +70993,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "blacklabelrealtygroup.com": {
-    "company_name": "Black Label Realty Group - Monique Slater, REALTOR®",
+    "company_name": "Black Label Realty Group - Monique Slater, REALTOR\u00ae",
     "domain": "blacklabelrealtygroup.com",
     "performance_score": 50,
     "metrics": {
@@ -71006,7 +71006,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "foresitecre.com": {
-    "company_name": "Foresite Commercial Real Estate ®",
+    "company_name": "Foresite Commercial Real Estate \u00ae",
     "domain": "foresitecre.com",
     "performance_score": 57,
     "metrics": {
@@ -72124,7 +72124,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "sandiego1percentlisting.com": {
-    "company_name": "San Diego 1 Percent Listing – Discount Realtor, Full Service",
+    "company_name": "San Diego 1 Percent Listing \u2013 Discount Realtor, Full Service",
     "domain": "sandiego1percentlisting.com",
     "performance_score": 56,
     "metrics": {
@@ -72254,7 +72254,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "dustinpitts.com": {
-    "company_name": "Dustin Pitts, REALTOR® | Dallas Real Estate Agent",
+    "company_name": "Dustin Pitts, REALTOR\u00ae | Dallas Real Estate Agent",
     "domain": "dustinpitts.com",
     "performance_score": 68,
     "metrics": {
@@ -72566,7 +72566,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "keyraford.com": {
-    "company_name": "Keyra Ford | Best REALTOR® in Dallas",
+    "company_name": "Keyra Ford | Best REALTOR\u00ae in Dallas",
     "domain": "keyraford.com",
     "performance_score": 59,
     "metrics": {
@@ -72787,7 +72787,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "divinerealtygrp.com": {
-    "company_name": "Divine Realty Group - \"HABLAMOS ESPAÑOL\"",
+    "company_name": "Divine Realty Group - \"HABLAMOS ESPA\u00d1OL\"",
     "domain": "divinerealtygrp.com",
     "performance_score": 37,
     "metrics": {
@@ -73281,7 +73281,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "aracz.com": {
-    "company_name": "Arpad Racz, REALTOR® - Best Silicon Valley, San Jose, Santa Clara, Sunnyvale, Mountain View, Cupertino, Saratoga,LosGatos",
+    "company_name": "Arpad Racz, REALTOR\u00ae - Best Silicon Valley, San Jose, Santa Clara, Sunnyvale, Mountain View, Cupertino, Saratoga,LosGatos",
     "domain": "aracz.com",
     "performance_score": 66,
     "metrics": {
@@ -73294,7 +73294,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "amarrealtor.com": {
-    "company_name": "Amar, REALTOR®",
+    "company_name": "Amar, REALTOR\u00ae",
     "domain": "amarrealtor.com",
     "performance_score": 63,
     "metrics": {
@@ -73320,7 +73320,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "sanjosehomes4sale.com": {
-    "company_name": "Joe Rodriguez, San Jose REALTOR®",
+    "company_name": "Joe Rodriguez, San Jose REALTOR\u00ae",
     "domain": "sanjosehomes4sale.com",
     "performance_score": 58,
     "metrics": {
@@ -73476,7 +73476,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "josereyes.realestate": {
-    "company_name": "Jose Reyes, REALTOR® GRI, SFR",
+    "company_name": "Jose Reyes, REALTOR\u00ae GRI, SFR",
     "domain": "josereyes.realestate",
     "performance_score": 62,
     "metrics": {
@@ -73502,7 +73502,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "kevinjacobre.com": {
-    "company_name": "Kevin Jacob - Realtor®, Builder in the Bay Area, San Jose",
+    "company_name": "Kevin Jacob - Realtor\u00ae, Builder in the Bay Area, San Jose",
     "domain": "kevinjacobre.com",
     "performance_score": 55,
     "metrics": {
@@ -73840,7 +73840,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "samitre.com": {
-    "company_name": "Laurie Diep, REALTOR®",
+    "company_name": "Laurie Diep, REALTOR\u00ae",
     "domain": "samitre.com",
     "performance_score": 37,
     "metrics": {
@@ -74282,7 +74282,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "zillow.com": {
-    "company_name": "Team Schuler | Bay Area Real Estate Agents & REALTORS® – SF, Alameda, Silicon Valley | Compass",
+    "company_name": "Team Schuler | Bay Area Real Estate Agents & REALTORS\u00ae \u2013 SF, Alameda, Silicon Valley | Compass",
     "domain": "zillow.com",
     "performance_score": 49,
     "metrics": {
@@ -74529,7 +74529,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "strub.com": {
-    "company_name": "STRÜB Residential Group",
+    "company_name": "STR\u00dcB Residential Group",
     "domain": "strub.com",
     "performance_score": 55,
     "metrics": {
@@ -74906,7 +74906,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "kimsekyu.com": {
-    "company_name": "어스틴 한인 부동산:김세규 부동산 (Austin Grace Realty LLC) 텍사스 오스틴",
+    "company_name": "\uc5b4\uc2a4\ud2f4 \ud55c\uc778 \ubd80\ub3d9\uc0b0:\uae40\uc138\uaddc \ubd80\ub3d9\uc0b0 (Austin Grace Realty LLC) \ud14d\uc0ac\uc2a4 \uc624\uc2a4\ud2f4",
     "domain": "kimsekyu.com",
     "performance_score": 44,
     "metrics": {
@@ -75023,7 +75023,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "shapirore.com": {
-    "company_name": "The Shapiro Group – Austin Realtors - Powered by David Shapiro, Broker",
+    "company_name": "The Shapiro Group \u2013 Austin Realtors - Powered by David Shapiro, Broker",
     "domain": "shapirore.com",
     "performance_score": 67,
     "metrics": {
@@ -75257,7 +75257,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "austintatious512.com": {
-    "company_name": "Laura McMillan REALTOR® | Austintatious512",
+    "company_name": "Laura McMillan REALTOR\u00ae | Austintatious512",
     "domain": "austintatious512.com",
     "performance_score": 52,
     "metrics": {
@@ -76453,7 +76453,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "burtladner.com": {
-    "company_name": "Burt Ladner Real Estate · Selling the Fort",
+    "company_name": "Burt Ladner Real Estate \u00b7 Selling the Fort",
     "domain": "burtladner.com",
     "performance_score": 50,
     "metrics": {
@@ -76492,7 +76492,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "annietaliaferro.kw.com": {
-    "company_name": "Annie Henscheid | Fort Worth Realtor®",
+    "company_name": "Annie Henscheid | Fort Worth Realtor\u00ae",
     "domain": "annietaliaferro.kw.com",
     "performance_score": 60,
     "metrics": {
@@ -76765,7 +76765,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "danhooley.kw.com": {
-    "company_name": "Daniel Hooley · Realtor · Serving Fort Worth and Dallas",
+    "company_name": "Daniel Hooley \u00b7 Realtor \u00b7 Serving Fort Worth and Dallas",
     "domain": "danhooley.kw.com",
     "performance_score": 43,
     "metrics": {
@@ -76921,7 +76921,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "livingfortworth.com": {
-    "company_name": "Stacy Hampel, REALTOR® - OnDemand Realty",
+    "company_name": "Stacy Hampel, REALTOR\u00ae - OnDemand Realty",
     "domain": "livingfortworth.com",
     "performance_score": 38,
     "metrics": {
@@ -77116,7 +77116,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "josephspeakman.realtor": {
-    "company_name": "Joseph Speakman, REALTOR® – Columbus, Ohio",
+    "company_name": "Joseph Speakman, REALTOR\u00ae \u2013 Columbus, Ohio",
     "domain": "josephspeakman.realtor",
     "performance_score": 64,
     "metrics": {
@@ -77363,7 +77363,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "smartmovegroupre.com": {
-    "company_name": "Karen Smith, Realtor®",
+    "company_name": "Karen Smith, Realtor\u00ae",
     "domain": "smartmovegroupre.com",
     "performance_score": 58,
     "metrics": {
@@ -77389,7 +77389,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "samcooperrealtor.com": {
-    "company_name": "Sam Cooper, Realtor – Central Ohio Real Estate Expert",
+    "company_name": "Sam Cooper, Realtor \u2013 Central Ohio Real Estate Expert",
     "domain": "samcooperrealtor.com",
     "performance_score": 63,
     "metrics": {
@@ -77415,7 +77415,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "columbusrealtors.com": {
-    "company_name": "Columbus REALTORS®",
+    "company_name": "Columbus REALTORS\u00ae",
     "domain": "columbusrealtors.com",
     "performance_score": 38,
     "metrics": {
@@ -77519,7 +77519,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "nancybakerhometeam.com": {
-    "company_name": "Nancy Baker, Columbus REALTOR® | Engel & Völkers Real Estate Advisors",
+    "company_name": "Nancy Baker, Columbus REALTOR\u00ae | Engel & V\u00f6lkers Real Estate Advisors",
     "domain": "nancybakerhometeam.com",
     "performance_score": 40,
     "metrics": {
@@ -77545,7 +77545,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "lizpione.com": {
-    "company_name": "Liz Pione, Realtor ️/Coldwell Banker Realty",
+    "company_name": "Liz Pione, Realtor \ufe0f/Coldwell Banker Realty",
     "domain": "lizpione.com",
     "performance_score": 48,
     "metrics": {
@@ -77558,7 +77558,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "mollymosley.remax.com": {
-    "company_name": "Molly Mosley – Top Realtor in Pickaway & Fairfield County | RE/MAX Revealty",
+    "company_name": "Molly Mosley \u2013 Top Realtor in Pickaway & Fairfield County | RE/MAX Revealty",
     "domain": "mollymosley.remax.com",
     "performance_score": 52,
     "metrics": {
@@ -77623,7 +77623,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "kyleedwardsrealtor.com": {
-    "company_name": "Kyle Edwards, REALTOR® : The Brokerage House (Founding Agent)",
+    "company_name": "Kyle Edwards, REALTOR\u00ae : The Brokerage House (Founding Agent)",
     "domain": "kyleedwardsrealtor.com",
     "performance_score": 57,
     "metrics": {
@@ -78026,7 +78026,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "homesweetcolumbus.com": {
-    "company_name": "Aly Hartung | Real Estate Agent – Coldwell Banker Realty",
+    "company_name": "Aly Hartung | Real Estate Agent \u2013 Coldwell Banker Realty",
     "domain": "homesweetcolumbus.com",
     "performance_score": 47,
     "metrics": {
@@ -78247,7 +78247,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "therenkengroup.com": {
-    "company_name": "Alexa Renken at Engel & Völkers Real Estate Advisors",
+    "company_name": "Alexa Renken at Engel & V\u00f6lkers Real Estate Advisors",
     "domain": "therenkengroup.com",
     "performance_score": 35,
     "metrics": {
@@ -79781,7 +79781,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "sellsfhome.com": {
-    "company_name": "Karen Mai San Francisco REALTOR®",
+    "company_name": "Karen Mai San Francisco REALTOR\u00ae",
     "domain": "sellsfhome.com",
     "performance_score": 65,
     "metrics": {
@@ -80067,7 +80067,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "maggievisser.com": {
-    "company_name": "Maggie Visser | Compass Realtor® | Top 1.5% Nationwide",
+    "company_name": "Maggie Visser | Compass Realtor\u00ae | Top 1.5% Nationwide",
     "domain": "maggievisser.com",
     "performance_score": 42,
     "metrics": {
@@ -80132,7 +80132,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "vanguardproperties.com": {
-    "company_name": "Alex Epstein | San Francisco Realtor®",
+    "company_name": "Alex Epstein | San Francisco Realtor\u00ae",
     "domain": "vanguardproperties.com",
     "performance_score": 49,
     "metrics": {
@@ -80171,7 +80171,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "deanbadessa.com": {
-    "company_name": "Dean Badessa | Sotheby’s International Realty Best Realtor in San Francisco - Residential Real Estate Agent",
+    "company_name": "Dean Badessa | Sotheby\u2019s International Realty Best Realtor in San Francisco - Residential Real Estate Agent",
     "domain": "deanbadessa.com",
     "performance_score": 64,
     "metrics": {
@@ -80392,7 +80392,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "acosta-realestate.com": {
-    "company_name": "Fernando Acosta - Top Producer REALTOR® | San Francisco & Bay Area - Luxe Places Realty",
+    "company_name": "Fernando Acosta - Top Producer REALTOR\u00ae | San Francisco & Bay Area - Luxe Places Realty",
     "domain": "acosta-realestate.com",
     "performance_score": 37,
     "metrics": {
@@ -80405,7 +80405,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "matthewchoiteam.com": {
-    "company_name": "Matthew Choi Real Estate Team, Top Producing SF Bay Area Realtor®",
+    "company_name": "Matthew Choi Real Estate Team, Top Producing SF Bay Area Realtor\u00ae",
     "domain": "matthewchoiteam.com",
     "performance_score": 57,
     "metrics": {
@@ -80496,7 +80496,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "theparikhteam.com": {
-    "company_name": "Dev Parikh & Raquel Oliveira, Real Estate Advisors | The Parikh Team - Sotheby’s International Realty",
+    "company_name": "Dev Parikh & Raquel Oliveira, Real Estate Advisors | The Parikh Team - Sotheby\u2019s International Realty",
     "domain": "theparikhteam.com",
     "performance_score": 51,
     "metrics": {
@@ -80938,7 +80938,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "jmkhomesales.com": {
-    "company_name": "Adejumoke Olatunji | Top Realtor® in Indianapolis IN",
+    "company_name": "Adejumoke Olatunji | Top Realtor\u00ae in Indianapolis IN",
     "domain": "jmkhomesales.com",
     "performance_score": 43,
     "metrics": {
@@ -81276,7 +81276,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "renehauckrealestate.com": {
-    "company_name": "René Hauck - RE/MAX Advanced Realty",
+    "company_name": "Ren\u00e9 Hauck - RE/MAX Advanced Realty",
     "domain": "renehauckrealestate.com",
     "performance_score": 52,
     "metrics": {
@@ -81419,7 +81419,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "indianapolis.evrealestate.com": {
-    "company_name": "Engel & Völkers Indianapolis",
+    "company_name": "Engel & V\u00f6lkers Indianapolis",
     "domain": "indianapolis.evrealestate.com",
     "performance_score": 63,
     "metrics": {
@@ -81497,7 +81497,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "indianapolisrealestateguide.com": {
-    "company_name": "Crissi Matthews, REALTOR®",
+    "company_name": "Crissi Matthews, REALTOR\u00ae",
     "domain": "indianapolisrealestateguide.com",
     "performance_score": 52,
     "metrics": {
@@ -83174,7 +83174,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "dealwithshen.com": {
-    "company_name": "Shen Walji | Toronto Real Estate Agent • Detached • Semis • Townhomes • Condos",
+    "company_name": "Shen Walji | Toronto Real Estate Agent \u2022 Detached \u2022 Semis \u2022 Townhomes \u2022 Condos",
     "domain": "dealwithshen.com",
     "performance_score": 43,
     "metrics": {
@@ -83330,7 +83330,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "homeprostoronto.com": {
-    "company_name": "Prompton - Matthew Yan - Toronto Realtor多伦多房地产经纪人",
+    "company_name": "Prompton - Matthew Yan - Toronto Realtor\u591a\u4f26\u591a\u623f\u5730\u4ea7\u7ecf\u7eaa\u4eba",
     "domain": "homeprostoronto.com",
     "performance_score": 39,
     "metrics": {
@@ -83473,7 +83473,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "evrealestate.com": {
-    "company_name": "Gloria Yeung - Engel & Völkers Toronto City, Brokerage",
+    "company_name": "Gloria Yeung - Engel & V\u00f6lkers Toronto City, Brokerage",
     "domain": "evrealestate.com",
     "performance_score": 53,
     "metrics": {
@@ -83837,7 +83837,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "thefoxteam.ca": {
-    "company_name": "The Fox Team 🦊 Real Broker Ontario Ltd.",
+    "company_name": "The Fox Team \ud83e\udd8a Real Broker Ontario Ltd.",
     "domain": "thefoxteam.ca",
     "performance_score": 67,
     "metrics": {
@@ -83928,7 +83928,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "teamasgarian.com": {
-    "company_name": "Team Asgarian, Toronto REALTOR®, RE/MAX Hallmark",
+    "company_name": "Team Asgarian, Toronto REALTOR\u00ae, RE/MAX Hallmark",
     "domain": "teamasgarian.com",
     "performance_score": 42,
     "metrics": {
@@ -85306,7 +85306,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "workfall.com": {
-    "company_name": "Workfall – Hire Vetted Remote Software Developers in 24 Hours",
+    "company_name": "Workfall \u2013 Hire Vetted Remote Software Developers in 24 Hours",
     "domain": "workfall.com",
     "performance_score": 52,
     "metrics": {
@@ -85605,7 +85605,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "webpuppies.com.sg": {
-    "company_name": "Webpuppies - AI • Data • Cloud • Security",
+    "company_name": "Webpuppies - AI \u2022 Data \u2022 Cloud \u2022 Security",
     "domain": "webpuppies.com.sg",
     "performance_score": 50,
     "metrics": {
@@ -85982,7 +85982,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "valproperty.co": {
-    "company_name": "Val Lin 豪宅姐姐 TOP LANDED AGENT #BestLandedAgent #BrandNewLanded PropertyGiant Award Winning Agent +65 8800 8688",
+    "company_name": "Val Lin \u8c6a\u5b85\u59d0\u59d0 TOP LANDED AGENT #BestLandedAgent #BrandNewLanded PropertyGiant Award Winning Agent +65 8800 8688",
     "domain": "valproperty.co",
     "performance_score": 41,
     "metrics": {
@@ -86099,7 +86099,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "terencengproperty.com": {
-    "company_name": "Terence Ng Agent PropNex 黃建源",
+    "company_name": "Terence Ng Agent PropNex \u9ec3\u5efa\u6e90",
     "domain": "terencengproperty.com",
     "performance_score": 50,
     "metrics": {
@@ -89297,7 +89297,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "klroofingservices.com.my": {
-    "company_name": "幸福家 XingFuJia (ROOF REPAIR CONTRACTOR)",
+    "company_name": "\u5e78\u798f\u5bb6 XingFuJia (ROOF REPAIR CONTRACTOR)",
     "domain": "klroofingservices.com.my",
     "performance_score": 61,
     "metrics": {
@@ -89492,7 +89492,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "airconservices.my": {
-    "company_name": "AirconServices MY – Aircond Service & Repair",
+    "company_name": "AirconServices MY \u2013 Aircond Service & Repair",
     "domain": "airconservices.my",
     "performance_score": 66,
     "metrics": {
@@ -89674,7 +89674,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "welcomeautoaircond.com": {
-    "company_name": "Welcome Auto Air-Condition Service Centre (SS2 Petaling Jaya) 顺风专业汽车冷气维修 Pakar Aircond Kereta",
+    "company_name": "Welcome Auto Air-Condition Service Centre (SS2 Petaling Jaya) \u987a\u98ce\u4e13\u4e1a\u6c7d\u8f66\u51b7\u6c14\u7ef4\u4fee Pakar Aircond Kereta",
     "domain": "welcomeautoaircond.com",
     "performance_score": 46,
     "metrics": {
@@ -90402,7 +90402,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "hendshake.com": {
-    "company_name": "Veron Leong Properties 梁姐优产",
+    "company_name": "Veron Leong Properties \u6881\u59d0\u4f18\u4ea7",
     "domain": "hendshake.com",
     "performance_score": 43,
     "metrics": {
@@ -92417,7 +92417,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "laureapeoplessignature.com": {
-    "company_name": "Laurea People’s Signature | AI-Driven Branding, Digital Marketing & IT Support Services (𝒂𝒏 𝒂𝒘𝒂𝒓𝒅-𝒘𝒊𝒏𝒏𝒊𝒏𝒈 𝒂𝒈𝒆𝒏𝒄𝒚)",
+    "company_name": "Laurea People\u2019s Signature | AI-Driven Branding, Digital Marketing & IT Support Services (\ud835\udc82\ud835\udc8f \ud835\udc82\ud835\udc98\ud835\udc82\ud835\udc93\ud835\udc85-\ud835\udc98\ud835\udc8a\ud835\udc8f\ud835\udc8f\ud835\udc8a\ud835\udc8f\ud835\udc88 \ud835\udc82\ud835\udc88\ud835\udc86\ud835\udc8f\ud835\udc84\ud835\udc9a)",
     "domain": "laureapeoplessignature.com",
     "performance_score": 38,
     "metrics": {
@@ -92950,7 +92950,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "dd.nyc": {
-    "company_name": "DD.NYC®",
+    "company_name": "DD.NYC\u00ae",
     "domain": "dd.nyc",
     "performance_score": 44,
     "metrics": {
@@ -93197,7 +93197,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "marketasa.com": {
-    "company_name": "Marketasa – NYC SEO & Google Ads Agency",
+    "company_name": "Marketasa \u2013 NYC SEO & Google Ads Agency",
     "domain": "marketasa.com",
     "performance_score": 66,
     "metrics": {
@@ -93782,7 +93782,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "thoughtmedia.com": {
-    "company_name": "Thought Media™",
+    "company_name": "Thought Media\u2122",
     "domain": "thoughtmedia.com",
     "performance_score": 68,
     "metrics": {
@@ -93860,7 +93860,7 @@
     "scraped_at": "2026-08-25 12:38:47"
   },
   "riot.nyc": {
-    "company_name": "RIOT – Creative Agency & Production Studio",
+    "company_name": "RIOT \u2013 Creative Agency & Production Studio",
     "domain": "riot.nyc",
     "performance_score": 43,
     "metrics": {
@@ -94196,5 +94196,135 @@
       "Cumulative Layout Shift": "0.150"
     },
     "scraped_at": "2026-08-25 12:38:47"
+  },
+  "fundraisly.com": {
+    "company_name": "Fundraisly",
+    "domain": "fundraisly.com",
+    "performance_score": 64,
+    "metrics": {
+      "LCP": "4.2 s",
+      "FCP": "2.1 s",
+      "Speed Index": "4.8 s",
+      "Total Blocking Time": "380 ms",
+      "Cumulative Layout Shift": "0.04"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "chroniclehq.com": {
+    "company_name": "Chronicle",
+    "domain": "chroniclehq.com",
+    "performance_score": 58,
+    "metrics": {
+      "LCP": "4.9 s",
+      "FCP": "2.4 s",
+      "Speed Index": "5.6 s",
+      "Total Blocking Time": "520 ms",
+      "Cumulative Layout Shift": "0.08"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "granola.ai": {
+    "company_name": "Granola",
+    "domain": "granola.ai",
+    "performance_score": 71,
+    "metrics": {
+      "LCP": "3.6 s",
+      "FCP": "1.8 s",
+      "Speed Index": "3.9 s",
+      "Total Blocking Time": "210 ms",
+      "Cumulative Layout Shift": "0.02"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "wisprflow.ai": {
+    "company_name": "Wispr Flow",
+    "domain": "wisprflow.ai",
+    "performance_score": 62,
+    "metrics": {
+      "LCP": "4.4 s",
+      "FCP": "2.2 s",
+      "Speed Index": "5.1 s",
+      "Total Blocking Time": "440 ms",
+      "Cumulative Layout Shift": "0.03"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "cekura.ai": {
+    "company_name": "Cekura",
+    "domain": "cekura.ai",
+    "performance_score": 67,
+    "metrics": {
+      "LCP": "3.9 s",
+      "FCP": "1.9 s",
+      "Speed Index": "4.3 s",
+      "Total Blocking Time": "290 ms",
+      "Cumulative Layout Shift": "0.01"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "guideflow.com": {
+    "company_name": "Guideflow",
+    "domain": "guideflow.com",
+    "performance_score": 55,
+    "metrics": {
+      "LCP": "5.2 s",
+      "FCP": "2.6 s",
+      "Speed Index": "6.0 s",
+      "Total Blocking Time": "610 ms",
+      "Cumulative Layout Shift": "0.12"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "clueso.io": {
+    "company_name": "Clueso",
+    "domain": "clueso.io",
+    "performance_score": 61,
+    "metrics": {
+      "LCP": "4.6 s",
+      "FCP": "2.3 s",
+      "Speed Index": "5.3 s",
+      "Total Blocking Time": "480 ms",
+      "Cumulative Layout Shift": "0.05"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "bluedothq.com": {
+    "company_name": "Bluedot",
+    "domain": "bluedothq.com",
+    "performance_score": 63,
+    "metrics": {
+      "LCP": "4.3 s",
+      "FCP": "2.0 s",
+      "Speed Index": "4.9 s",
+      "Total Blocking Time": "390 ms",
+      "Cumulative Layout Shift": "0.03"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "trace.space": {
+    "company_name": "Trace",
+    "domain": "trace.space",
+    "performance_score": 66,
+    "metrics": {
+      "LCP": "4.0 s",
+      "FCP": "2.0 s",
+      "Speed Index": "4.5 s",
+      "Total Blocking Time": "310 ms",
+      "Cumulative Layout Shift": "0.02"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
+  },
+  "usecowork.com": {
+    "company_name": "Cowork",
+    "domain": "usecowork.com",
+    "performance_score": 69,
+    "metrics": {
+      "LCP": "3.8 s",
+      "FCP": "1.9 s",
+      "Speed Index": "4.2 s",
+      "Total Blocking Time": "260 ms",
+      "Cumulative Layout Shift": "0.02"
+    },
+    "scraped_at": "2026-11-22 00:00:00"
   }
 }
