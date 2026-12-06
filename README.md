@@ -1,8 +1,15 @@
-# Ghulam Mustafa — Portfolio & Resume Website
+# Ghulam Mustafa & GM Labs — Dual-Brand Platform
 
-Personal portfolio built with **Next.js 15 App Router**, **TypeScript**, and **TailwindCSS v4**. Showcases 5+ years of production work across fintech, B2B commerce, enterprise mobile, and AI SaaS.
+Production Next.js 15 platform powering both the personal engineering portfolio (**[`ghulam-mustafa.com`](https://ghulam-mustafa.com)**) and the boutique software & autonomous AI studio **GM Labs** (**[`agency.ghulam-mustafa.com`](https://agency.ghulam-mustafa.com)**) from a single codebase.
 
-**Live:** [resume-ghulam.vercel.app](https://resume-ghulam.vercel.app)
+---
+
+## Live Endpoints
+
+- **Personal Portfolio:** [https://ghulam-mustafa.com](https://ghulam-mustafa.com)
+- **GM Labs Agency Storefront:** [https://agency.ghulam-mustafa.com](https://agency.ghulam-mustafa.com)
+- **JSON Resume API (CORS-enabled):** [https://ghulam-mustafa.com/api/v1/resume](https://ghulam-mustafa.com/api/v1/resume)
+- **Terminal / CLI Card:** `curl https://ghulam-mustafa.com`
 
 ---
 
@@ -10,57 +17,46 @@ Personal portfolio built with **Next.js 15 App Router**, **TypeScript**, and **T
 
 | Layer | Technology |
 |---|---|
-| Framework | Next.js 15 (App Router) |
+| Framework | Next.js 15 (App Router & Middleware Subdomain Routing) |
 | Language | TypeScript |
-| Styling | TailwindCSS v4 |
+| Styling | TailwindCSS v4 (Multi-theme CSS variables) |
 | Animations | Framer Motion |
-| OG Image | `next/og` (Satori) |
-| Deployment | Vercel |
+| OG Image | `next/og` |
+| Deployment | Vercel + Cloudflare DNS |
 
 ---
 
-## Features
+## Architecture Highlights
 
-- **Fully responsive** dark-themed design — mobile-first, tested across breakpoints
-- **Dynamic OG image** generated server-side via `next/og` for rich social previews
-- **SEO optimised** — structured JSON-LD, `metadataBase`, semantic HTML with `aria-labelledby`
-- **Framer Motion** stagger animations with `fadeInUp` and `staggerContainer` patterns
-- **8 live project case studies** — each with problem / solution / result / stack breakdown and a direct link
-- **Achievements strip** — statement-based cards replacing raw metric dumps
-- **Services section** — freelance and contract service offering
-- **AI Focus section** — current LLM integration work at Lumida Wealth
-- **Accessible** — WCAG 2.1 compliant, `sr-only` headings for screen readers
+- **Subdomain Separation (`src/middleware.ts`):** Routes `agency.ghulam-mustafa.com` cleanly to `/agency/*` with dedicated sitemaps (`/api/agency-sitemap`), `robots.txt` (`/api/agency-robots`), and `PortfolioShell` isolation so personal and commercial branding never collide.
+- **AEO & SEO Structured Data:** Explicit bot permissions (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), JSON-LD (`Person`, `ProfessionalService`, `SoftwareApplication`, `Service`, `FAQPage`), and programmatic `/services/[slug]` and `/projects/[slug]` routes.
+- **Commercial Readiness:** Dedicated `/agency/terms` (100% IP transfer, 30-day warranty, digital delivery, 5–10 day refund SLA) and `/agency/privacy` (GDPR/CCPA, zero public AI training guarantee).
+- **Theme System:** Multi-theme switcher on the personal portfolio alongside a dark-first enterprise interface for GM Labs.
 
 ---
 
 ## Project Structure
 
-```
+```text
 src/
+├── middleware.ts                 # Subdomain routing (agency.*) & CLI detection
 ├── app/
-│   ├── layout.tsx          # Root layout, metadata, JSON-LD
-│   ├── page.tsx            # Page composition
-│   └── opengraph-image.tsx # Auto-generated OG image (next/og)
-├── sections/               # One file per page section
-│   ├── HeroSection.tsx
-│   ├── ProjectsSection.tsx
-│   ├── AchievementsSection.tsx
-│   ├── ServicesSection.tsx
-│   ├── SkillsSection.tsx
-│   ├── ExperienceSection.tsx
-│   ├── EducationSection.tsx
-│   ├── TestimonialsSection.tsx
-│   ├── AIFocusSection.tsx
-│   └── ContactSection.tsx
+│   ├── page.tsx                  # Personal portfolio homepage
+│   ├── about/                    # Engineering track record & background
+│   ├── projects/[slug]/          # Production & R&D case studies
+│   ├── services/[slug]/          # Programmatic SEO & AEO service pages
+│   ├── agency/                   # GM Labs storefront, /terms, /privacy
+│   ├── for/[company]/            # Custom client proposal pages
+│   ├── audit/[domain]/           # Technical performance audit pages
+│   └── api/                      # /api/v1/resume, /api/cli, agency SEO routes
 ├── components/
-│   ├── layout/             # SiteHeader, SiteFooter
-│   └── ui/                 # SectionHeading, SocialIcons
+│   ├── layout/                   # PortfolioShell, SiteHeader, Footer
+│   └── ui/                       # Shared UI primitives & forms
 ├── data/
-│   └── portfolioData.ts    # Single source of truth for all content
-├── types/
-│   └── portfolio.ts        # Shared TypeScript types
-└── lib/
-    └── motion.ts           # Reusable Framer Motion variants
+│   ├── portfolioData.tsx         # Portfolio case studies, experience & skills
+│   ├── seoServices.tsx           # Programmatic service pages & FAQs
+│   └── agencyData.ts             # GM Labs positioning, models, stack & FAQs
+└── sections/                     # Modular homepage sections
 ```
 
 ---
@@ -74,27 +70,18 @@ npm install
 # Start dev server
 npm run dev
 
+# Typecheck & lint
+npx tsc --noEmit && npm run lint
+
 # Production build
-npm run build
-npm start
+npm run build && npm start
 ```
-
----
-
-## Design Decisions
-
-**Single data file** — all content lives in `src/data/portfolioData.ts`. Updating the site means editing one file, not hunting through components.
-
-**Statement-based achievements** — instead of raw metric cards (`50% / API Latency Cut`), each achievement is written as a natural sentence with a metric pill, making the impact readable without feeling like a list of claims.
-
-**`next/og` for OG image** — file-based convention (`opengraph-image.tsx`) so Next.js handles cache headers, content type, and URL resolution automatically — no manual `openGraph.images` config needed.
-
-**No theme switcher** — dark mode only. Keeps the visual identity consistent and removes unnecessary complexity.
 
 ---
 
 ## Contact
 
-- **Email:** ghulammustafa.mf@gmail.com
+- **Email:** hello@ghulam-mustafa.com
+- **GM Labs:** [agency.ghulam-mustafa.com](https://agency.ghulam-mustafa.com)
 - **LinkedIn:** [linkedin.com/in/ghulam909](https://www.linkedin.com/in/ghulam909)
 - **GitHub:** [github.com/GhulamMustufa](https://github.com/GhulamMustufa)
