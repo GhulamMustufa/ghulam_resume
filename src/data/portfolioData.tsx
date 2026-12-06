@@ -297,6 +297,7 @@ export const projects: Project[] = [
     metrics: ['Debits == Credits Invariant', '<95% Confidence Gate', 'Multi-Tenant Isolation', 'Immutable Audit Trail'],
     stack: ['TypeScript', 'Node.js', 'Double-Entry Ledger', 'Agentic Workflows', 'GitHub Actions'],
     url: 'https://github.com/GhulamMustufa/agentic_crm',
+    image: '/projects/agentic-business-os.jpg',
   },
   {
     slug: 'townshippulse',
@@ -314,6 +315,7 @@ export const projects: Project[] = [
     metrics: ['4s Autonomous Pipeline', '50m Spatial Deduplication', 'JKR Costing Engine', 'Playwright E2E Suite'],
     stack: ['Next.js', 'TypeScript', 'OpenAI Vision', 'Gemini Flash', 'Neon PostgreSQL', 'Open-Meteo'],
     url: 'https://townshippulse.vercel.app',
+    image: '/projects/townshippulse.jpg',
   },
   {
     slug: 'asean-poc-architect',
@@ -331,6 +333,7 @@ export const projects: Project[] = [
     metrics: ['28/28 Automated Tests', '5-Dimension Deterministic Match', 'Live data.gov.sg ACRA API', 'PDPA / MAS TRM / RMIT'],
     stack: ['Next.js 16', 'TypeScript', 'Turbopack', 'jsPDF', 'data.gov.sg ACRA API'],
     url: 'https://github.com/GhulamMustufa/asean-poc-architect',
+    image: '/projects/asean-poc-architect.jpg',
   },
   {
     slug: 'leadiq-ai',
@@ -348,6 +351,7 @@ export const projects: Project[] = [
     metrics: ['Turborepo + NestJS', 'Redis + BullMQ Queues', 'Dual-Model AI Pipeline', 'Stripe Credit Ledger'],
     stack: ['Next.js 14', 'NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Stripe'],
     url: 'https://github.com/GhulamMustufa/LeadIQ-Platform',
+    image: '/projects/leadiq-ai.jpg',
   },
   {
     slug: 'satolearn',
