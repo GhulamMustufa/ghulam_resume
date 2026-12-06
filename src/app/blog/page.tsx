@@ -28,12 +28,13 @@ export default function BlogIndexPage() {
     author: { '@id': 'https://ghulam-mustafa.com/#person' },
     publisher: { '@id': 'https://agency.ghulam-mustafa.com/#organization' },
     blogPost: blogPosts.map((post) => ({
-      '@type': 'TechArticle',
+      '@type': 'BlogPosting',
       headline: post.title,
       description: post.description,
       url: `https://ghulam-mustafa.com/blog/${post.slug}`,
       datePublished: post.publishedAt,
       dateModified: post.updatedAt,
+      author: { '@id': 'https://ghulam-mustafa.com/#person' },
     })),
   }
 

@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Clock, Sparkles, Terminal } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, ChevronRight, Clock, Sparkles, Terminal } from 'lucide-react'
 import { blogPosts, getBlogPostBySlug } from '@/data/blogPosts'
 import { projects, services } from '@/data/portfolioData'
 import { seoServices } from '@/data/seoServices'
+import type { BlogPost } from '@/types/blog'
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }))
@@ -12,6 +13,18 @@ export function generateStaticParams() {
 
 type Props = {
   params: Promise<{ slug: string }>
+}
+
+function countPostWords(post: BlogPost): number {
+  const parts: string[] = [
+    post.title,
+    post.subtitle,
+    post.invariant,
+    ...post.tldr,
+    ...post.sections.flatMap((s) => [s.heading, ...s.paragraphs, ...(s.bullets || [])]),
+    ...post.faqs.flatMap((f) => [f.question, f.answer]),
+  ]
+  return parts.join(' ').trim().split(/\s+/).filter(Boolean).length
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -23,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${post.title} | Ghulam Mustafa`,
+    title: post.title,
     description: post.description,
     keywords: post.tags,
     alternates: {
@@ -38,6 +51,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       modifiedTime: post.updatedAt,
       authors: ['Ghulam Mustafa'],
       tags: post.tags,
+      images: [
+        {
+          url: '/og-image.jpg',
+          width: 1200,
+          height: 630,
+          alt: `${post.title} — Ghulam Mustafa`,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.title,
+      description: post.description,
+      images: ['/og-image.jpg'],
     },
   }
 }
@@ -50,19 +77,39 @@ export default async function BlogArticlePage({ params }: Props) {
     notFound()
   }
 
-  const relatedProject = projects.find((p) => p.slug === post.relatedProjectSlug)
+  const relatedProject = post.relatedProjectSlug
+    ? projects.find((p) => p.slug === post.relatedProjectSlug)
+    : undefined
   const relatedService = [...services, ...seoServices].find((s) => s.slug === post.relatedServiceSlug)
-  const otherPosts = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2)
+  const curatedSlugs = post.relatedPostSlugs || []
+  const relatedPosts = curatedSlugs
+    .map((s) => getBlogPostBySlug(s))
+    .filter((p): p is BlogPost => Boolean(p && p.slug !== post.slug))
+  const fallbackPosts =
+    relatedPosts.length >= 2
+      ? relatedPosts.slice(0, 2)
+      : [
+          ...relatedPosts,
+          ...blogPosts.filter((p) => p.slug !== post.slug && !curatedSlugs.includes(p.slug)),
+        ].slice(0, 2)
 
-  const articleSchema = {
+  const articleUrl = `https://ghulam-mustafa.com/blog/${post.slug}`
+  const wordCount = countPostWords(post)
+
+  const blogPostingSchema = {
     '@context': 'https://schema.org',
-    '@type': 'TechArticle',
+    '@type': 'BlogPosting',
+    '@id': `${articleUrl}#article`,
     headline: post.title,
     alternativeHeadline: post.subtitle,
     description: post.description,
-    url: `https://ghulam-mustafa.com/blog/${post.slug}`,
+    url: articleUrl,
+    image: 'https://ghulam-mustafa.com/og-image.jpg',
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
+    articleSection: post.pillar,
+    inLanguage: 'en',
+    wordCount,
     keywords: post.tags.join(', '),
     author: {
       '@id': 'https://ghulam-mustafa.com/#person',
@@ -78,8 +125,33 @@ export default async function BlogArticlePage({ params }: Props) {
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://ghulam-mustafa.com/blog/${post.slug}`,
+      '@id': articleUrl,
     },
+  }
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: 'https://ghulam-mustafa.com',
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Blog',
+        item: 'https://ghulam-mustafa.com/blog',
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: post.title,
+        item: articleUrl,
+      },
+    ],
   }
 
   const faqSchema =
@@ -102,7 +174,11 @@ export default async function BlogArticlePage({ params }: Props) {
     <article className="pt-8 pb-16 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       {faqSchema && (
         <script
@@ -111,19 +187,34 @@ export default async function BlogArticlePage({ params }: Props) {
         />
       )}
 
-      {/* Back Link */}
+      {/* Breadcrumb Navigation */}
+      <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-1.5 text-xs" style={{ color: 'var(--color-text-muted)' }}>
+        <Link href="/" className="hover:text-[var(--color-text-main)] transition-colors">
+          Home
+        </Link>
+        <ChevronRight size={12} aria-hidden="true" />
+        <Link href="/blog" className="hover:text-[var(--color-text-main)] transition-colors">
+          Blog
+        </Link>
+        <ChevronRight size={12} aria-hidden="true" />
+        <span className="truncate max-w-[260px] sm:max-w-md" style={{ color: 'var(--color-text-secondary)' }}>
+          {post.title}
+        </span>
+      </nav>
+
+      {/* Back Link & Meta */}
       <div className="mb-8 flex items-center justify-between gap-4">
         <Link
           href="/blog"
           className="inline-flex items-center gap-2 text-sm transition-colors hover:text-[var(--color-text-main)]"
           style={{ color: 'var(--color-text-muted)' }}
         >
-          <ArrowLeft size={16} />
+          <ArrowLeft size={16} aria-hidden="true" />
           All Engineering Articles
         </Link>
-        <span className="text-mono text-xs" style={{ color: 'var(--color-text-muted)' }}>
+        <time dateTime={post.publishedAt} className="text-mono text-xs" style={{ color: 'var(--color-text-muted)' }}>
           {post.publishedAt} · {post.readingTime}
-        </span>
+        </time>
       </div>
 
       {/* Header */}
@@ -143,7 +234,7 @@ export default async function BlogArticlePage({ params }: Props) {
             {post.pillar.toUpperCase()}
           </span>
           <span className="inline-flex items-center gap-1 text-xs" style={{ color: 'var(--color-text-muted)' }}>
-            <Clock size={12} />
+            <Clock size={12} aria-hidden="true" />
             By Ghulam Mustafa
           </span>
         </div>
@@ -177,7 +268,7 @@ export default async function BlogArticlePage({ params }: Props) {
 
       {/* Executive TL;DR + Core Invariant (AEO Citation Block) */}
       <section
-        aria-label="Executive Summary"
+        aria-labelledby="executive-tldr-heading"
         className="mb-10 rounded-2xl p-5 sm:p-6"
         style={{
           background: 'var(--color-bg-subtle)',
@@ -185,12 +276,13 @@ export default async function BlogArticlePage({ params }: Props) {
         }}
       >
         <div className="mb-3 flex items-center justify-between gap-2">
-          <span
+          <h2
+            id="executive-tldr-heading"
             className="text-mono text-xs font-bold uppercase tracking-widest"
             style={{ color: 'var(--color-accent-green-text)' }}
           >
             Executive TL;DR
-          </span>
+          </h2>
           <span className="text-mono text-[0.68rem]" style={{ color: 'var(--color-text-muted)' }}>
             KEY TAKEAWAYS
           </span>
@@ -199,7 +291,7 @@ export default async function BlogArticlePage({ params }: Props) {
         <ul className="space-y-2.5 mb-4">
           {post.tldr.map((point) => (
             <li key={point} className="flex items-start gap-2.5 text-sm leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-              <CheckCircle2 size={15} className="shrink-0 mt-1" style={{ color: 'var(--color-accent-green-text)' }} />
+              <CheckCircle2 size={15} className="shrink-0 mt-1" style={{ color: 'var(--color-accent-green-text)' }} aria-hidden="true" />
               <span>{point}</span>
             </li>
           ))}
@@ -213,14 +305,15 @@ export default async function BlogArticlePage({ params }: Props) {
             color: 'var(--color-text-main)',
           }}
         >
-          <strong style={{ color: 'var(--color-accent-blue-text)' }}>Architectural Rule:</strong> {post.invariant}
+          <strong style={{ color: 'var(--color-accent-blue-text)' }}>Core Rule:</strong> {post.invariant}
         </div>
       </section>
 
       {/* Architecture Flow */}
       {post.architectureFlow && (
-        <section className="mb-10">
+        <section className="mb-10" aria-labelledby="architecture-flow-heading">
           <h2
+            id="architecture-flow-heading"
             className="text-mono mb-3 font-semibold uppercase"
             style={{ color: 'var(--color-text-muted)', fontSize: '0.72rem', letterSpacing: '0.14em' }}
           >
@@ -266,7 +359,7 @@ export default async function BlogArticlePage({ params }: Props) {
               <ul className="space-y-2 pl-1">
                 {section.bullets.map((b) => (
                   <li key={b} className="flex items-start gap-2.5 text-sm sm:text-base leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-                    <span className="font-mono mt-0.5" style={{ color: 'var(--color-accent-blue-text)' }}>→</span>
+                    <span className="font-mono mt-0.5" style={{ color: 'var(--color-accent-blue-text)' }} aria-hidden="true">→</span>
                     <span>{b}</span>
                   </li>
                 ))}
@@ -290,7 +383,7 @@ export default async function BlogArticlePage({ params }: Props) {
                   }}
                 >
                   <span className="inline-flex items-center gap-1.5">
-                    <Terminal size={12} />
+                    <Terminal size={12} aria-hidden="true" />
                     {section.codeSnippet.title}
                   </span>
                   <span>{section.codeSnippet.lang}</span>
@@ -317,7 +410,7 @@ export default async function BlogArticlePage({ params }: Props) {
                 <thead>
                   <tr style={{ background: 'var(--color-bg-subtle)', borderBottom: '1px solid var(--color-border-default)' }}>
                     {post.comparisonTable.headers.map((h) => (
-                      <th key={h} className="px-4 py-3 font-mono font-semibold" style={{ color: 'var(--color-text-main)' }}>
+                      <th key={h} scope="col" className="px-4 py-3 font-mono font-semibold" style={{ color: 'var(--color-text-main)' }}>
                         {h}
                       </th>
                     ))}
@@ -353,7 +446,7 @@ export default async function BlogArticlePage({ params }: Props) {
         {post.faqs.length > 0 && (
           <section className="space-y-4 pt-4 border-t border-[var(--color-border-default)]">
             <h2 className="text-xl font-bold tracking-tight" style={{ color: 'var(--color-text-main)' }}>
-              Frequently Asked Technical Questions
+              Frequently Asked Questions
             </h2>
             <div className="space-y-3">
               {post.faqs.map((faq) => (
@@ -380,55 +473,61 @@ export default async function BlogArticlePage({ params }: Props) {
 
       {/* Related Case Study & Service */}
       {(relatedProject || relatedService) && (
-        <section className="mt-10 grid gap-4 sm:grid-cols-2">
-          {relatedProject && (
-            <Link
-              href={`/projects/${relatedProject.slug}`}
-              className="surface-card p-5 flex flex-col justify-between group"
-            >
-              <div>
-                <p className="text-mono text-[0.65rem] mb-1" style={{ color: 'var(--color-accent-blue-text)' }}>
-                  REFERENCED SYSTEM
-                </p>
-                <h3 className="text-base font-semibold mb-1" style={{ color: 'var(--color-text-main)' }}>
-                  {relatedProject.title}
-                </h3>
-                <p className="text-xs" style={{ color: 'var(--color-text-muted)' }}>
-                  {relatedProject.metrics.slice(0, 2).join(' · ')}
-                </p>
-              </div>
-              <span className="mt-3 inline-flex items-center gap-1 text-xs font-medium" style={{ color: 'var(--color-accent-blue-text)' }}>
-                Inspect Case Study <ArrowRight size={12} />
-              </span>
-            </Link>
-          )}
+        <section className="mt-10" aria-labelledby="related-resources-heading">
+          <h2 id="related-resources-heading" className="text-mono text-xs mb-3 uppercase tracking-wider" style={{ color: 'var(--color-text-muted)' }}>
+            Related System &amp; Service
+          </h2>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {relatedProject && (
+              <Link
+                href={`/projects/${relatedProject.slug}`}
+                className="surface-card p-5 flex flex-col justify-between group"
+              >
+                <div>
+                  <p className="text-mono text-[0.65rem] mb-1" style={{ color: 'var(--color-accent-blue-text)' }}>
+                    REFERENCED SYSTEM
+                  </p>
+                  <h3 className="text-base font-semibold mb-1" style={{ color: 'var(--color-text-main)' }}>
+                    {relatedProject.title}
+                  </h3>
+                  <p className="text-xs" style={{ color: 'var(--color-text-muted)' }}>
+                    {relatedProject.metrics.slice(0, 2).join(' · ')}
+                  </p>
+                </div>
+                <span className="mt-3 inline-flex items-center gap-1 text-xs font-medium" style={{ color: 'var(--color-accent-blue-text)' }}>
+                  Inspect Case Study <ArrowRight size={12} aria-hidden="true" />
+                </span>
+              </Link>
+            )}
 
-          {relatedService && (
-            <Link
-              href={`/services/${relatedService.slug}`}
-              className="surface-card p-5 flex flex-col justify-between group"
-            >
-              <div>
-                <p className="text-mono text-[0.65rem] mb-1" style={{ color: 'var(--color-accent-green-text)' }}>
-                  IMPLEMENTATION SERVICE
-                </p>
-                <h3 className="text-base font-semibold mb-1" style={{ color: 'var(--color-text-main)' }}>
-                  {relatedService.title}
-                </h3>
-                <p className="text-xs line-clamp-2" style={{ color: 'var(--color-text-muted)' }}>
-                  {relatedService.description}
-                </p>
-              </div>
-              <span className="mt-3 inline-flex items-center gap-1 text-xs font-medium" style={{ color: 'var(--color-accent-green-text)' }}>
-                View Service Scope <ArrowRight size={12} />
-              </span>
-            </Link>
-          )}
+            {relatedService && (
+              <Link
+                href={`/services/${relatedService.slug}`}
+                className="surface-card p-5 flex flex-col justify-between group"
+              >
+                <div>
+                  <p className="text-mono text-[0.65rem] mb-1" style={{ color: 'var(--color-accent-green-text)' }}>
+                    IMPLEMENTATION SERVICE
+                  </p>
+                  <h3 className="text-base font-semibold mb-1" style={{ color: 'var(--color-text-main)' }}>
+                    {relatedService.title}
+                  </h3>
+                  <p className="text-xs line-clamp-2" style={{ color: 'var(--color-text-muted)' }}>
+                    {relatedService.description}
+                  </p>
+                </div>
+                <span className="mt-3 inline-flex items-center gap-1 text-xs font-medium" style={{ color: 'var(--color-accent-green-text)' }}>
+                  View Service Scope <ArrowRight size={12} aria-hidden="true" />
+                </span>
+              </Link>
+            )}
+          </div>
         </section>
       )}
 
       {/* GM Labs Commercial CTA */}
       <section
+        aria-labelledby="gm-labs-cta-heading"
         className="mt-10 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
         style={{
           background: 'var(--color-bg-subtle)',
@@ -440,12 +539,12 @@ export default async function BlogArticlePage({ params }: Props) {
             className="text-mono mb-1 flex items-center gap-1.5 text-xs font-semibold"
             style={{ color: 'var(--color-accent-blue-text)' }}
           >
-            <Sparkles size={13} />
+            <Sparkles size={13} aria-hidden="true" />
             GM LABS · ARCHITECTURE &amp; SPRINTS
           </p>
-          <h3 className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>
+          <h2 id="gm-labs-cta-heading" className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>
             Deploying this architecture in production?
-          </h3>
+          </h2>
           <p className="mt-1 text-sm" style={{ color: 'var(--color-text-secondary)' }}>
             Work directly with <strong>Ghulam Mustafa</strong> via <strong>GM Labs</strong> on fixed-scope 2-week architecture sprints or monthly retainers. 100% IP transfer &amp; 30-day warranty.
           </p>
@@ -458,18 +557,18 @@ export default async function BlogArticlePage({ params }: Props) {
           className="accent-button shrink-0 inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold"
         >
           Start a Sprint
-          <ArrowUpRight size={14} />
+          <ArrowUpRight size={14} aria-hidden="true" />
         </a>
       </section>
 
-      {/* Further Reading */}
-      {otherPosts.length > 0 && (
-        <section className="mt-10 pt-8 border-t border-[var(--color-border-default)]">
-          <p className="text-mono text-xs mb-4" style={{ color: 'var(--color-text-muted)' }}>
-            MORE ENGINEERING DEEP-DIVES
-          </p>
+      {/* Further Reading (Curated Cross-Links) */}
+      {fallbackPosts.length > 0 && (
+        <section className="mt-10 pt-8 border-t border-[var(--color-border-default)]" aria-labelledby="further-reading-heading">
+          <h2 id="further-reading-heading" className="text-mono text-xs mb-4 uppercase tracking-wider" style={{ color: 'var(--color-text-muted)' }}>
+            Related Engineering Articles
+          </h2>
           <div className="grid gap-3 sm:grid-cols-2">
-            {otherPosts.map((other) => (
+            {fallbackPosts.map((other) => (
               <Link
                 key={other.slug}
                 href={`/blog/${other.slug}`}
@@ -478,9 +577,9 @@ export default async function BlogArticlePage({ params }: Props) {
                 <span className="text-mono text-[0.62rem]" style={{ color: 'var(--color-accent-blue-text)' }}>
                   {other.pillar.toUpperCase()}
                 </span>
-                <p className="mt-1 text-sm font-semibold" style={{ color: 'var(--color-text-main)' }}>
+                <h3 className="mt-1 text-sm font-semibold" style={{ color: 'var(--color-text-main)' }}>
                   {other.title}
-                </p>
+                </h3>
               </Link>
             ))}
           </div>

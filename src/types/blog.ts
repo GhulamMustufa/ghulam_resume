@@ -24,6 +24,7 @@ export interface BlogPost {
   tags: string[]
   relatedProjectSlug?: string
   relatedServiceSlug: string
+  relatedPostSlugs?: string[]
   invariant: string
   tldr: string[]
   architectureFlow?: {
