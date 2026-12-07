@@ -17,9 +17,26 @@ export const metadata = {
   },
 }
 
+const profilePageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  '@id': 'https://ghulam-mustafa.com/#profile',
+  url: 'https://ghulam-mustafa.com',
+  isPartOf: {
+    '@id': 'https://ghulam-mustafa.com/#website',
+  },
+  mainEntity: {
+    '@id': 'https://ghulam-mustafa.com/#person',
+  },
+}
+
 export default function HomePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePageSchema) }}
+      />
       <HeroSection />
       <IntroVideoSection />
       <AchievementsSection />

@@ -88,6 +88,9 @@ const jsonLd = {
       '@id': 'https://ghulam-mustafa.com/#person',
       name: 'Ghulam Mustafa',
       jobTitle: 'Senior Software Engineer & Principal Systems Architect',
+      description:
+        'Senior Software Engineer building production-grade SaaS, React Native mobile apps, distributed backends, and deterministic AI systems.',
+      image: 'https://ghulam-mustafa.com/photo.jpg',
       url: SITE_URL,
       email: 'hello@ghulam-mustafa.com',
       worksFor: { '@id': 'https://agency.ghulam-mustafa.com/#organization' },
@@ -121,16 +124,6 @@ const jsonLd = {
       name: 'Ghulam Mustafa — Portfolio',
       url: SITE_URL,
       publisher: { '@id': 'https://ghulam-mustafa.com/#person' },
-    },
-    {
-      '@type': 'ProfilePage',
-      '@id': 'https://ghulam-mustafa.com/#profile',
-      isPartOf: {
-        '@id': 'https://ghulam-mustafa.com/#website',
-      },
-      about: {
-        '@id': 'https://ghulam-mustafa.com/#person',
-      },
     },
   ],
 }
