@@ -34,7 +34,7 @@ export function HeroSection() {
               style={{ background: 'var(--color-accent-green-text)' }}
               aria-hidden="true"
             />
-            ● AVAILABLE FOR SENIOR ENGINEERING ROLES
+            OPEN TO REMOTE ENGINEERING ROLES
           </span>
         </motion.div>
 
@@ -48,9 +48,9 @@ export function HeroSection() {
               className="text-display font-bold"
               style={{ color: 'var(--color-text-main)', letterSpacing: '-0.03em' }}
             >
-              Product-Minded{' '}
+              Senior Full-Stack,{' '}
               <span style={{ color: 'var(--color-accent-blue-text)' }}>
-                Senior Software Engineer.
+                Mobile &amp; AI Engineer.
               </span>
             </motion.h1>
 
@@ -60,7 +60,7 @@ export function HeroSection() {
               className="text-body-lg mt-4 max-w-2xl"
               style={{ color: 'var(--color-text-muted)' }}
             >
-              Architecting production-grade applications across the full stack. I specialize in shipping high-performance React Native mobile apps, scalable Node.js backends, and integrating LLMs into real-world SaaS products.
+              I’m Ghulam Mustafa, a software engineer with 5+ years of experience building web and mobile products. My generative AI work includes integrating LLMs into investment dashboards, building document search with RAG and developing AI agents that test code fixes.
             </motion.p>
 
             {/* CTAs */}
@@ -99,7 +99,7 @@ export function HeroSection() {
             >
               <Image
                 src="/photo.jpg"
-                alt="Ghulam Mustafa — Senior Full-Stack &amp; Mobile Engineer"
+                alt="Ghulam Mustafa — Senior Full-Stack, Mobile &amp; AI Engineer"
                 fill
                 sizes="(max-width: 640px) 144px, 176px"
                 className="object-cover object-top"
@@ -147,7 +147,7 @@ export function HeroSection() {
             className="text-mono leading-relaxed"
             style={{ color: 'var(--color-text-muted)', fontSize: '0.65rem' }}
           >
-            SYSTEM_STACK_v4.0 · 5+ yrs production · React · React Native · Node.js · AI
+            5+ years · Web &amp; mobile · Backend APIs · Generative AI · LLMs
           </span>
         </motion.div>
       </motion.div>

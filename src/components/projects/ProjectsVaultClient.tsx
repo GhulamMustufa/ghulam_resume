@@ -41,8 +41,8 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
 
   const tabs: { key: FilterKey; label: string }[] = [
     { key: 'all', label: `All Systems (${counts.all})` },
-    { key: 'client', label: `Enterprise & Client (${counts.client})` },
-    { key: 'ai-systems', label: `Autonomous AI (${counts['ai-systems']})` },
+    { key: 'client', label: `Professional work (${counts.client})` },
+    { key: 'ai-systems', label: `AI projects (${counts['ai-systems']})` },
     { key: 'enterprise-rd', label: `Ops & GovTech R&D (${counts['enterprise-rd']})` },
   ]
 
@@ -66,13 +66,13 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
           className="text-mono mb-2"
           style={{ color: 'var(--color-accent-text)', fontSize: '0.7rem', letterSpacing: '0.16em' }}
         >
-          ⬡ ENGINEERING_VAULT · {items.length}_SYSTEMS
+          PORTFOLIO · {items.length} PROJECTS
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight" style={{ color: 'var(--color-text-main)' }}>
-          Production Case Studies &amp; AI R&amp;D Systems
+          Professional work &amp; independent projects
         </h1>
         <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-          Complete archive of enterprise mobile platforms, distributed SaaS backends, and deterministic AI architectures engineered for scale, security, and verifiable reliability.
+          Explore the products I’ve worked on, the parts I built and the experiments I ran to check whether an idea worked.
         </p>
 
         {/* Filter Chips */}
@@ -265,13 +265,13 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
             style={{ color: 'var(--color-accent-blue-text)' }}
           >
             <Sparkles size={13} />
-            GM LABS · COMMERCIAL ENGINEERING STUDIO
+            CONSULTING · GM LABS
           </p>
           <h3 className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>
-            Want these architectures deployed into your product?
+            Working on a similar problem?
           </h3>
           <p className="mt-1 text-sm" style={{ color: 'var(--color-text-muted)' }}>
-            Partner directly with Ghulam Mustafa &amp; GM Labs via fixed-scope 2-week architecture sprints or monthly retainers.
+            Through GM Labs, I offer project development, two-week technical reviews and ongoing engineering support.
           </p>
         </div>
 

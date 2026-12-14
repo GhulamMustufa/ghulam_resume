@@ -24,13 +24,13 @@ export function ProjectsSection() {
             className="text-mono mb-1"
             style={{ color: 'var(--color-accent-text)', fontSize: '0.65rem', letterSpacing: '0.18em' }}
           >
-            ⬡ SELECTED_PROJECTS
+            ⬡ PORTFOLIO
           </p>
           <h2
             className="text-section-title font-bold"
             style={{ color: 'var(--color-text-main)' }}
           >
-            Production case studies
+            Selected projects
           </h2>
         </div>
         <Link
@@ -191,13 +191,13 @@ export function ProjectsSection() {
       {/* Vault Link Banner */}
       <div className="mt-5 flex flex-col sm:flex-row items-center justify-between gap-3 rounded-xl px-4 py-3" style={{ background: 'var(--color-bg-subtle)', border: '1px solid var(--color-border-default)' }}>
         <p className="text-xs sm:text-sm" style={{ color: 'var(--color-text-secondary)' }}>
-          Showing <strong style={{ color: 'var(--color-text-main)' }}>{featuredProjects.length}</strong> flagship systems. View {projects.length - featuredProjects.length} more AI R&amp;D, smart infrastructure &amp; enterprise builds in the archive.
+          Showing <strong style={{ color: 'var(--color-text-main)' }}>{featuredProjects.length}</strong> projects here. The archive includes {projects.length - featuredProjects.length} more examples from my professional work and independent research.
         </p>
         <Link
           href="/projects"
           className="subtle-button shrink-0 inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold"
         >
-          View All {projects.length} Systems
+          View all {projects.length} projects
           <ArrowRight size={13} />
         </Link>
       </div>

@@ -55,13 +55,13 @@ export function ContactSection() {
               className="cta-title text-section-title font-bold"
               style={{ letterSpacing: '-0.02em', lineHeight: 1.1 }}
             >
-              Let&apos;s build something{' '}
-              <span style={{ fontStyle: 'italic' }}>extraordinary</span>{' '}
-              together.
+              Have a{' '}
+              <span style={{ fontStyle: 'italic' }}>role or project</span>{' '}
+              in mind?
             </h2>
 
             <p className="cta-body text-body-lg mt-4 max-w-xl">
-              Available for remote senior roles and high-impact product builds. I work best where performance, reliability, and outcomes are non-negotiable.
+              I’m open to senior remote roles and contract projects in full-stack, mobile and AI engineering. Tell me about your team, the work and your time zone.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -132,17 +132,17 @@ export function ContactSection() {
             className="text-section-title max-w-2xl font-bold"
             style={{ color: 'var(--color-text-main)', letterSpacing: '-0.02em' }}
           >
-            Let&apos;s build something{' '}
-            <span style={{ color: 'var(--color-cta-bg)', fontStyle: 'italic' }}>extraordinary</span>{' '}
-            together.
+            Have a{' '}
+            <span style={{ color: 'var(--color-cta-bg)', fontStyle: 'italic' }}>role or project</span>{' '}
+            in mind?
           </h2>
 
           <p
             className="text-body-lg mt-3 max-w-2xl"
             style={{ color: 'var(--color-text-muted)' }}
           >
-            Available for remote senior roles and high-impact product builds. I work best
-            where performance, reliability, and outcomes are non-negotiable.
+            I’m open to senior remote roles and contract projects in full-stack, mobile and AI engineering.
+            Tell me about your team, the work and your time zone.
           </p>
 
           {/* Contact detail cards */}

@@ -10,8 +10,8 @@ export function EducationSection() {
     <section id="education" className="section-space scroll-mt-20">
       <SectionHeading
         eyebrow="Education"
-        title="Academic foundation"
-        description="Computer science degree with a strong focus on software engineering fundamentals."
+        title="Education"
+        description="My degree focused on computer science and software engineering."
       />
 
       <div className="grid gap-4 md:grid-cols-2">

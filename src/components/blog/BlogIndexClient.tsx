@@ -47,10 +47,10 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
           ⬡ ENGINEERING_DEEP_DIVES · {posts.length}_ARTICLES
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight" style={{ color: 'var(--color-text-main)' }}>
-          Architecture Notes &amp; Production Benchmarks
+          Engineering notes
         </h1>
         <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-          First-hand engineering breakdowns on deterministic AI guardrails, financial ledger invariants, sandboxed code verification, and scaling React Native to 100K+ users.
+          I write about problems I’ve worked on, from speeding up React Native apps to checking invoice matches and testing AI-generated fixes in Docker.
         </p>
 
         {/* Controls */}
@@ -214,13 +214,13 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
             style={{ color: 'var(--color-accent-blue-text)' }}
           >
             <Sparkles size={13} />
-            ENGINEERING IN PRODUCTION · GM LABS
+            CONSULTING · GM LABS
           </p>
           <h3 className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>
-            Need these architectures shipped in a 2-week sprint?
+            Want to discuss a problem in your app?
           </h3>
           <p className="mt-1 text-sm" style={{ color: 'var(--color-text-muted)' }}>
-            Partner directly with Ghulam Mustafa &amp; GM Labs for deterministic AI pipelines, React Native optimization, and SaaS architecture.
+            I work with teams on React Native performance, SaaS development and AI integrations through GM Labs.
           </p>
         </div>
 

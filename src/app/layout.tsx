@@ -23,20 +23,20 @@ const SITE_URL = 'https://ghulam-mustafa.com'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Ghulam Mustafa | Senior Software Engineer | Web, Mobile & AI',
+    default: 'Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
     template: '%s | Ghulam Mustafa',
   },
   description:
-    'Senior Software Engineer building production-grade SaaS, web/mobile applications, backend systems, and AI-powered products across the full stack.',
+    'Ghulam Mustafa builds web and mobile apps and integrates generative AI, including LLMs, retrieval-augmented generation (RAG) and AI agents.',
   authors: [{ name: 'Ghulam Mustafa' }],
 
   openGraph: {
     title: {
-      default: 'Ghulam Mustafa | Senior Software Engineer | Web, Mobile & AI',
+      default: 'Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
       template: '%s | Ghulam Mustafa',
     },
     description:
-      'Senior Software Engineer building production-grade SaaS, web/mobile applications, backend systems, and AI-powered products across the full stack.',
+      'Ghulam Mustafa builds web and mobile apps and integrates generative AI, including LLMs, retrieval-augmented generation (RAG) and AI agents.',
     type: 'website',
     url: SITE_URL,
     siteName: 'Ghulam Mustafa — Portfolio',
@@ -45,17 +45,17 @@ export const metadata: Metadata = {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Ghulam Mustafa | Senior Software Engineer',
+        alt: 'Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: {
-      default: 'Ghulam Mustafa | Senior Software Engineer | Web, Mobile & AI',
+      default: 'Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
       template: '%s | Ghulam Mustafa',
     },
-    description: 'Senior Software Engineer building production-grade SaaS, web/mobile applications, backend systems, and AI-powered products across the full stack.',
+    description: 'Ghulam Mustafa builds web and mobile apps and integrates generative AI, including LLMs, retrieval-augmented generation (RAG) and AI agents.',
     images: ['/og-image.jpg'],
   },
 
@@ -87,9 +87,9 @@ const jsonLd = {
       '@type': 'Person',
       '@id': 'https://ghulam-mustafa.com/#person',
       name: 'Ghulam Mustafa',
-      jobTitle: 'Senior Software Engineer & Principal Systems Architect',
+      jobTitle: 'Senior Full-Stack, Mobile & AI Engineer',
       description:
-        'Senior Software Engineer building production-grade SaaS, React Native mobile apps, distributed backends, and deterministic AI systems.',
+        'Ghulam Mustafa builds web and mobile apps and integrates generative AI, including LLMs, retrieval-augmented generation (RAG) and AI agents.',
       image: 'https://ghulam-mustafa.com/photo.jpg',
       url: SITE_URL,
       email: 'hello@ghulam-mustafa.com',
@@ -111,8 +111,10 @@ const jsonLd = {
         'pgvector RAG',
         'Model Context Protocol (MCP)',
         'LangGraph',
-        'Autonomous AI Systems',
-        'Deterministic AI Guardrails',
+        'Generative AI',
+        'LLM integration',
+        'AI agents',
+        'AI output validation',
         'SaaS Architecture',
         'OpenAI API',
         'Firebase',

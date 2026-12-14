@@ -31,7 +31,7 @@ export function AgencyHeader() {
   }, [mobileMenuOpen])
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/[0.06] bg-[#070A10]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-[var(--line)] bg-[var(--page)]/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link 
@@ -46,8 +46,8 @@ export function AgencyHeader() {
             <span className="font-mono text-base font-bold tracking-wider text-white">
               GM LABS
             </span>
-            <span className="text-[0.62rem] font-mono tracking-widest text-blue-400/90 -mt-0.5 uppercase">
-              AI &amp; SYSTEMS STUDIO
+            <span className="text-xs font-mono tracking-widest text-blue-400/90 -mt-0.5 uppercase">
+              SOFTWARE STUDIO
             </span>
           </div>
         </Link>
@@ -68,7 +68,7 @@ export function AgencyHeader() {
         <div className="flex items-center gap-2.5">
           <Link
             href="/agency#contact"
-            className="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm hover:bg-blue-500 transition-all hover:scale-[1.02]"
+            className="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm hover:bg-[#245bd1] transition-all hover:scale-[1.02]"
           >
             Start a Project
             <ArrowUpRight size={14} />
@@ -89,9 +89,9 @@ export function AgencyHeader() {
 
       {/* Mobile Drawer Overlay */}
       {mobileMenuOpen && (
-        <div className="fixed inset-x-0 top-[53px] bottom-0 z-50 bg-[#070A10]/95 backdrop-blur-xl border-t border-white/[0.08] px-5 py-6 flex flex-col justify-between overflow-y-auto md:hidden">
+        <div className="fixed inset-x-0 top-[53px] bottom-0 z-50 bg-[var(--page)]/95 backdrop-blur-xl border-t border-[var(--line)] px-5 py-6 flex flex-col justify-between overflow-y-auto md:hidden">
           <nav className="space-y-4">
-            <p className="text-[0.68rem] font-mono uppercase tracking-widest text-slate-500 font-bold px-2">
+            <p className="text-xs font-mono uppercase tracking-widest text-slate-500 font-bold px-2">
               Navigation
             </p>
             <div className="flex flex-col space-y-1">
@@ -146,8 +146,8 @@ export function AgencyHeader() {
               </Link>
             </div>
 
-            <div className="pt-3 border-t border-white/[0.08] flex flex-col space-y-1">
-              <p className="text-[0.68rem] font-mono uppercase tracking-widest text-slate-500 font-bold px-2 mb-1">
+            <div className="pt-3 border-t border-[var(--line)] flex flex-col space-y-1">
+              <p className="text-xs font-mono uppercase tracking-widest text-slate-500 font-bold px-2 mb-1">
                 Legal &amp; Portfolio
               </p>
               <Link
@@ -187,16 +187,16 @@ export function AgencyHeader() {
             </div>
           </nav>
 
-          <div className="pt-6 border-t border-white/[0.08] space-y-3">
+          <div className="pt-6 border-t border-[var(--line)] space-y-3">
             <Link
               href="/agency#contact"
               onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center gap-2 rounded-xl bg-blue-600 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 active:bg-blue-500 transition-colors"
             >
-              Start a Project Discovery
+              Start a Project
               <ArrowUpRight size={16} />
             </Link>
-            <p className="text-center font-mono text-[0.65rem] text-slate-500">
+            <p className="text-center font-mono text-xs text-slate-500">
               Q4 ENGAGEMENTS OPEN · RESPONSE WITHIN 24H
             </p>
           </div>

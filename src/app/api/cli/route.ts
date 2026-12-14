@@ -25,15 +25,15 @@ const C = {
 export async function GET() {
   const resume = `
 ${C.bold}${C.brightCyan}GHULAM MUSTAFA${C.reset}
-${C.gray}Senior Full-Stack & AI Engineer${C.reset}
+${C.gray}Senior Full-Stack, Mobile & AI Engineer${C.reset}
 
 ${C.bold}${C.brightYellow}> ABOUT${C.reset}
-  Specializing in React, Next.js, React Native, Node.js, and LLM integrations.
-  Proven track record of shipping high-performance, scalable products for 
-  B2B enterprises, fintech startups, and high-traffic consumer apps.
+  I work with React, Next.js, React Native, Node.js and AI APIs.
+  I’ve built mobile and web features for small businesses,
+  warehouse teams and investors.
 
 ${C.bold}${C.brightYellow}> EXPERIENCE${C.reset}
-  ${C.bold}Senior Full-Stack & AI Engineer${C.reset} @ Early-Stage Startups (2026-Present)
+  ${C.bold}Senior Full-Stack, Mobile & AI Engineer${C.reset} @ Early-Stage Startups (2026-Present)
   ${C.bold}Senior Software Engineer${C.reset}        @ Lumida Wealth (2025-2026)
   ${C.bold}Software Engineer${C.reset}               @ Udhaar Book (2022-2025)
   ${C.bold}Mobile App Developer${C.reset}            @ Unilever Pakistan (2022-2024)
@@ -43,7 +43,7 @@ ${C.bold}${C.brightYellow}> TOP SKILLS${C.reset}
   ${C.green}Frontend:${C.reset} React, Next.js, TypeScript, TailwindCSS
   ${C.green}Backend:${C.reset}  Node.js, PostgreSQL, Prisma, NestJS
   ${C.green}Mobile:${C.reset}   React Native, Expo, Hermes, Offline-First
-  ${C.green}AI & LLM:${C.reset} OpenAI API, Prompt Engineering, RAG, Streaming APIs
+  ${C.green}AI & LLM:${C.reset} Generative AI, LLMs, OpenAI API, RAG, AI agents, MCP
 
 ${C.bold}${C.brightYellow}> CONTACT & LINKS${C.reset}
   Email:    hello@ghulam-mustafa.com

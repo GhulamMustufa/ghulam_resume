@@ -13,7 +13,7 @@ export function ServicesSection() {
       <SectionHeading
         eyebrow="Services"
         title="What I build for clients"
-        description="Available for freelance engagements, contract work, and product collaborations — fixed-scope or ongoing."
+        description="I also take on contract work, from a single feature to ongoing development with a product team."
       />
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

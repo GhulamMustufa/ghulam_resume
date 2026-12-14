@@ -16,9 +16,9 @@ export function AIFocusSection() {
   return (
     <section id="ai-focus" className="section-space scroll-mt-20">
       <SectionHeading
-        eyebrow="AI Direction"
-        title="Current direction: Deterministic AI & Agentic Systems"
-        description="Production LLM workflows shipped at Lumida Wealth alongside deterministic financial guardrails, pgvector RAG pipelines, and sandboxed MCP agent architectures via GM Labs."
+        eyebrow="AI engineering"
+        title="Generative AI, LLMs and agents"
+        description="At Lumida Wealth, I integrated the OpenAI API into an investment dashboard. In my own projects, I use retrieval-augmented generation (RAG) for document search and test how AI agents use tools."
       />
 
       <div className="grid gap-4 md:grid-cols-3">

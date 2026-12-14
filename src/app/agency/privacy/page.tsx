@@ -1,3 +1,4 @@
+import styles from '../brand.module.css'
 import React from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function AgencyPrivacyPage() {
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+    <div className={styles.legal + ' max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16'}>
       {/* Back button */}
       <Link
         href="/"
@@ -25,7 +26,7 @@ export default function AgencyPrivacyPage() {
         Back to GM Labs
       </Link>
 
-      <div className="border-b border-white/[0.08] pb-6 mb-8 sm:mb-10">
+      <div className="border-b border-[var(--line)] pb-6 mb-8 sm:mb-10">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-3">
           <Lock size={13} />
           DATA PROTECTION &amp; PRIVACY
@@ -38,7 +39,7 @@ export default function AgencyPrivacyPage() {
         </p>
       </div>
 
-      <div className="space-y-8 sm:space-y-10 text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">
+      <div className="space-y-8 sm:space-y-10 text-base text-slate-300 leading-relaxed font-sans">
         {/* Section 1 */}
         <section className="space-y-3">
           <h2 className="text-lg font-bold text-white tracking-tight">1. Introduction &amp; Scope</h2>
@@ -76,7 +77,7 @@ export default function AgencyPrivacyPage() {
             <p className="font-semibold text-white mb-1">
               Zero Public AI Training Guarantee:
             </p>
-            <p className="text-xs text-slate-300">
+            <p className="text-base text-slate-300">
               We strictly guarantee that your proprietary source code, internal schemas, API payloads, and project documentation are <strong>never used to train public machine learning models</strong>. Any LLM tooling utilized during development employs enterprise zero-data-retention APIs.
             </p>
           </div>
@@ -141,7 +142,7 @@ export default function AgencyPrivacyPage() {
           <p>
             If you have questions or concerns regarding this Privacy Policy or our security practices, please reach out to:
           </p>
-          <div className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-4 font-mono text-xs text-slate-300 space-y-1.5">
+          <div className="rounded-xl border border-[var(--line)] bg-[var(--card)] p-4 font-mono text-base text-slate-300 space-y-1.5">
             <p><strong className="text-white">Operating Entity:</strong> {agencyBrand.legalName}</p>
             <p><strong className="text-white">Operational Hubs:</strong> Karachi, Pakistan &amp; Kuala Lumpur, Malaysia (Remote-First Digital Practice)</p>
             <p><strong className="text-white">Data Protection Officer:</strong> Ghulam Mustafa</p>

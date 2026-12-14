@@ -29,14 +29,14 @@ export function SkillsSection() {
             className="text-section-title font-bold"
             style={{ color: 'var(--color-text-main)' }}
           >
-            Technical proficiencies
+            Technical skills
           </h2>
         </div>
         <span
           className="text-mono hidden sm:inline"
           style={{ color: 'var(--color-text-muted)', fontSize: '0.65rem', letterSpacing: '0.14em' }}
         >
-          SYSTEM_STACK_v4.0
+          LANGUAGES &amp; TOOLS
         </span>
       </div>
 

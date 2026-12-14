@@ -23,14 +23,14 @@ export async function GET() {
   const lines: string[] = [
     '# Ghulam Mustafa & GM Labs — Complete Knowledge Index',
     '',
-    '> Comprehensive, machine-readable technical profile for Ghulam Mustafa (Senior Software Engineer & Principal Systems Architect) and GM Labs (boutique software engineering and autonomous AI systems studio).',
+    '> Ghulam Mustafa is a senior full-stack, mobile and AI engineer. He runs GM Labs, an independent studio for web, mobile and generative AI application development, including LLM integration, RAG and AI agents.',
     '',
     '## Identity & Contact',
     '- Name: Ghulam Mustafa',
-    `- Studio / Agency: ${agencyBrand.name} (https://agency.ghulam-mustafa.com)`,
+    `- Studio: ${agencyBrand.name} (https://agency.ghulam-mustafa.com)`,
     '- Personal Site: https://ghulam-mustafa.com',
     `- Direct Email: ${agencyBrand.email}`,
-    `- Hubs: ${agencyBrand.hubs}`,
+    `- Locations: ${agencyBrand.hubs}`,
     '- GitHub: https://github.com/GhulamMustufa',
     '- LinkedIn: https://www.linkedin.com/in/ghulam909',
     '',
@@ -42,7 +42,7 @@ export async function GET() {
       ...exp.outcomes.map((o) => `  - ${o}`),
       '',
     ]),
-    '## Production Case Studies & R&D Systems',
+    '## Professional work and independent projects',
     ...projects.flatMap((p) => {
       const problem = textOf(p.problem, p.shortProblem)
       const solution = textOf(p.solution, p.shortSolution)
@@ -55,7 +55,7 @@ export async function GET() {
         ...(problem ? [`- Problem: ${problem}`] : []),
         ...(solution ? [`- Solution: ${solution}`] : []),
         ...(result ? [`- Result: ${result}`] : []),
-        `- Verified Metrics: ${p.metrics.join(' | ')}`,
+        `- Project highlights: ${p.metrics.join(' | ')}`,
         `- Stack: ${p.stack.join(', ')}`,
         '',
       ]

@@ -30,39 +30,39 @@ export const navItems = [
 export const heroStats: Stat[] = [
   { value: '0 rollbacks', label: '6+ consecutive sprints — Lumida Wealth' },
   { value: '100K+', label: 'Active users — Udhaar Book' },
-  { value: '40%', label: 'App startup speed — Udhaar Book' },
+  { value: '40%', label: 'Less startup time — Udhaar Book' },
   { value: '50%', label: 'API latency cut — Dastgyr' },
 ]
 
 export const keyAchievements: Achievement[] = [
   {
     metric: 'Zero rollbacks',
-    statement: 'Delivered optimised investor features on a fast monthly sprint cadence — zero production rollbacks across 6+ consecutive releases on a live high-net-worth investor platform.',
+    statement: 'I worked on portfolio tracking and sign-in across web, iOS and Android. Our team went six consecutive sprints without rolling back a production release.',
     company: 'Lumida Wealth',
   },
   {
-    metric: '100K+ users impacted',
-    statement: 'Built and maintained critical ledger, payment, and credit features used daily by 100K+ SMB users — while cutting app startup by 40% through Hermes tuning, FlatList virtualisation, and strategic memoisation.',
+    metric: '100K+ active users',
+    statement: 'I built ledger, credit and payment features for small businesses. Profiling startup with Flipper helped me reduce load time by 40% with Hermes tuning, list virtualization and memoization.',
     company: 'Udhaar Book',
   },
   {
     metric: '30% more engagement',
-    statement: "Grew user engagement on Unilever's nationwide B2B retail app through targeted UX redesigns and onboarding flow optimisation.",
+    statement: "I simplified onboarding and revised the ordering experience for distributors using Roll in Pakistan.",
     company: "Unilever 'Roll'",
   },
   {
-    metric: 'End-to-end delivery',
-    statement: "Acted as a critical individual contributor on Roll — owning full sprint cycles end-to-end and consistently shipping fast, impactful features that kept the platform responsive to distributor demands.",
+    metric: 'Feature development',
+    statement: "On Roll, I took features from planning through testing and release. I also used Sentry reports to track down failures in the field.",
     company: "Unilever 'Roll'",
   },
   {
-    metric: '50% faster APIs',
-    statement: 'Contributed to backend optimisations that halved API response times and enabled the platform to handle 3× the order volume with no additional infrastructure.',
+    metric: '50% lower API latency',
+    statement: 'I helped the backend team optimize Node.js and PostgreSQL services. The platform handled three times the traffic on the existing infrastructure.',
     company: 'Dastgyr',
   },
   {
     metric: '5% → 2% crash rate',
-    statement: 'Halved mobile crash rate across three React Native apps through Crashlytics monitoring, structured error handling, and native module fixes.',
+    statement: 'I used Crashlytics to trace failures to native modules and added structured error handling across the React Native apps.',
     company: 'Dastgyr',
   },
 ]
@@ -71,22 +71,22 @@ export const projects: Project[] = [
   {
     slug: 'devfix',
     title: 'DevFix 🛠️',
-    category: 'Autonomous AI Agent',
+    category: 'AI agents · Developer tools',
     track: 'ai-systems',
     showOnHomepage: true,
     repoUrl: 'https://github.com/GhulamMustufa/devfix',
     problem: (
       <div className="flex flex-col gap-4">
-        <p>The dreaded <i>&quot;It works on my machine&quot;</i> syndrome. When a developer clones a repository and the build fails due to missing dependencies, cryptic errors, or lockfile mismatches, they spend hours Googling stack traces.</p>
-        <p>Existing AI tools like Copilot fail here because they rely purely on text generation, guessing the fix without proving it works. Giving an AI access to run arbitrary bash commands on your host laptop to test its fix is incredibly dangerous.</p>
+        <p>A fresh checkout fails to build, even though a teammate says <i>“It works on my machine.”</i> A missing dependency or an out-of-date lockfile can be hard to spot in a long error log.</p>
+        <p>I wanted a way to test a proposed fix without letting a model run commands directly on my laptop.</p>
       </div>
     ),
     solution: (
       <div className="flex flex-col gap-4">
-        <p>Built <strong>DevFix</strong>, an open-source agentic workflow available via NPM that detects, diagnoses, and fixes broken environments autonomously.</p>
+        <p>I built <strong>DevFix</strong>, an open-source npm tool that reads a build failure, proposes a repair and tries it in a temporary environment.</p>
         <ul className="list-disc pl-5 space-y-2">
-          <li><strong>Self-Verifying Deterministic Layer:</strong> DevFix runs your test suite (<code>npm run build</code>). The agent only completes its task when the environment proves the fix works.</li>
-          <li><strong>Isolated Sandboxing:</strong> All AI execution runs inside a secure, ephemeral Docker container to protect the host machine.</li>
+          <li><strong>Build check.</strong> DevFix runs the project’s build command, such as <code>npm run build</code>. It reports success only when that command passes.</li>
+          <li><strong>Isolation.</strong> The agent runs commands inside a temporary Docker container.</li>
         </ul>
         <div className="mt-4 p-4 rounded-lg bg-[var(--color-bg-subtle)] border border-[var(--color-border-default)]">
           <p className="font-mono text-xs text-[var(--color-text-muted)] mb-3">ARCHITECTURE: Sandboxed Verification Loop</p>
@@ -102,61 +102,61 @@ export const projects: Project[] = [
     ),
     result: (
       <div className="flex flex-col gap-4">
-        <p>Achieved an <strong>80% autonomous recovery rate</strong> on a rigorous 10-case failure benchmark of severely broken environments (dependency clashes, lockfile errors, missing env vars).</p>
-        <p>Proved a massive AI thesis: Giving an LLM a massive token context window is useless for debugging local dependencies. Verification is infinitely more important than generation.</p>
+        <p>DevFix restored the build in <strong>8 of 10 test cases</strong> covering dependency conflicts, lockfile errors and missing environment variables.</p>
+        <p>A passing build answers one question. To check that the application still behaves correctly, the project also needs functional tests.</p>
       </div>
     ),
-    shortProblem: "The dreaded 'It works on my machine' syndrome. Existing AI tools guess fixes instead of verifying them.",
-    shortSolution: "Built an open-source agentic workflow that executes fixes in a secure Docker sandbox and actively verifies build success.",
-    shortResult: "Achieved an 80% autonomous recovery rate on severely broken local development environments.",
-    metrics: ['80% autonomous recovery rate', '10-case rigorous benchmark', 'Docker Sandboxing', 'Self-Verifying Agent'],
+    shortProblem: "A project builds for one developer and fails for another. The challenge is testing a fix without changing the host machine.",
+    shortSolution: "I built an npm tool that tries a fix in Docker and runs the build again.",
+    shortResult: "DevFix restored 8 of 10 broken builds in my test set.",
+    metrics: ['8 of 10 builds fixed', '10 build failures tested', 'Docker Sandboxing', 'Self-Verifying Agent'],
     stack: ['TypeScript', 'Node.js', 'Docker', 'OpenAI API', 'Bash/Shell Automation'],
     url: 'https://devfix.ghulam-mustafa.com',
     image: '/projects/devfix.jpg',
   },
   {
     slug: 'omnibid',
-    title: 'OmniBid Intelligence Engine',
-    category: 'AI Pipeline & SaaS',
+    title: 'OmniBid',
+    category: 'LLM integration · SaaS',
     track: 'ai-systems',
     showOnHomepage: true,
     repoUrl: 'https://github.com/GhulamMustufa/omnibid',
     problem: (
       <div className="flex flex-col gap-4">
-        <p>Finding good freelance jobs on platforms like Upwork is exhausting. Many jobs are scams, have insulting budgets, or use legacy technologies. Applying to them wastes hours of time and real money (Connects).</p>
-        <p>Standard AI models are prone to hallucination—if a client posts a job without a budget, standard LLMs will confidently guess or invent details instead of flagging missing data.</p>
+        <p>Before spending Upwork Connects on a proposal, I want to know whether the job fits my skills and budget and whether the listing looks suspicious.</p>
+        <p>A missing budget is especially tricky. If a model invents one, it can change the recommendation.</p>
       </div>
     ),
     solution: (
       <div className="flex flex-col gap-4">
-        <p>Built <strong>OmniBid</strong>, an autonomous AI pipeline that ingests job alerts, filters out scams, and drafts hyper-personalized proposals. It operates on a strict rule: <strong>Code enforces boundaries; the AI only reasons.</strong></p>
+        <p>I built <strong>OmniBid</strong> to review job alerts and draft proposals. Its main rule is simple. <strong>Leave missing information unknown.</strong></p>
         <ul className="list-disc pl-5 space-y-2">
-          <li><strong>Deterministic Gates:</strong> Code automatically blocks scams and bad budgets before the AI is even called, preventing prompt injection attacks.</li>
-          <li><strong>Confidence Calibration:</strong> Forces the AI to output <code>MAYBE</code> and downgrade its confidence score if critical job details are missing.</li>
-          <li><strong>Claim Verifier:</strong> Anti-hallucination layer checks every proposed sentence against a frozen snapshot of the freelancer&apos;s real profile.</li>
+          <li><strong>Screening.</strong> Rules flag suspicious instructions and exclude jobs below the budget threshold before a model reviews them.</li>
+          <li><strong>Uncertainty.</strong> A listing with missing details gets a <code>MAYBE</code> decision and a lower confidence score.</li>
+          <li><strong>Profile checks.</strong> The tool compares claims in the draft with a saved copy of the freelancer’s profile.</li>
         </ul>
         <div className="mt-4 p-4 rounded-lg bg-[var(--color-bg-subtle)] border border-[var(--color-border-default)]">
-          <p className="font-mono text-xs text-[var(--color-text-muted)] mb-3">ARCHITECTURE: Anti-Hallucination Pipeline</p>
+          <p className="font-mono text-xs text-[var(--color-text-muted)] mb-3">ARCHITECTURE: Proposal checks</p>
           <div className="flex flex-col gap-2 font-mono text-sm">
             <div className="flex items-center gap-2"><span className="text-[var(--color-accent-blue-text)]">→</span> Job Alert Ingestion</div>
-            <div className="flex items-center gap-2"><span className="text-[var(--color-accent-blue-text)]">→</span> <strong>Deterministic Gates</strong> (Blocks scams/low budgets instantly)</div>
+            <div className="flex items-center gap-2"><span className="text-[var(--color-accent-blue-text)]">→</span> <strong>Listing filters</strong> (Flags suspicious posts and low budgets)</div>
             <div className="flex items-center gap-2"><span className="text-[var(--color-accent-blue-text)]">→</span> LLM Reasoning Engine</div>
             <div className="flex items-center gap-2"><span className="text-[var(--color-accent-blue-text)]">→</span> Confidence Calibrator (Downgrades vague jobs)</div>
-            <div className="flex items-center gap-2"><span className="text-[var(--color-accent-blue-text)]">✓</span> Claim Verifier (Strips hallucinations)</div>
+            <div className="flex items-center gap-2"><span className="text-[var(--color-accent-blue-text)]">✓</span> Check claims against the saved profile</div>
           </div>
         </div>
       </div>
     ),
     result: (
       <div className="flex flex-col gap-4">
-        <p>Developed a 28-Job &quot;Golden Benchmark Suite&quot; to ruthlessly test the AI against real-world scams and injection attacks.</p>
-        <p>Achieved <strong>96.4% Decision Accuracy</strong> (27/28 correct), with a <strong>100% block rate</strong> against prompt injection and scam jobs. Execution time averages 7.9 seconds per job.</p>
+        <p>I put together 28 job listings to test decisions on incomplete posts, suspected scams and prompt injection attempts.</p>
+        <p>OmniBid made <strong>27 correct decisions out of 28</strong> and flagged <strong>all scam and injection examples</strong> in that set. Processing averaged 7.9 seconds per listing.</p>
       </div>
     ),
-    shortProblem: "Finding freelance jobs is exhausting. Many jobs are scams, have bad budgets, and standard LLMs hallucinate missing job details.",
-    shortSolution: "Built an autonomous AI pipeline with strict deterministic gates to block scams and an anti-hallucination claim verifier.",
-    shortResult: "Achieved 96.4% decision accuracy on a 28-job Golden Benchmark Suite with 100% scam rejection.",
-    metrics: ['96.4% Decision Accuracy', '100% Scam Rejection', '7.9s Average Run Time', 'Zero Hallucinations'],
+    shortProblem: "An incomplete job listing can lead to a proposal based on a budget or requirement the client never mentioned.",
+    shortSolution: "I built a tool that screens job alerts, flags missing details and checks draft proposals against a saved profile.",
+    shortResult: "OmniBid made the expected decision on 27 of 28 sample listings.",
+    metrics: ['27/28 decisions correct', 'All sample scams flagged', '7.9s Average Run Time', 'Profile checks'],
     stack: ['Next.js 16', 'TypeScript', 'Prisma', 'SQLite', 'MCP'],
     url: 'https://omnibid.ghulam-mustafa.com',
     image: '/projects/omnibid.jpg',
@@ -164,22 +164,22 @@ export const projects: Project[] = [
   {
     slug: 'borderless-ai',
     title: 'Borderless AI Copilot',
-    category: 'Full-Stack RAG Product',
+    category: 'Generative AI · RAG',
     track: 'ai-systems',
     showOnHomepage: true,
     repoUrl: 'https://github.com/GhulamMustufa/borderless-ai',
     problem: (
       <div className="flex flex-col gap-4">
-        <p>Immigration rules are overly complex, constantly changing, and vary drastically across 70+ countries. Finding out which visas you qualify for requires hiring expensive lawyers, and most free online assessments are lead-generation scams.</p>
+        <p>Someone comparing visa routes needs to see what counts toward a score, which requirements they might miss and where to check the official guidance.</p>
       </div>
     ),
     solution: (
       <div className="flex flex-col gap-4">
-        <p>Built an evidence-grounded immigration copilot combining <strong>deterministic eligibility scoring</strong> with <strong>RAG (Retrieval-Augmented Generation)</strong>.</p>
+        <p>I built Borderless AI with two separate parts. A <strong>rules engine</strong> calculates points. A <strong>retrieval-augmented chatbot</strong> helps users explore the guidance.</p>
         <ul className="list-disc pl-5 space-y-2">
-          <li><strong>Deterministic Rules Engine:</strong> Calculates exact points for systems like Canada&apos;s Express Entry or Germany&apos;s Chancenkarte based on hardcoded mathematical rules, not AI guesswork.</li>
-          <li><strong>RAG Chatbot:</strong> Vectorizes official government documents using Neon pgvector. The AI answers follow-up questions purely based on retrieved, official <code>.gov</code> and <code>.gc.ca</code> sources.</li>
-          <li><strong>What-If Simulator:</strong> Allows users to tweak their profile (e.g., increasing English score) and instantly recalculates global visa eligibility.</li>
+          <li><strong>Scoring.</strong> Code applies the points rules for routes such as Canada’s Express Entry and Germany’s Chancenkarte.</li>
+          <li><strong>Source lookup.</strong> I use pgvector on Neon to retrieve relevant passages from sources including <code>.gov</code> and <code>.gc.ca</code> sites for follow-up questions.</li>
+          <li><strong>What-if scenarios.</strong> Users can change a language test result and see how the score changes.</li>
         </ul>
         <div className="mt-4 p-4 rounded-lg bg-[var(--color-bg-subtle)] border border-[var(--color-border-default)]">
           <p className="font-mono text-xs text-[var(--color-text-muted)] mb-3">ARCHITECTURE: Hybrid Scoring & RAG</p>
@@ -195,13 +195,13 @@ export const projects: Project[] = [
     ),
     result: (
       <div className="flex flex-col gap-4">
-        <p>Successfully modeled 1,454 distinct visa pathways across 70+ countries into a unified mathematical scoring engine.</p>
-        <p>Launched a complete B2C SaaS product featuring Stripe monetization, Clerk authentication, and a scalable Next.js 14 architecture.</p>
+        <p>I modeled 1,454 visa pathways across 70+ countries. The results are a starting point for research. Applicants still need to check the official rules.</p>
+        <p>The Next.js app uses Clerk for sign-in and Stripe for payments.</p>
       </div>
     ),
-    shortProblem: "Immigration rules are overly complex, constantly changing, and finding qualified visa pathways often requires expensive legal consultation.",
-    shortSolution: "Built a full-stack Next.js product combining deterministic mathematical scoring with a pgvector-powered RAG chatbot.",
-    shortResult: "Successfully modeled 1,454 distinct visa pathways across 70+ countries into a highly accurate rules engine.",
+    shortProblem: "People comparing visa options need to know how each requirement affects their score.",
+    shortSolution: "I wrote scoring rules in code and used pgvector to retrieve government guidance for follow-up questions.",
+    shortResult: "The planning tool covers 1,454 visa pathways across 70+ countries.",
     metrics: ['1,454 Visa Pathways Modeled', '70+ Countries', 'Deterministic + RAG Hybrid', 'Full SaaS Architecture'],
     stack: ['Next.js 14', 'Neon (pgvector)', 'Clerk', 'Stripe', 'OpenAI'],
     url: 'https://borderless.ghulam-mustafa.com',
@@ -214,12 +214,12 @@ export const projects: Project[] = [
     track: 'client',
     showOnHomepage: true,
     problem:
-      'High-net-worth investors needed reliable portfolio visibility, secure access, and faster decision support across web and mobile.',
+      'Investors needed to sign in and track their holdings across web, iOS and Android.',
     solution:
-      'Shipped OAuth2-secured investor workflows, real-time portfolio sync, and LLM-powered insight experiences using OpenAI API across iOS, Android, and web.',
+      'I built OAuth2 sign-in and real-time portfolio sync, then integrated the OpenAI API to explain portfolio data alongside charts.',
     result:
-      'Zero production rollbacks across 6+ consecutive sprints with a consistent monthly release cadence. Reduced UI bug reports by 35% through WCAG 2.1 enforcement.',
-    metrics: ['0 rollbacks in 6+ sprints', '35% fewer UI bugs', 'Monthly release cadence'],
+      'The team released monthly and went 6+ sprints without a rollback. UI bug reports fell 35% after work on responsive layouts and accessibility.',
+    metrics: ['0 rollbacks in 6+ sprints', '35% fewer UI bugs', 'Monthly releases'],
     stack: ['React', 'React Native', 'Node.js', 'PostgreSQL', 'OpenAI API', 'OAuth2'],
     url: 'https://apps.apple.com/us/app/lumida-invest/id6753766251',
     image: '/projects/lumida.jpg',
@@ -231,11 +231,11 @@ export const projects: Project[] = [
     track: 'client',
     showOnHomepage: true,
     problem:
-      'SMB users faced slow app startup and unstable sessions while handling daily credit and payment operations on low-bandwidth networks.',
+      'On slow connections, shopkeepers could lose a session while recording a payment or checking a customer’s credit.',
     solution:
-      'Built offline-first sync with Firebase Realtime Database and optimised the React Native runtime via FlatList virtualisation, Hermes engine tuning, and strategic memoisation — profiled with Flipper.',
+      'I worked on the ledger and payments, helped migrate credit records to WatermelonDB and worked with Firebase sync. I profiled startup in Flipper and tuned Hermes, FlatList and component rendering.',
     result:
-      'Delivered a 40% faster startup, 25% drop-off reduction, and consistent monthly releases for 3 years across 100K+ active users.',
+      'Startup time fell 40% and session drop-off fell 25%. The team released monthly for three years on an app with over 100,000 active users.',
     metrics: ['100K+ active users', '40% faster load times', '25% drop-off reduction', 'sub-200ms UI response'],
     stack: ['React Native', 'Firebase', 'Hermes', 'Flipper', 'Node.js'],
     url: 'https://play.google.com/store/apps/details?id=com.oscarudhaarapp&hl=en',
@@ -248,106 +248,106 @@ export const projects: Project[] = [
     track: 'client',
     showOnHomepage: true,
     problem:
-      'Distributor ordering operations needed reliability and better UX to drive retailer engagement across Pakistan.',
+      'Distributors across Pakistan needed a simpler way to start using Roll and place retail orders.',
     solution:
-      'Maintained and scaled the app with targeted UX redesigns, onboarding optimisations, and Sentry-based proactive error monitoring with structured incident response.',
+      'Through Udhaar Book, I worked on onboarding and ordering screens. I added Sentry reporting and error boundaries to help the team diagnose failures.',
     result:
-      '30% engagement growth and 99.9% uptime across thousands of daily B2B distributor transactions nationwide.',
-    metrics: ['30% engagement growth', '99.9% uptime', 'Thousands of daily transactions'],
+      'Engagement rose 30% on a platform handling thousands of distributor transactions a day.',
+    metrics: ['30% engagement growth', 'Sentry monitoring', 'Thousands of daily transactions'],
     stack: ['React Native', 'Sentry', 'Mobile Performance Tuning'],
     url: 'https://play.google.com/store/apps/details?id=com.oscar_unilever_app&hl=en',
     image: '/projects/roll.jpg',
   },
   {
     slug: 'dastgyr',
-    title: 'Dastgyr Multi-App Commerce Engine',
-    category: 'Operational Commerce Infrastructure',
+    title: 'Dastgyr — Retail, warehouse and delivery apps',
+    category: 'B2B marketplace',
     track: 'client',
     showOnHomepage: true,
     problem:
-      'High-order-volume operations needed faster APIs and stable app performance across retailer, picker, and driver experiences.',
+      'Retailers, warehouse pickers and drivers relied on the same order data. Slow requests and crashes could interrupt any step.',
     solution:
-      'Built the picker app from scratch as sole developer. Contributed to driver and retailer app features alongside the engineering team. Collaborated on Node.js/PostgreSQL service optimisations and owned Crashlytics crash monitoring across all three apps.',
+      'I built the picker app on my own, worked with the team on retailer and driver features, and helped optimize Node.js and PostgreSQL services. I used Crashlytics to identify native module failures.',
     result:
-      'Cut API latency 50%, scaled 3× traffic with zero infrastructure changes, and reduced crash rate from 5% to 2% — all while processing 10K+ daily orders.',
-    metrics: ['10K+ daily orders', '50% faster API response', '3× traffic scaled', 'Crash rate 5%→2%', 'sub-200ms UI'],
+      'The team halved API response times and handled three times the traffic on the same infrastructure. The mobile crash rate fell from 5% to 2%.',
+    metrics: ['10K+ daily orders', '50% lower API latency', '3× traffic', 'Crash rate 5%→2%', 'sub-200ms UI'],
     stack: ['Node.js', 'PostgreSQL', 'React Native', 'Crashlytics', 'AWS'],
     url: 'https://play.google.com/store/apps/details?id=com.dstgyr.dastgyr',
     image: '/projects/dastgyr.jpg',
   },
   {
     slug: 'agentic-business-os',
-    title: 'Agentic Business OS — Deterministic Ledger',
-    category: 'Fintech Infra · Agentic OS',
+    title: 'Agentic Business OS — Invoice reconciliation',
+    category: 'Accounting software',
     track: 'ai-systems',
     showOnHomepage: true,
     repoUrl: 'https://github.com/GhulamMustufa/agentic_crm',
     problem:
-      'Finance and operations teams waste hundreds of hours manually parsing bank statements, reconciling invoices, and catching duplicate entries — yet letting an unconstrained LLM directly mutate financial balances risks silent accounting corruption.',
+      'Matching bank statements to invoices involves duplicate entries and ambiguous payments. A mistaken match can change a customer’s balance.',
     solution:
-      'Architected a multi-tenant Agentic Business OS enforcing one hard rule: AI suggests, deterministic math decides. LLM extraction proposes invoice matches while strict double-entry code guarantees Debits always equal Credits, routing sub-95% confidence entries to a 1-click human approval inbox.',
+      'I built a system where the model suggests a match and code checks that debits equal credits. Matches below 95% confidence go to a person for review. Each customer’s records stay separate.',
     result:
-      'Automated end-to-end bank reconciliation and exception triage with strict tenant isolation, immutable audit trails, and CI-verified deterministic financial invariants.',
+      'The system records reconciliation decisions in an audit log. Automated tests check the accounting rules on each build.',
     shortProblem:
-      'Unconstrained LLMs cannot safely mutate accounting ledgers without risking silent balance corruption or multi-tenant leaks.',
+      'An uncertain invoice match needs review before it affects a ledger.',
     shortSolution:
-      'Built a multi-tenant back-office OS pairing LLM extraction with deterministic double-entry math invariants and a <95% confidence human review queue.',
+      'I separated model suggestions from accounting checks and routed low-confidence matches to a reviewer.',
     shortResult:
-      'Zero silent balance mutations across automated reconciliation flows, backed by immutable audit logs and CI checks.',
-    metrics: ['Debits == Credits Invariant', '<95% Confidence Gate', 'Multi-Tenant Isolation', 'Immutable Audit Trail'],
+      'The system keeps an audit trail and tests that every posting balances.',
+    metrics: ['Balanced ledger entries', 'Review below 95%', 'Multi-Tenant Isolation', 'Immutable Audit Trail'],
     stack: ['TypeScript', 'Node.js', 'Double-Entry Ledger', 'Agentic Workflows', 'GitHub Actions'],
     url: 'https://github.com/GhulamMustufa/agentic_crm',
     image: '/projects/agentic-business-os.jpg',
   },
   {
     slug: 'townshippulse',
-    title: 'TownshipPulse — Autonomous Ops Copilot',
+    title: 'TownshipPulse — Maintenance reports',
     category: 'Smart Infrastructure · AI Vision',
     track: 'enterprise-rd',
     showOnHomepage: false,
     repoUrl: 'https://github.com/GhulamMustufa/townshippulse',
     problem:
-      'Large-scale master-planned townships face 72-hour lags between resident defect reports, duplicate contractor dispatches, and flood-risk escalation across thousands of acres.',
+      'Several residents can report the same issue. Dispatchers need to spot duplicates and prioritize flood risks before sending a contractor.',
     solution:
-      'Engineered a 4-agent autonomous pipeline ingesting WhatsApp & Web PWA reports: multimodal Vision verifies defects, 50m Haversine clustering merges duplicates, live Open-Meteo radar escalates storm risks (>30mm/h), JKR Schedule of Rates auto-computes repair budgets, and Before/After Vision audits work before escrow release.',
+      'I connected four agents to WhatsApp and web reports. They analyze photos, group reports within 50 meters and check Open-Meteo rainfall against a 30 mm/h threshold. The workflow estimates repairs using JKR rates and compares before-and-after photos.',
     result:
-      'Replaced 72-hour manual triage with a 4-second autonomous pipeline modeled on 9,000+ acre Malaysian township topologies at under RM 100/month infrastructure cost.',
-    metrics: ['4s Autonomous Pipeline', '50m Spatial Deduplication', 'JKR Costing Engine', 'Playwright E2E Suite'],
+      'In a model of a Malaysian township covering over 9,000 acres, the workflow processed a report in four seconds. Estimated infrastructure costs were under RM 100 per month.',
+    metrics: ['4s in simulation', '50m Spatial Deduplication', 'JKR Costing Engine', 'Playwright E2E Suite'],
     stack: ['Next.js', 'TypeScript', 'OpenAI Vision', 'Gemini Flash', 'Neon PostgreSQL', 'Open-Meteo'],
     url: 'https://townshippulse.vercel.app',
     image: '/projects/townshippulse.jpg',
   },
   {
     slug: 'asean-poc-architect',
-    title: 'ASEAN POC-Architect — Pilot Governance Engine',
+    title: 'ASEAN POC-Architect — Vendor pilot planning',
     category: 'Enterprise GovTech · Matching Systems',
     track: 'enterprise-rd',
     showOnHomepage: false,
     repoUrl: 'https://github.com/GhulamMustufa/asean-poc-architect',
     problem:
-      'Enterprise innovation teams and regulated banks spend 4–9 months scoping vendor pilots, often discovering PDPA, BNM RMIT, or MAS TRM compliance blockers too late.',
+      'Teams planning a vendor pilot need to spot data residency and policy issues before agreeing on the scope.',
     solution:
-      'Built an explainable 5-dimension deterministic vendor matching and pilot-governance engine covering skills, security posture, data residency, and live Singapore ACRA registry checks — enforcing draft/review/approval state transitions, field-level provenance tags, and structured 60-day RACI PDF exports.',
+      'I built a five-part vendor assessment covering skills, security and data residency, with Singapore ACRA lookups. Reviewers can trace fields to sources, approve drafts and export a 60-day plan with responsibilities.',
     result:
-      'Compressed months of fragmented startup vetting and compliance scoping into deterministic, audit-ready 60-day pilot blueprints backed by 28/28 passing automated tests.',
-    metrics: ['28/28 Automated Tests', '5-Dimension Deterministic Match', 'Live data.gov.sg ACRA API', 'PDPA / MAS TRM / RMIT'],
+      'The planner produces a PDF that teams can review together. All 28 automated tests passed in the project test run.',
+    metrics: ['28/28 Automated Tests', '5 vendor criteria', 'Live data.gov.sg ACRA API', 'PDPA / MAS TRM / RMIT'],
     stack: ['Next.js 16', 'TypeScript', 'Turbopack', 'jsPDF', 'data.gov.sg ACRA API'],
     url: 'https://github.com/GhulamMustufa/asean-poc-architect',
     image: '/projects/asean-poc-architect.jpg',
   },
   {
     slug: 'leadiq-ai',
-    title: 'LeadIQ AI — Distributed Revenue Intelligence',
+    title: 'LeadIQ AI — Account research',
     category: 'Distributed AI · B2B SaaS',
     track: 'ai-systems',
     showOnHomepage: false,
     repoUrl: 'https://github.com/GhulamMustufa/LeadIQ-Platform',
     problem:
-      'B2B outbound teams burn hours manually researching prospect websites and scoring account fit, while naive single-prompt scrapers hit rate limits and hallucinate capabilities.',
+      'Sales teams need to distinguish what a company actually says on its website from a model’s estimate of how well it fits.',
     solution:
-      'Architected a Turborepo monorepo combining Next.js 14 and NestJS with Redis/BullMQ worker queues and a dual-model pipeline: gpt-4o-mini extracts structured DOM facts while DeepSeek scores strategic opportunity fit against a Stripe-backed credit ledger.',
+      'I used Next.js and NestJS in a Turborepo workspace. Redis and BullMQ handle batches in the background. GPT-4o mini extracts facts from pages, and DeepSeek scores each account against those facts.',
     result:
-      'Concurrent batch prospecting pipeline decoupling scraping, structured fact extraction, and strategic scoring with zero UI blocking and strict billing enforcement.',
+      'Users can keep working while a batch runs. A Stripe credit ledger tracks usage separately from the scoring process.',
     metrics: ['Turborepo + NestJS', 'Redis + BullMQ Queues', 'Dual-Model AI Pipeline', 'Stripe Credit Ledger'],
     stack: ['Next.js 14', 'NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Stripe'],
     url: 'https://github.com/GhulamMustufa/LeadIQ-Platform',
@@ -360,11 +360,11 @@ export const projects: Project[] = [
     track: 'client',
     showOnHomepage: false,
     problem:
-      'Blockchain engineers are in critical global shortage, yet most learning resources are passive and theory-heavy — disconnected from real development environments and impossible to act on without external tooling.',
+      'Students need a place to try Bitcoin development exercises while they follow the course.',
     solution:
-      'Contributed to the React frontend of an interactive Bitcoin/blockchain learning platform — working alongside the Vaionex engineering team to build and maintain course interfaces, mentor booking flows, and the in-browser coding environment.',
+      'I worked with the Vaionex team on the React course screens, mentor bookings and an in-browser coding environment.',
     result:
-      'Platform grew into the leading Bitcoin education resource — integrated into the University of Exeter\'s official curriculum for 2+ consecutive years, showcased at BSV Global Blockchain Convention, and backed by Vaionex Corporation with a global developer community.',
+      'The University of Exeter used the platform in its curriculum for more than two years. The team also presented it at the BSV Global Blockchain Convention.',
     metrics: ['University of Exeter curriculum partner', 'Showcased at BSV Global Blockchain Convention', 'In-browser blockchain coding IDE', 'Freemium + mentor marketplace'],
     stack: ['React', 'Node.js', 'Bitcoin SV', 'Blockchain SDK', 'Google Analytics'],
     url: 'https://www.satolearn.com/',
@@ -377,11 +377,11 @@ export const projects: Project[] = [
     track: 'client',
     showOnHomepage: false,
     problem:
-      "Pakistan's retail supply chain was fragmented across opaque wholesale channels — retailers had no reliable way to verify supplier authenticity, compare prices transparently, or place bulk orders without physically visiting wholesale markets.",
+      "Retailers in Pakistan needed a way to compare wholesale prices, check suppliers and understand minimum order quantities.",
     solution:
-      'Built the Next.js storefront for Pakistan\'s largest B2B wholesale marketplace, connecting verified suppliers with retailers across 8+ product categories. Delivered wholesale pricing (up to 30% below retail), flexible MOQs, and a Sentry-monitored checkout experience with 3-day delivery across major cities.',
+      'I built the Next.js storefront for suppliers and shops across eight product categories. I worked on wholesale prices, minimum order quantities and checkout monitoring with Sentry.',
     result:
-      'A high-traffic B2B marketplace serving retail shop owners across Karachi, Lahore, and Islamabad — thousands of SKUs, a verified supplier network, and a performant Next.js frontend handling daily wholesale ordering volume at scale.',
+      'Shop owners in Karachi, Lahore and Islamabad could browse thousands of products and order from verified suppliers.',
     metrics: ['8+ product categories', 'Up to 30% below retail pricing', '3-day nationwide delivery SLA', 'Sentry-monitored reliability'],
     stack: ['Next.js', 'React', 'TypeScript', 'Sentry', 'SEO Optimisation'],
     url: 'https://www.saddar.com.pk/',
@@ -403,8 +403,8 @@ export const skillGroups: SkillGroup[] = [
     items: ['Node.js', 'NestJS', 'Express.js', 'Koa.js', 'GraphQL', 'RESTful APIs', 'Prisma ORM', 'JWT', 'OAuth2', 'PostgreSQL', 'MongoDB', 'Firebase', 'Supabase'],
   },
   {
-    name: 'AI + SaaS',
-    items: ['OpenAI API', 'Function Calling', 'Streaming APIs (SSE)', 'Prompt Engineering', 'LLM Integration', 'Real-time AI dashboards', 'SaaS Architecture'],
+    name: 'Generative AI & SaaS',
+    items: ['OpenAI API', 'Function Calling', 'Streaming APIs (SSE)', 'Prompt Engineering', 'LLM Integration', 'RAG', 'pgvector', 'AI Agents', 'LangGraph', 'Model Context Protocol (MCP)', 'Real-time AI dashboards', 'SaaS Architecture'],
   },
   {
     name: 'Cloud, QA & Tools',
@@ -419,11 +419,11 @@ export const experiences: Experience[] = [
     company: 'Early-Stage Startups',
     period: 'Jun 2026 – Present',
     mode: 'Contract / Consulting · Remote',
-    highlight: 'Architecting web apps, SaaS products, and AI integrations for growth businesses',
+    highlight: 'Web, mobile and generative AI applications for startup teams',
     outcomes: [
-      'Developing scalable web and mobile solutions using React, Next.js, Node.js, NestJS, TypeScript, and AWS.',
-      'Integrating LLMs, RAG workflows, and custom AI APIs into existing product ecosystems.',
-      'Partnering with founders and engineering teams on architecture, performance optimization, and product roadmaps.',
+      'Build web and mobile features with React, Next.js, Node.js, NestJS, TypeScript and AWS.',
+      'Integrate LLMs into existing products and use retrieval-augmented generation (RAG) for document search.',
+      'Work with founders on product priorities, technical decisions and performance issues.',
     ],
   },
   {
@@ -431,12 +431,12 @@ export const experiences: Experience[] = [
     company: 'Lumida Wealth',
     period: 'Aug 2025 – Jun 2026',
     mode: 'Remote · Full-time',
-    highlight: 'AI-powered wealth management SaaS · High-net-worth US investor platform',
+    highlight: 'Portfolio management for US investors',
     outcomes: [
-      'Shipped investor-facing features — portfolio tracking, real-time data sync, and OAuth2 authentication — across iOS, Android, and web, collaborating cross-functionally to maintain zero production rollbacks across 6+ consecutive sprints.',
-      'Integrated LLM-powered insights and AI-driven data visualisations using OpenAI API, accelerating investor decision workflows and increasing feature adoption.',
-      'Contributed to a consistent monthly release cadence through disciplined CI/CD, cross-functional QA, and proactive issue resolution.',
-      'Improved UI/UX consistency and responsiveness across devices, reducing UI bug reports by 35% through WCAG 2.1 accessibility enforcement.',
+      'Built portfolio tracking, real-time sync and OAuth2 sign-in for web, iOS and Android.',
+      'Integrated LLM-generated insights through the OpenAI API alongside portfolio charts on investor dashboards.',
+      'Worked with QA on monthly releases. The team went 6+ sprints without a production rollback.',
+      'Improved layouts across devices and applied WCAG 2.1 accessibility checks. UI bug reports fell 35%.',
     ],
   },
   {
@@ -444,36 +444,36 @@ export const experiences: Experience[] = [
     company: 'Udhaar Book',
     period: 'Jun 2022 – Jul 2025',
     mode: 'Full-time',
-    highlight: "Pakistan's #1 digital ledger & B2B payments app · 100K+ active SMB users",
+    highlight: "Ledger and payments app for small businesses in Pakistan",
     outcomes: [
-      'Owned end-to-end delivery of core ledger, credit management, and digital payment flows serving 100K+ SMBs — directly impacting company revenue and user retention.',
-      'Cut app load times by 40% through React Native lazy loading, FlatList virtualisation, Hermes engine tuning, and strategic memoisation — measured via Flipper profiling.',
-      'Contributed to a full refactor of the app\'s data layer to WatermelonDB, migrating core ledger and credit flows to improve offline reliability and reduce session drop-off by 25% for users on low-bandwidth mobile networks.',
-      'Drove a consistent monthly release cadence across iOS and Android for 3 years, improving customer retention quarter-over-quarter.',
+      'Owned ledger, credit and payment flows on an app with over 100,000 active users.',
+      'Reduced startup time by 40% using lazy loading, FlatList virtualization, Hermes tuning and memoization. Measured the changes in Flipper.',
+      'Helped migrate credit and ledger data to WatermelonDB. Session drop-off on slow connections fell 25%.',
+      'Coordinated monthly iOS and Android releases for three years.',
     ],
   },
   {
     role: 'Mobile App Developer',
     company: 'Unilever Pakistan',
     period: 'Aug 2022 – Dec 2024',
-    mode: 'Contract',
-    highlight: "Enterprise B2B retail platform 'Roll' · Pakistan-wide distributor network",
+    mode: 'Contract via Udhaar Book',
+    highlight: "Roll, a retail ordering app for distributors in Pakistan",
     outcomes: [
-      'Maintained and scaled Roll, Unilever\'s mission-critical retail ordering app processing thousands of B2B transactions daily across Pakistan\'s distributor network.',
-      'Increased user engagement by 30% through targeted UX redesigns, onboarding flow optimisation, and performance-focused feature rollouts.',
-      'Sustained 99.9% app uptime via Sentry-based error monitoring, proactive error boundary implementation, and a structured incident response process.',
+      'Maintained a mobile app handling thousands of distributor orders a day.',
+      'Reworked onboarding and ordering screens. User engagement grew 30%.',
+      'Added Sentry reports and error boundaries to help diagnose production issues.',
     ],
   },
   {
     role: 'Full-Stack Engineer',
     company: 'Dastgyr',
     period: 'Jun 2021 – May 2022',
-    mode: 'Contract',
+    mode: 'Contract via Inaequo Solutions',
     highlight: 'B2B e-commerce marketplace · 10K+ daily orders · Retailer, picker & driver apps',
     outcomes: [
-      'Built the picker app from scratch as sole developer; contributed to retailer and driver app features alongside the engineering team — collectively processing 10K+ daily orders with sub-200ms UI response times.',
-      'Collaborated on optimising Node.js and PostgreSQL backend services, contributing to a 50% reduction in API response times and enabling 3× traffic growth without infrastructure changes.',
-      'Reduced mobile crash rate from 5% to 2% by integrating Crashlytics, implementing structured error handling, and resolving critical native module issues.',
+      'Built the warehouse picker app as the sole developer and contributed features to the retailer and driver apps.',
+      'Worked with the backend team to halve API response times. The platform handled three times the traffic without infrastructure changes.',
+      'Reduced the mobile crash rate from 5% to 2% by investigating Crashlytics reports and fixing native module errors.',
     ],
   },
   {
@@ -481,10 +481,10 @@ export const experiences: Experience[] = [
     company: 'Inaequo Solutions',
     period: 'Jun 2021 – May 2022',
     mode: 'Full-time',
-    highlight: 'International client-facing product delivery',
+    highlight: 'Web and mobile development for international clients',
     outcomes: [
-      'Delivered React Native and Node.js solutions across multiple international client engagements, building interactive UIs that drove a 25% increase in user engagement.',
-      'Operated in Agile sprints with cross-functional, globally distributed teams — improving code reusability and consistently meeting delivery milestones.',
+      'Built React Native interfaces and Node.js services for client products. Engagement increased by 25%.',
+      'Worked in sprints with remote teams and shared reusable code across projects.',
     ],
   },
   {
@@ -494,29 +494,29 @@ export const experiences: Experience[] = [
     mode: 'Full-time',
     highlight: 'Consumer web and mobile product development',
     outcomes: [
-      'Built and deployed React and React Native applications used by thousands of users; improved backend data processing efficiency by 40% via Koa.js and PostgreSQL API redesign.',
-      'Introduced Swagger API documentation and sprint tracking workflows, significantly reducing cross-team integration overhead.',
+      'Built React and React Native apps used by thousands of people. Redesigned Koa.js and PostgreSQL APIs to improve data processing efficiency by 40%.',
+      'Introduced Swagger documentation for APIs and a shared board for tracking sprint work.',
     ],
   },
 ]
 
 export const aiFocus: AIFocusItem[] = [
   {
-    title: 'AI Product Engineering',
+    title: 'LLM-assisted invoice matching',
     description:
-      'Building production-ready, autonomous AI pipelines and RAG workflows. Focused on deterministic gating, anti-hallucination layers, and verifiable outputs rather than thin API wrappers.',
+      'In my accounting project, the model suggests invoice matches. Code checks that the ledger balances, and a reviewer handles uncertain matches.',
     status: 'shipping',
   },
   {
-    title: 'SaaS Architecture & Integration',
+    title: 'Document search with RAG',
     description:
-      'Integrating LLMs deeply into Next.js and Node.js ecosystems. Architecting data sync, vector databases (pgvector), and seamless client-side streaming for B2B and B2C products.',
+      'For Borderless AI, I use pgvector to find government guidance related to a question. The LLM uses those passages to draft an answer. Separate code calculates the visa points.',
     status: 'active',
   },
   {
-    title: 'Agentic Workflows',
+    title: 'AI agents for build repairs',
     description:
-      'Developing tools and systems that allow AI agents to safely execute code, self-verify results, and automate complex developer workflows within sandboxed environments.',
+      'In DevFix, an AI agent reads the build log and proposes a repair. I run the patch in a temporary Docker container and check the build result.',
     status: 'building',
   },
 ]
@@ -598,7 +598,7 @@ export const services: Service[] = [
     slug: 'saas-web-apps',
     title: 'SaaS & Web Apps',
     description:
-      'Full-stack web products — dashboards, multi-tenant SaaS, and landing pages built to ship fast and scale further.',
+      'I build web apps with customer accounts, dashboards and billing, from the first database tables to deployment.',
     tags: ['React', 'Next.js', 'Node.js', 'PostgreSQL', 'TypeScript', 'TailwindCSS', 'Prisma', 'Vercel', 'Stripe', 'GraphQL'],
     icon: Monitor,
     showOnHomepage: true,
@@ -607,16 +607,16 @@ export const services: Service[] = [
     slug: 'mobile-apps',
     title: 'Mobile Apps',
     description:
-      'Cross-platform iOS & Android apps in React Native. Production-grade UX, offline support, and App Store delivery.',
+      'I build iOS and Android apps with React Native, including offline storage, push notifications and store releases.',
     tags: ['React Native', 'Expo', 'Firebase', 'iOS', 'Android', 'Hermes', 'WatermelonDB', 'Fastlane', 'Redux', 'Push Notifications'],
     icon: Smartphone,
     showOnHomepage: true,
   },
   {
     slug: 'ai-feature-integration',
-    title: 'AI Feature Integration',
+    title: 'Generative AI & LLM Integration',
     description:
-      'Add LLM-powered capabilities to your product — chat interfaces, document summarisation, data extraction, and AI workflows.',
+      'I connect LLMs to your documents and APIs. I use RAG for search and the Model Context Protocol (MCP) to give AI agents access to selected tools.',
     tags: ['OpenAI API', 'GPT-4', 'Node.js', 'Streaming', 'Prompt Engineering', 'LangChain', 'Vercel AI SDK', 'pgvector', 'RAG', 'Function Calling'],
     icon: Sparkles,
     showOnHomepage: true,
@@ -625,7 +625,7 @@ export const services: Service[] = [
     slug: 'api-backend',
     title: 'API & Backend',
     description:
-      'REST APIs, third-party integrations, database design, and backend architecture for web and mobile products.',
+      'I design databases and APIs that web and mobile apps can share and connect them to external services.',
     tags: ['Node.js', 'TypeScript', 'PostgreSQL', 'Firebase', 'REST', 'GraphQL', 'NestJS', 'Docker', 'Prisma', 'Redis'],
     icon: Server,
     showOnHomepage: true,
@@ -634,11 +634,11 @@ export const services: Service[] = [
   {
     slug: 'react-native-developer',
     title: 'Senior React Native Developer',
-    description: 'Cross-platform mobile apps for iOS and Android built with React Native and Expo.',
+    description: 'I build iOS and Android apps with React Native and Expo, including device integrations, offline storage and store submissions.',
     tags: ['React Native', 'Expo', 'iOS', 'Android', 'Mobile Architecture', 'Hermes', 'WatermelonDB', 'Fastlane', 'UI/UX', 'Performance'],
     icon: Smartphone,
     showOnHomepage: false,
-    metricDrivenHeader: 'Shipped high-performance mobile apps for 100K+ users.',
+    metricDrivenHeader: 'Mobile development from first screen to release',
     capabilities: ['Offline-First Architecture', 'Hermes Engine Optimization', 'Native Modules', 'Over-The-Air (OTA) Updates', 'App Store / Play Store Deployment'],
     caseStudySlugs: ['udhaar-book', 'lumida-wealth'],
     faqs: [
@@ -649,16 +649,16 @@ export const services: Service[] = [
   },
   {
     slug: 'nextjs-developer',
-    title: 'Next.js Expert Developer',
-    description: 'Scalable, SEO-optimised web applications and SaaS platforms built on Next.js.',
+    title: 'Next.js Developer',
+    description: 'I build searchable public pages and private dashboards, choosing where to render each screen based on what data it needs.',
     tags: ['Next.js', 'App Router', 'React', 'SSR/SSG', 'Vercel', 'TailwindCSS', 'Server Actions', 'SEO', 'TypeScript', 'Prisma'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'Architecting fast, high-conversion Next.js applications.',
+    metricDrivenHeader: 'Next.js for public pages and signed-in products',
     capabilities: ['App Router Architecture', 'Server Actions', 'SSR & Static Generation', 'SEO & Metadata Optimization', 'Edge Computing'],
     caseStudySlugs: ['saddar', 'lumida-wealth'],
     faqs: [
-      { question: 'Why Next.js for my SaaS?', answer: 'Next.js provides Server-Side Rendering (SSR) out of the box, ensuring lightning-fast initial load times and perfect SEO indexing, which is critical for customer acquisition.' },
+      { question: 'Why Next.js for my SaaS?', answer: 'Next.js can render public pages on the server and handle signed-in screens in the same project. Whether it fits depends on your routes and data needs.' },
       { question: 'Do you use the new App Router?', answer: 'Yes, I specialize in the Next.js 14/15 App Router paradigm, leveraging Server Components and Server Actions for optimal performance.' },
       { question: 'Can you migrate my React app to Next.js?', answer: 'Yes, I can incrementally or fully migrate standard React single-page applications into structured Next.js architectures to boost performance.' }
     ]
@@ -666,11 +666,11 @@ export const services: Service[] = [
   {
     slug: 'react-developer',
     title: 'Senior React Developer',
-    description: 'Interactive, state-driven frontends engineered for performance and scalability.',
+    description: 'I build forms, tables and dashboards and investigate unnecessary rendering when a screen feels slow.',
     tags: ['React', 'TypeScript', 'Zustand', 'TailwindCSS', 'Frontend Architecture', 'Redux', 'Storybook', 'Framer Motion', 'React Query', 'Vite'],
     icon: Code,
     showOnHomepage: false,
-    metricDrivenHeader: 'Delivering responsive, modern React architectures.',
+    metricDrivenHeader: 'React interfaces for everyday work',
     capabilities: ['Component-Driven Design', 'Complex State Management', 'Performance Profiling', 'TailwindCSS Integration', 'Micro-frontends'],
     caseStudySlugs: ['saddar'],
     faqs: [
@@ -681,11 +681,11 @@ export const services: Service[] = [
   {
     slug: 'node-js-developer',
     title: 'Node.js Backend Engineer',
-    description: 'High-throughput APIs and microservices powered by Node.js and TypeScript.',
+    description: 'I write TypeScript services for web and mobile clients and move longer jobs out of the request path.',
     tags: ['Node.js', 'Express', 'TypeScript', 'API Design', 'PostgreSQL', 'REST', 'Redis', 'Docker', 'Microservices', 'Jest'],
     icon: Server,
     showOnHomepage: false,
-    metricDrivenHeader: 'Building scalable Node.js backends that handle serious traffic.',
+    metricDrivenHeader: 'APIs and background processing',
     capabilities: ['RESTful API Design', 'Authentication & OAuth2', 'Database Architecture', 'WebSocket Real-time Sync', 'Performance Tuning'],
     caseStudySlugs: ['udhaar-book', 'saddar'],
     faqs: [
@@ -696,11 +696,11 @@ export const services: Service[] = [
   {
     slug: 'nestjs-developer',
     title: 'NestJS Developer',
-    description: 'Enterprise-grade Node.js architectures utilizing NestJS for structure and scale.',
+    description: 'I organize NestJS code around product features, separating API handlers, business rules and database access.',
     tags: ['NestJS', 'Node.js', 'TypeScript', 'Microservices', 'GraphQL', 'Prisma', 'PostgreSQL', 'Docker', 'Swagger', 'Dependency Injection'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Architecting robust, enterprise-grade NestJS backends.',
+    metricDrivenHeader: 'A backend your team can change in parts',
     capabilities: ['Dependency Injection', 'Modular Architecture', 'GraphQL & REST Integration', 'DTO Validation', 'Microservices'],
     caseStudySlugs: [],
     faqs: [
@@ -711,11 +711,11 @@ export const services: Service[] = [
   {
     slug: 'full-stack-engineer',
     title: 'Senior Full-Stack Engineer',
-    description: 'End-to-end web and mobile product development from database to UI.',
+    description: 'I can take ownership of a feature across the database, API and web or mobile app.',
     tags: ['React', 'Next.js', 'Node.js', 'PostgreSQL', 'System Architecture', 'TypeScript', 'TailwindCSS', 'Prisma', 'Docker', 'AWS'],
     icon: Monitor,
     showOnHomepage: false,
-    metricDrivenHeader: 'Shipping complete products from database schema to UI.',
+    metricDrivenHeader: 'From database design to the user interface',
     capabilities: ['System Architecture', 'Frontend & Backend Sync', 'Database Design', 'CI/CD Pipelines', 'Product Roadmapping'],
     caseStudySlugs: ['lumida-wealth', 'udhaar-book', 'saddar'],
     faqs: [
@@ -726,11 +726,11 @@ export const services: Service[] = [
   {
     slug: 'ai-engineer',
     title: 'AI Engineer',
-    description: 'Integrating LLMs, prompt engineering, and intelligent features into SaaS products.',
+    description: 'I integrate document search, summaries and data extraction, then test model responses against examples from the product.',
     tags: ['OpenAI API', 'Prompt Engineering', 'AI Agents', 'Vercel AI SDK', 'Streaming', 'LangChain', 'LLMs', 'GPT-4', 'RAG', 'Function Calling'],
     icon: Cpu,
     showOnHomepage: false,
-    metricDrivenHeader: 'Injecting production-ready AI into real-world applications.',
+    metricDrivenHeader: 'AI features with testable results',
     capabilities: ['LLM API Integration', 'Prompt Engineering', 'AI Agents', 'Streaming Responses', 'AI UI/UX Design'],
     caseStudySlugs: ['lumida-wealth'],
     faqs: [
@@ -741,11 +741,11 @@ export const services: Service[] = [
   {
     slug: 'llm-engineer',
     title: 'LLM Integration Engineer',
-    description: 'Specialized in connecting Large Language Models to proprietary business logic.',
+    description: 'I build tools that let a model work with approved data and APIs, with checks before a proposed action runs.',
     tags: ['LLMs', 'Function Calling', 'OpenAI API', 'GPT-4', 'Anthropic', 'Prompt Engineering', 'LangChain', 'Fine-tuning', 'Vector DBs', 'RAG'],
     icon: Sparkles,
     showOnHomepage: false,
-    metricDrivenHeader: 'Bridging Large Language Models with business workflows.',
+    metricDrivenHeader: 'Connecting language models to your software',
     capabilities: ['Function Calling (Tool Use)', 'Context Window Optimization', 'Cost Management', 'Model Fine-tuning', 'Evaluation Pipelines'],
     caseStudySlugs: ['lumida-wealth'],
     faqs: [
@@ -756,11 +756,11 @@ export const services: Service[] = [
   {
     slug: 'rag-engineer',
     title: 'RAG (Retrieval-Augmented Generation) Engineer',
-    description: 'Building custom AI search and chat systems using vector databases.',
+    description: 'I build document search with embeddings and vector databases so the model can draw on relevant passages.',
     tags: ['RAG', 'Vector Databases', 'Embeddings', 'Pinecone', 'pgvector', 'LangChain', 'OpenAI API', 'Semantic Search', 'Python', 'Node.js'],
     icon: Database,
     showOnHomepage: false,
-    metricDrivenHeader: 'Making AI understand your proprietary data via RAG.',
+    metricDrivenHeader: 'Answers linked to source documents',
     capabilities: ['Vector Database Integration (Pinecone, Supabase pgvector)', 'Document Chunking Strategies', 'Embedding Models', 'Semantic Search', 'Hybrid Search'],
     caseStudySlugs: [],
     faqs: [
@@ -771,26 +771,26 @@ export const services: Service[] = [
   {
     slug: 'saas-developer',
     title: 'SaaS Architecture Developer',
-    description: 'Scalable, multi-tenant software-as-a-service application development.',
+    description: 'I design how organizations share infrastructure while keeping customer records and access rights separate.',
     tags: ['SaaS', 'Multi-tenant', 'Stripe', 'Next.js', 'PostgreSQL', 'TypeScript', 'Prisma', 'TailwindCSS', 'Vercel', 'Authentication'],
     icon: Cloud,
     showOnHomepage: false,
-    metricDrivenHeader: 'Architecting multi-tenant SaaS platforms built for scale.',
+    metricDrivenHeader: 'Accounts, permissions and billing',
     capabilities: ['Multi-tenant Architecture', 'Stripe Subscriptions', 'OAuth2 & Role-Based Access Control (RBAC)', 'Admin Dashboards', 'Webhooks'],
     caseStudySlugs: ['lumida-wealth', 'saddar'],
     faqs: [
       { question: 'How do you handle user subscriptions?', answer: 'I integrate Stripe Billing to manage complex SaaS tiers, prorations, and webhook events for provisioning and revoking access automatically.' },
-      { question: 'Is the data architecture secure for multi-tenant SaaS?', answer: 'Yes, I implement strict Row-Level Security (RLS) in PostgreSQL or application-level tenant isolation to guarantee cross-tenant data privacy.' }
+      { question: 'Is the data architecture secure for multi-tenant SaaS?', answer: 'I check the current organization before accessing its data and use PostgreSQL row-level policies where appropriate. I test that one tenant cannot read records belonging to another.' }
     ]
   },
   {
     slug: 'hire-react-native-developer',
     title: 'Hire Senior React Native Developer',
-    description: 'Looking to hire a Senior React Native Developer? I architect offline-first, high-performance iOS and Android apps.',
+    description: 'I can join your mobile team to improve startup time, investigate crashes or build features that work with limited connectivity.',
     tags: ['React Native', 'Hire Developer', 'Freelance', 'iOS', 'Android', 'Mobile Architect'],
     icon: Smartphone,
     showOnHomepage: false,
-    metricDrivenHeader: 'Hire a React Native developer who ships production apps.',
+    metricDrivenHeader: 'React Native for an existing product',
     capabilities: ['End-to-End App Development', 'Offline-First Architectures', 'Performance Audits', 'CI/CD Fastlane Setup'],
     caseStudySlugs: ['udhaar-book', 'lumida-wealth'],
     faqs: [
@@ -801,11 +801,11 @@ export const services: Service[] = [
   {
     slug: 'ai-saas-developer',
     title: 'AI SaaS Developer',
-    description: 'Build AI-powered SaaS MVPs and scale them to production with a specialized AI SaaS developer.',
+    description: 'I connect the model to your product, add accounts and billing, and help you evaluate response quality and cost.',
     tags: ['AI SaaS', 'MVP', 'GPT-4', 'Next.js', 'LLM Integration', 'SaaS Developer'],
     icon: Sparkles,
     showOnHomepage: false,
-    metricDrivenHeader: 'Turn your AI SaaS vision into a scalable production product.',
+    metricDrivenHeader: 'A first release built around one AI task',
     capabilities: ['AI MVP Development', 'Prompt Orchestration', 'Multi-tenant SaaS', 'Stripe Integration'],
     caseStudySlugs: ['borderless-ai', 'omnibid', 'devfix'],
     faqs: [
@@ -816,11 +816,11 @@ export const services: Service[] = [
   {
     slug: 'remote-full-stack-engineer',
     title: 'Remote Senior Full Stack Engineer (React & Node)',
-    description: 'Hire a remote Senior Full Stack Engineer specializing in React, Node.js, and TypeScript architectures.',
+    description: 'I work with distributed teams on TypeScript applications, from the React interface to the APIs behind it.',
     tags: ['Remote', 'Full Stack', 'React', 'Node.js', 'TypeScript', 'Senior Engineer'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'A highly autonomous remote Senior Full Stack Engineer.',
+    metricDrivenHeader: 'Remote work with React and Node.js',
     capabilities: ['Remote Async Communication', 'System Design', 'Frontend & Backend Sync', 'Agile/Scrum Leadership'],
     caseStudySlugs: ['saddar', 'lumida-wealth'],
     faqs: [

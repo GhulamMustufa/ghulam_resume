@@ -8,102 +8,102 @@ const faqs = [
   {
     question: "What's your typical project timeline?",
     answer:
-      "A standard MVP takes 4-8 weeks, while enterprise SaaS or complex AI integrations range from 3-6 months depending on scope and requirements. We'll establish clear milestones before kicking off.",
+      "For a first version with one main workflow, I usually plan for four to eight weeks. A larger SaaS product or AI integration can take three to six months. I can give a better estimate after seeing the requirements.",
   },
   {
     question: "Do you work fixed-price or hourly?",
     answer:
-      "I typically work on a fixed-price milestone basis for clear deliverables. However, I'm open to retainer or hourly arrangements for ongoing staff-augmentation or continuous development.",
+      "I quote fixed milestones for well-defined work. If priorities change week to week, I can work hourly or agree on a monthly retainer.",
   },
   {
     question: "What happens after delivery?",
     answer:
-      "I offer a standard 30-day bug-fixing warranty after launch. Following that, we can set up a monthly maintenance retainer or I can seamlessly hand over the codebase to your internal team.",
+      "I hand over the code and documentation. Fixed-scope projects include a 30-day bug-fix period under the agreed terms. We can arrange ongoing maintenance separately.",
   },
   {
     question: "Who owns the code?",
     answer:
-      "You do. Once the final milestone is paid, all intellectual property, source code, and assets are fully transferred to you.",
+      "Our agreement sets out when the custom code transfers to you after payment. Existing tools and third-party packages have their own licensing terms.",
   },
   {
     question: "Can you join an existing team or codebase?",
     answer:
-      "Absolutely. As a Senior Software Engineer, I frequently parachute into existing Next.js or React Native codebases to clear technical debt, accelerate feature delivery, or lead a specific AI initiative.",
+      "Yes. I can join a remote team in a senior engineering role or on contract. I can take ownership of a feature, work on an existing React Native or Next.js app, or help investigate performance issues.",
   },
   {
     question: "What's your communication style?",
     answer:
-      "Async-first: daily Slack or WhatsApp updates, a weekly Loom progress walkthrough, and a shared board so you always know exactly where things stand.",
+      "I share short written updates in Slack or WhatsApp and use a shared board for tasks. For changes that are easier to show, I can record a Loom walkthrough or schedule a call.",
   },
   {
     question: "How do you handle AI integration?",
     answer:
-      "I leverage the latest LLMs and APIs (like OpenAI, Anthropic, or local models) to add semantic search, automated content generation, and intelligent conversational agents directly into your product.",
+      "I start with a task and a few examples of a good answer. For document search, I retrieve relevant passages and give the model that context. For calculations, I keep the rules in code.",
   },
   {
     question: "Do you build for both web and mobile?",
     answer:
-      "Yes, I offer full-stack web development using Next.js, and cross-platform mobile app development using React Native. A unified backend can serve both clients efficiently.",
+      "Yes. I build web apps in Next.js and mobile apps in React Native. Both can use the same API for sign-in, account data and business rules.",
   },
   {
     question: "What is your primary tech stack?",
     answer:
-      "My expertise lies in the React ecosystem: Next.js for web, React Native for mobile, styled with Tailwind CSS. On the backend, I heavily rely on Node.js, Firebase, and PostgreSQL.",
+      "I use TypeScript with React, Next.js and React Native. For backend work I use Node.js, NestJS, PostgreSQL and Firebase. I also work with Python and AI APIs.",
   },
   {
     question: "How do we get started?",
     answer:
-      "We start with a quick discovery call to align on goals. If it's a fit, I'll provide a technical proposal, timeline, and quote. We kick off as soon as the first milestone is funded.",
+      "For a role, send the job description, team location and time zone. For a project, share the main problem and any deadline. We can then decide what to cover on a call.",
   },
   {
     question: "Do you offer UI/UX design services as well?",
     answer:
-      "I focus primarily on engineering and architecture. However, I often collaborate with talented UI/UX designers, or I can implement beautiful, highly-functional interfaces using premium component libraries like Tailwind UI and shadcn/ui based on your wireframes.",
+      "My main focus is engineering. I can implement your designs, work with your designer or turn wireframes into working screens with Tailwind UI and shadcn/ui.",
   },
   {
     question: "Can you migrate my existing React app to Next.js?",
     answer:
-      "Yes, this is one of my specialties. I can incrementally or fully migrate your standard single-page React app to a Next.js architecture (App Router) to drastically improve SEO, performance, and Core Web Vitals.",
+      "Yes. We can move one route at a time or migrate the whole app. I look at which pages need server rendering, then check page speed and indexing after the move.",
   },
   {
     question: "How do you ensure the apps you build are secure?",
     answer:
-      "Security is baked into the architecture from day one. I implement strict authentication (OAuth2, JWT), Row-Level Security (RLS) in databases like PostgreSQL/Supabase, and secure payment handling via Stripe webhooks to protect user data.",
+      "I review who should be able to access each record and action. Depending on the app, that can involve OAuth2 sign-in, token checks, database access policies and verification of payment events.",
   },
   {
     question: "What if my project requires complex backend infrastructure?",
     answer:
-      "As a full-stack engineer, I design robust backend systems using Node.js, NestJS, and PostgreSQL. Whether you need microservices, real-time WebSockets, or a high-throughput API, I can architect a solution that scales.",
+      "I use Node.js, NestJS and PostgreSQL for APIs and data storage. I can add WebSockets for live updates or separate background work from requests that users are waiting on.",
   },
   {
     question: "Do you provide long-term maintenance and support?",
     answer:
-      "Yes! After the initial build and warranty period, many of my clients opt for a monthly retainer. This covers dependency updates, server maintenance, performance monitoring, and ongoing feature enhancements.",
+      "Yes. We can agree on monthly time for dependency updates, monitoring, server maintenance and feature work.",
   },
   {
     question: "How do you handle testing and quality assurance?",
     answer:
-      "I believe in a 'zero-rollbacks' philosophy. I write comprehensive unit and integration tests using Jest and Cypress. Additionally, I integrate proactive error monitoring tools like Sentry and Crashlytics to catch issues before users do.",
+      "I use Jest for application logic and Cypress for user flows. After release, I use tools such as Sentry and Crashlytics to investigate errors on real devices.",
   },
   {
     question: "Can you build cross-platform mobile apps for iOS and Android?",
     answer:
-      "Absolutely. I specialize in React Native and Expo, which allows me to maintain a single codebase that deploys high-performance, native-feeling applications to both the Apple App Store and Google Play Store.",
+      "Yes. I use React Native and Expo to share code across iOS and Android, handle platform-specific behavior and prepare releases for both stores.",
   },
   {
     question: "What industries or niches do you have experience in?",
     answer:
-      "I have extensive experience building scalable solutions for Fintech (wealth management platforms), B2B SaaS, E-Commerce marketplaces, and cutting-edge AI-native products (like RAG-based copilots).",
+      "I’ve worked on wealth management, small-business payments, B2B commerce, warehouse picking and distributor ordering. My independent projects include AI tools for document search and software development.",
   },
   {
     question: "How do you manage intellectual property (IP) and NDAs?",
     answer:
-      "I take confidentiality very seriously. I am always happy to sign a Non-Disclosure Agreement (NDA) before we even discuss your project details. Your ideas and proprietary data remain strictly yours.",
+      "We can sign an NDA before you share private materials. I clarify which assets you provide and what I’ll hand over in the written agreement.",
   },
   {
-    question: "Why should I hire a freelance Senior Engineer instead of an agency?",
+    question: "What is it like to work with you directly?",
     answer:
-      "Hiring me means you get direct communication with the person actually writing the code—no account managers or junior devs learning on your dime. You get enterprise-grade architecture delivered with startup speed and agility.",
+      "You discuss the requirements with the person writing the code. I can show you work in progress, explain the trade-offs and work with your existing engineers.",
   }
 ]
 

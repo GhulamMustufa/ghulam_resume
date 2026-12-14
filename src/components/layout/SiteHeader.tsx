@@ -76,7 +76,7 @@ export function SiteHeader() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-1 md:flex" aria-label="Main navigation">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
           {navItems.map((item) => {
             const sectionId = item.href.includes('#') ? item.href.split('#')[1] : undefined
             const isActive = sectionId
@@ -137,7 +137,7 @@ export function SiteHeader() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="flex h-7 w-7 items-center justify-center transition md:hidden"
+            className="flex h-7 w-7 items-center justify-center transition lg:hidden"
             style={{
               border: '1px solid var(--color-border-default)',
               borderRadius: '6px',
@@ -160,7 +160,7 @@ export function SiteHeader() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2, ease: 'easeOut' }}
-            className="absolute left-0 right-0 top-full mt-2 z-50 md:hidden"
+            className="absolute left-0 right-0 top-full mt-2 z-50 lg:hidden"
             aria-label="Mobile navigation"
           >
             <div

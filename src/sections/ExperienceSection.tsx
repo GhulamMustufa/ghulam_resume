@@ -20,7 +20,7 @@ export function ExperienceSection() {
             className="text-section-title font-bold"
             style={{ color: 'var(--color-text-main)' }}
           >
-            Professional history
+            Work experience
           </h2>
         </div>
         <span

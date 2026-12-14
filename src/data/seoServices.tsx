@@ -6,26 +6,26 @@ export const seoServices: Service[] = [
   {
     slug: 'freelance-react-native-developer',
     title: 'Freelance React Native Developer',
-    description: 'Hire a top-tier freelance React Native developer to build scalable, high-performance cross-platform mobile apps for iOS and Android.',
+    description: 'I build React Native apps, connect them to your existing APIs and prepare releases for both app stores.',
     tags: ['React Native', 'Freelance', 'iOS', 'Android', 'Mobile App Development'],
     icon: Smartphone,
     showOnHomepage: false,
-    metricDrivenHeader: 'Build your mobile app twice as fast with React Native.',
+    metricDrivenHeader: 'One codebase for iOS and Android',
     capabilities: ['Cross-Platform Development', 'Custom UI/UX', 'Native Module Integration', 'App Store Publishing'],
     caseStudySlugs: ['udhaar-book', 'lumida-wealth'],
     faqs: [
-      { question: 'Why hire a freelance React Native developer?', answer: 'Hiring a specialist allows you to launch on both iOS and Android simultaneously using a single codebase, drastically reducing time-to-market and costs.' },
+      { question: 'Why hire a freelance React Native developer?', answer: 'React Native lets a team share screens and business logic across iOS and Android while keeping platform-specific code where needed.' },
       { question: 'Can you integrate third-party APIs into React Native?', answer: 'Yes, I regularly integrate Stripe, Firebase, REST APIs, and GraphQL endpoints to power complex React Native applications.' }
     ]
   },
   {
     slug: 'hire-react-native-expert',
     title: 'Hire a React Native Expert',
-    description: 'Looking to hire a React Native expert? I architect enterprise-grade mobile applications with offline support and complex state management.',
+    description: 'I help teams diagnose slow screens, manage local data and handle the differences between iOS and Android.',
     tags: ['React Native', 'Expert', 'Mobile Architecture', 'Enterprise'],
     icon: Smartphone,
     showOnHomepage: false,
-    metricDrivenHeader: 'Expert-level React Native architectures for serious startups.',
+    metricDrivenHeader: 'Offline access and app performance',
     capabilities: ['Architecture Design', 'State Management (Zustand/Redux)', 'Complex Animations', 'Offline Sync'],
     caseStudySlugs: ['udhaar-book'],
     faqs: [
@@ -36,11 +36,11 @@ export const seoServices: Service[] = [
   {
     slug: 'react-native-app-development-consultant',
     title: 'React Native App Development Consultant',
-    description: 'Get expert advice and technical leadership for your mobile team from a Senior React Native App Development Consultant.',
+    description: 'I review your React Native code, identify fragile parts and recommend changes the team can make in stages.',
     tags: ['Consultant', 'React Native', 'Technical Leadership', 'Code Review'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Technical leadership for your mobile engineering team.',
+    metricDrivenHeader: 'A second look at your mobile architecture',
     capabilities: ['Code Reviews', 'Team Mentorship', 'Architecture Planning', 'CI/CD Setup'],
     caseStudySlugs: ['lumida-wealth'],
     faqs: [
@@ -51,41 +51,41 @@ export const seoServices: Service[] = [
   {
     slug: 'offline-first-react-native-developer',
     title: 'Offline-First React Native Developer',
-    description: 'Specializing in offline-first React Native development using WatermelonDB, SQLite, and Firebase to ensure apps work without internet connectivity.',
+    description: 'I design which records to store on the device and how to sync pending edits when the network returns.',
     tags: ['Offline-First', 'React Native', 'WatermelonDB', 'Sync'],
     icon: Database,
     showOnHomepage: false,
-    metricDrivenHeader: 'Mobile apps that work flawlessly without an internet connection.',
+    metricDrivenHeader: 'Keep working when the connection drops',
     capabilities: ['WatermelonDB Integration', 'Optimistic UI Updates', 'Conflict Resolution', 'Background Sync'],
     caseStudySlugs: ['udhaar-book'],
     faqs: [
-      { question: 'Why do I need an offline-first mobile app?', answer: 'If your app is used in fields like logistics, retail, or developing markets with spotty connections, offline-first ensures users never lose data or get blocked from working.' },
+      { question: 'Why do I need an offline-first mobile app?', answer: 'For a warehouse or retail app, local storage can keep selected tasks available during an outage. We also need a plan for pending edits and conflicts when the connection returns.' },
       { question: 'How do you handle data sync when the connection returns?', answer: 'I build robust synchronization queues that resolve conflicts and push changes to your backend seamlessly in the background.' }
     ]
   },
   {
     slug: 'react-native-performance-optimization-expert',
     title: 'React Native Performance Optimization Expert',
-    description: 'Is your React Native app slow? Hire a performance optimization expert to fix memory leaks, JS thread blocks, and rendering issues.',
+    description: 'I profile startup, list rendering and memory use, then compare the same workflow before and after a change.',
     tags: ['Performance', 'React Native', 'Optimization', 'Profiling'],
     icon: Cpu,
     showOnHomepage: false,
-    metricDrivenHeader: 'Make your React Native app feel indistinguishable from Native.',
+    metricDrivenHeader: 'Find what slows the app down',
     capabilities: ['JS Thread Profiling', 'Memory Leak Detection', 'Re-render Optimization', 'Hermes Engine Tuning'],
     caseStudySlugs: ['udhaar-book'],
     faqs: [
       { question: 'Why is my React Native app lagging on Android?', answer: 'Android lag is often caused by heavy JS thread blocking or unoptimized lists. I use Flipper and Hermes profiling to identify and fix the exact bottleneck.' },
-      { question: 'Can you improve my app startup time?', answer: 'Yes, by optimizing bundle sizes, lazy loading screens, and upgrading to the latest Hermes engine, startup times can often be cut by 30-50%.' }
+      { question: 'Can you improve my app startup time?', answer: 'I measure a cold start on a target device, then check which screens, libraries and requests can wait until after the first render.' }
     ]
   },
   {
     slug: 'senior-ios-android-react-native-engineer',
     title: 'Senior iOS & Android React Native Engineer',
-    description: 'Deliver native-quality experiences on both Apple and Google platforms with a Senior iOS and Android React Native Engineer.',
+    description: 'I build shared React Native screens and handle device permissions, native modules and release work on each platform.',
     tags: ['iOS', 'Android', 'Senior Engineer', 'React Native'],
     icon: Smartphone,
     showOnHomepage: false,
-    metricDrivenHeader: 'One senior engineer to lead both your iOS and Android platforms.',
+    metricDrivenHeader: 'Shared screens and platform-specific behavior',
     capabilities: ['iOS (Swift/Objective-C) Integration', 'Android (Kotlin/Java) Integration', 'App Store Connect', 'Google Play Console'],
     caseStudySlugs: ['lumida-wealth', 'udhaar-book'],
     faqs: [
@@ -96,11 +96,11 @@ export const seoServices: Service[] = [
   {
     slug: 'react-native-migration-specialist',
     title: 'React Native Migration Specialist',
-    description: 'Migrate your legacy mobile app or web platform to a modern React Native codebase with zero downtime.',
+    description: 'I map dependencies and native features before moving screens and testing the new app alongside the existing one.',
     tags: ['Migration', 'React Native', 'Modernization', 'Legacy Code'],
     icon: Cloud,
     showOnHomepage: false,
-    metricDrivenHeader: 'Seamlessly migrate to modern React Native architectures.',
+    metricDrivenHeader: 'Move to React Native in stages',
     capabilities: ['Web to Mobile Migration', 'Legacy Version Upgrades', 'Cordova/Ionic to React Native', 'Brownfield Integration'],
     caseStudySlugs: ['saddar'],
     faqs: [
@@ -111,26 +111,26 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-expo-developer',
     title: 'Hire Expert Expo Developer',
-    description: 'Accelerate your mobile development by hiring an expert Expo developer. I specialize in Expo Go, EAS Build, and Expo Router.',
+    description: 'I configure Expo projects, native integrations and EAS builds for testing and store submission.',
     tags: ['Expo', 'EAS', 'React Native', 'Expo Router'],
     icon: Smartphone,
     showOnHomepage: false,
-    metricDrivenHeader: 'Ship React Native apps faster with Expo and EAS.',
+    metricDrivenHeader: 'Expo development and release builds',
     capabilities: ['Expo Router (File-based Routing)', 'EAS Build & Submit', 'OTA Updates', 'Custom Dev Clients'],
     caseStudySlugs: ['lumida-wealth'],
     faqs: [
-      { question: 'Should I use Expo or bare React Native?', answer: 'For 95% of modern apps, Expo is the superior choice. It offers over-the-air updates, a managed build system (EAS), and native module support via config plugins.' },
+      { question: 'Should I use Expo or bare React Native?', answer: 'I look at the native modules, build process and release needs first. Expo is a good starting point when it supports the integrations you need.' },
       { question: 'Can you add custom native code to an Expo app?', answer: 'Yes, using Expo Development Builds and Config Plugins, we can include any native iOS/Android library without ejecting from the Expo ecosystem.' }
     ]
   },
   {
     slug: 'freelance-mobile-app-developer-react-native',
     title: 'Freelance Mobile App Developer (React Native)',
-    description: 'Hire a dedicated freelance mobile app developer to turn your idea into a polished, App Store-ready application.',
+    description: 'I work with you on the first user flow, implement it in React Native and prepare iOS and Android builds for review.',
     tags: ['Freelance', 'Mobile App', 'Startup', 'MVP'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'From concept to App Store launch.',
+    metricDrivenHeader: 'From an app idea to a store submission',
     capabilities: ['Prototyping & MVP', 'UI/UX Implementation', 'Backend API Integration', 'Launch Strategy'],
     caseStudySlugs: ['udhaar-book', 'lumida-wealth'],
     faqs: [
@@ -141,11 +141,11 @@ export const seoServices: Service[] = [
   {
     slug: 'b2b-mobile-app-developer',
     title: 'B2B Mobile App Developer',
-    description: 'Architecting high-security, high-reliability B2B mobile applications for distributors, sales teams, and enterprise workforces.',
+    description: 'I build ordering, inventory and task screens for staff who work across locations and unreliable networks.',
     tags: ['B2B', 'Enterprise', 'React Native', 'Internal Tools'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Mission-critical mobile tools for your workforce.',
+    metricDrivenHeader: 'Mobile tools for teams in the field',
     capabilities: ['Role-Based Access Control', 'MDM Deployment', 'Enterprise SSO Integration', 'Complex Data Grids'],
     caseStudySlugs: ['saddar'],
     faqs: [
@@ -158,11 +158,11 @@ export const seoServices: Service[] = [
   {
     slug: 'freelance-nextjs-developer',
     title: 'Freelance Next.js Developer',
-    description: 'Hire a Senior Freelance Next.js Developer to build lightning-fast, SEO-optimized web applications and marketing sites.',
+    description: 'I build responsive sites with server rendering, metadata and page loading tailored to each route.',
     tags: ['Next.js', 'React', 'Freelance', 'Web Development'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'Ship fast, SEO-perfect web apps with Next.js.',
+    metricDrivenHeader: 'Next.js pages people can find and use',
     capabilities: ['Server-Side Rendering (SSR)', 'Static Site Generation (SSG)', 'Vercel Deployment', 'SEO Optimization'],
     caseStudySlugs: ['omnibid', 'borderless-ai'],
     faqs: [
@@ -173,41 +173,41 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-nextjs-saas-developer',
     title: 'Hire Next.js SaaS Developer',
-    description: 'Build your multi-tenant SaaS platform with a specialized Next.js SaaS Developer. Expert in Stripe, Authentication, and Postgres.',
+    description: 'I build Next.js products with sign-in, organization access, billing and customer dashboards.',
     tags: ['Next.js', 'SaaS', 'Stripe', 'Multi-tenant'],
     icon: Cloud,
     showOnHomepage: false,
-    metricDrivenHeader: 'Architecting scalable SaaS platforms with Next.js.',
+    metricDrivenHeader: 'Subscriptions and customer accounts',
     capabilities: ['Stripe Billing Integration', 'NextAuth / Clerk Setup', 'Multi-tenant Database Design', 'Admin Dashboards'],
     caseStudySlugs: ['devfix', 'omnibid'],
     faqs: [
       { question: 'What is the best stack for a new SaaS?', answer: 'The modern standard is Next.js for the full-stack framework, PostgreSQL for the database (via Prisma), and Stripe for subscription billing.' },
-      { question: 'How do you handle user authentication?', answer: 'I typically use NextAuth (Auth.js) for custom credential and OAuth flows, or Clerk/Supabase Auth for managed, enterprise-grade security.' }
+      { question: 'How do you handle user authentication?', answer: 'I can use Auth.js for OAuth flows or Clerk and Supabase Auth for managed sign-in. The choice depends on the account model and integrations.' }
     ]
   },
   {
     slug: 'nextjs-app-router-expert',
     title: 'Next.js App Router Expert',
-    description: 'Upgrade your architecture with a Next.js App Router expert. Master of React Server Components and Server Actions.',
+    description: 'I use the App Router to keep data access on the server and add client components where people interact with the page.',
     tags: ['App Router', 'Next.js 14', 'Server Components', 'React'],
     icon: Code,
     showOnHomepage: false,
-    metricDrivenHeader: 'Leverage the power of Next.js 14 and Server Components.',
+    metricDrivenHeader: 'Server and client rendering in Next.js',
     capabilities: ['Pages to App Router Migration', 'React Server Components (RSC)', 'Server Actions', 'Streaming & Suspense'],
     caseStudySlugs: ['borderless-ai'],
     faqs: [
-      { question: 'What are the benefits of the Next.js App Router?', answer: 'The App Router drastically reduces the JavaScript sent to the browser by rendering components entirely on the server, resulting in faster load times and better UX.' },
+      { question: 'What are the benefits of the Next.js App Router?', answer: 'The App Router supports shared layouts, server components and streaming. I look at what needs to run in the browser before deciding how to split a page.' },
       { question: 'Can you migrate my Pages router app to the App router?', answer: 'Yes, I specialize in incrementally adopting the App Router, moving your most complex pages over one by one without breaking the app.' }
     ]
   },
   {
     slug: 'nextjs-performance-optimization-consultant',
     title: 'Next.js Performance Optimization Consultant',
-    description: 'Improve your Core Web Vitals and LCP scores with a Next.js Performance Optimization Consultant.',
+    description: 'I review Core Web Vitals, network requests, images and JavaScript bundles, then measure the effect of each fix.',
     tags: ['Performance', 'Core Web Vitals', 'Next.js', 'LCP'],
     icon: Cpu,
     showOnHomepage: false,
-    metricDrivenHeader: 'Achieve perfect 100/100 Lighthouse scores.',
+    metricDrivenHeader: 'Measure where a page loses time',
     capabilities: ['Core Web Vitals Audit', 'Image Optimization', 'Dynamic Import / Code Splitting', 'Edge Caching'],
     caseStudySlugs: ['devfix'],
     faqs: [
@@ -218,26 +218,26 @@ export const seoServices: Service[] = [
   {
     slug: 'react-to-nextjs-migration-expert',
     title: 'React to Next.js Migration Expert',
-    description: 'Transition your legacy React Single Page Application (SPA) to Next.js for superior SEO and load times.',
+    description: 'I map existing routes, preserve important URLs and test rendering and data loading during the transition.',
     tags: ['Migration', 'React', 'Next.js', 'SEO'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Modernize your React SPA with Next.js.',
+    metricDrivenHeader: 'Move a React site one route at a time',
     capabilities: ['CRA to Next.js Migration', 'React Router Replacement', 'Client to Server State Refactoring', 'SEO Tag Generation'],
     caseStudySlugs: ['omnibid'],
     faqs: [
-      { question: 'Will migrating to Next.js break my existing React code?', answer: 'No, Next.js is built on React. Most of your component code will work perfectly as Client Components, though we will optimize data fetching to run on the server.' },
-      { question: 'Is the migration process risky for production apps?', answer: 'I mitigate risk by performing the migration on a staging environment and using E2E testing to verify that all business logic remains perfectly intact.' }
+      { question: 'Will migrating to Next.js break my existing React code?', answer: 'Many components can stay as client components. Routing, browser-only dependencies and data fetching usually need a closer look.' },
+      { question: 'Is the migration process risky for production apps?', answer: 'I test migrated routes on staging and compare key workflows before switching traffic.' }
     ]
   },
   {
     slug: 'freelance-react-developer',
     title: 'Freelance React Developer',
-    description: 'Hire a Senior Freelance React Developer to build complex, interactive user interfaces and web applications.',
+    description: 'I turn wireframes and designs into responsive forms, navigation and reusable interface components.',
     tags: ['React', 'Freelance', 'Frontend', 'TypeScript'],
     icon: Code,
     showOnHomepage: false,
-    metricDrivenHeader: 'Pixel-perfect, high-performance React frontends.',
+    metricDrivenHeader: 'React screens built from your designs',
     capabilities: ['Complex UI Development', 'Custom Hooks', 'State Management', 'API Integration'],
     caseStudySlugs: ['borderless-ai', 'saddar'],
     faqs: [
@@ -248,11 +248,11 @@ export const seoServices: Service[] = [
   {
     slug: 'senior-react-frontend-engineer',
     title: 'Senior React Frontend Engineer',
-    description: 'Bring technical leadership to your frontend team by hiring a Senior React Frontend Engineer.',
+    description: 'I help teams agree on component boundaries, state management and tests for shared features.',
     tags: ['React', 'Senior Engineer', 'Frontend Architecture', 'Leadership'],
     icon: Monitor,
     showOnHomepage: false,
-    metricDrivenHeader: 'Scalable frontend architectures for enterprise teams.',
+    metricDrivenHeader: 'Shared components for growing React teams',
     capabilities: ['Frontend System Design', 'Component Library Creation', 'Code Reviews', 'Performance Auditing'],
     caseStudySlugs: ['devfix'],
     faqs: [
@@ -263,11 +263,11 @@ export const seoServices: Service[] = [
   {
     slug: 'react-saas-frontend-developer',
     title: 'React SaaS Frontend Developer',
-    description: 'Specialized in building complex data dashboards, tables, and admin panels for B2B SaaS products using React.',
+    description: 'I build tables, charts and filters around the questions users need to answer, including loading and error states.',
     tags: ['React', 'SaaS', 'Dashboards', 'B2B'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Beautiful, data-dense dashboards for B2B SaaS.',
+    metricDrivenHeader: 'Dashboards for business users',
     capabilities: ['Complex Data Grids (AG Grid/TanStack)', 'Data Visualization (Recharts/Chart.js)', 'Role-Based UI', 'Form Management (React Hook Form)'],
     caseStudySlugs: ['omnibid'],
     faqs: [
@@ -278,30 +278,30 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-typescript-react-developer',
     title: 'Hire TypeScript React Developer',
-    description: 'Eliminate runtime bugs by hiring a React developer who specializes in strict, end-to-end TypeScript architectures.',
+    description: 'I add TypeScript types to React components and API responses and validate external data at runtime.',
     tags: ['TypeScript', 'React', 'Type Safety', 'Frontend'],
     icon: Code,
     showOnHomepage: false,
-    metricDrivenHeader: 'Bulletproof React applications powered by strict TypeScript.',
+    metricDrivenHeader: 'Catch data mismatches earlier',
     capabilities: ['Strict TypeScript Configuration', 'Generic Type Design', 'Zod Schema Validation', 'End-to-End Type Safety'],
     caseStudySlugs: ['borderless-ai', 'devfix'],
     faqs: [
-      { question: 'Why is TypeScript important for React?', answer: 'TypeScript catches over 15% of common bugs at compile time before they ever reach production, drastically reducing runtime crashes and improving developer velocity.' },
+      { question: 'Why is TypeScript important for React?', answer: 'Types help catch missing properties and incompatible component inputs during development. Runtime checks still matter when data comes from outside the app.' },
       { question: 'How do you handle API typings?', answer: 'I use tools like tRPC or Zod to create end-to-end type safety, ensuring the frontend instantly knows if the backend API response structure changes.' }
     ]
   },
   {
     slug: 'freelance-tailwind-react-developer',
     title: 'Freelance Tailwind React Developer',
-    description: 'Hire a frontend expert who builds stunning, responsive, and highly maintainable UIs using React and TailwindCSS.',
+    description: 'I translate design files into reusable components with consistent spacing, interaction states and mobile behavior.',
     tags: ['TailwindCSS', 'React', 'UI/UX', 'Design Systems'],
     icon: Sparkles,
     showOnHomepage: false,
-    metricDrivenHeader: 'Rapid UI development with TailwindCSS.',
+    metricDrivenHeader: 'Responsive layouts with React and Tailwind',
     capabilities: ['Figma to React', 'Responsive Design', 'Dark Mode Implementation', 'Tailwind Config Architecture'],
     caseStudySlugs: ['borderless-ai', 'omnibid'],
     faqs: [
-      { question: 'Can you perfectly match a Figma design?', answer: 'Yes, I specialize in "pixel-perfect" implementations, translating complex Figma auto-layouts directly into responsive TailwindCSS utility classes.' },
+      { question: 'How do you implement a Figma design?', answer: 'I use the Figma layout, spacing and components as a reference, then check how they adapt to different screen sizes and content lengths.' },
       { question: 'How do you keep Tailwind classes clean?', answer: 'I use utility libraries like `clsx` and `tailwind-merge` to build reusable UI components (like buttons and inputs) that encapsulate the messy utility strings.' }
     ]
   },
@@ -310,11 +310,11 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-node-js-backend-developer',
     title: 'Hire Node.js Backend Developer',
-    description: 'Hire a Senior Node.js developer to architect high-throughput, secure, and scalable backend APIs for your application.',
+    description: 'I design APIs, connect databases and move slower tasks to background workers.',
     tags: ['Node.js', 'Backend', 'API', 'Express'],
     icon: Server,
     showOnHomepage: false,
-    metricDrivenHeader: 'Scalable backend architectures built on Node.js.',
+    metricDrivenHeader: 'Node.js services for web and mobile apps',
     capabilities: ['REST API Development', 'Authentication Strategies', 'Database Optimization', 'Server Deployment'],
     caseStudySlugs: ['saddar', 'udhaar-book'],
     faqs: [
@@ -325,11 +325,11 @@ export const seoServices: Service[] = [
   {
     slug: 'freelance-nestjs-developer',
     title: 'Freelance NestJS Developer',
-    description: 'Looking for enterprise structure? Hire a freelance NestJS developer to build modular, strictly-typed backend services.',
+    description: 'I organize services around business rules, with validation at API boundaries and tests for the main workflows.',
     tags: ['NestJS', 'TypeScript', 'Enterprise', 'Backend'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Enterprise-grade Node.js backends powered by NestJS.',
+    metricDrivenHeader: 'NestJS modules and data access',
     capabilities: ['Dependency Injection Architecture', 'Microservices', 'GraphQL Integration', 'Swagger Documentation'],
     caseStudySlugs: [],
     faqs: [
@@ -340,11 +340,11 @@ export const seoServices: Service[] = [
   {
     slug: 'node-js-api-developer',
     title: 'Node.js API Developer',
-    description: 'Specialized Node.js API developer for building secure REST and GraphQL endpoints that power web and mobile clients.',
+    description: 'I build REST endpoints for web and mobile apps and document requests, error responses and authentication.',
     tags: ['API', 'Node.js', 'REST', 'GraphQL'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'Robust API contracts for web and mobile clients.',
+    metricDrivenHeader: 'API design and documentation',
     capabilities: ['API Rate Limiting', 'OAuth2 & JWT Auth', 'Input Validation (Zod/Joi)', 'API Versioning'],
     caseStudySlugs: ['saddar'],
     faqs: [
@@ -355,30 +355,30 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-senior-backend-engineer-node',
     title: 'Hire Senior Backend Engineer (Node.js)',
-    description: 'Bring technical depth to your server-side operations by hiring a Senior Backend Engineer specializing in Node ecosystem.',
+    description: 'I trace slow Node.js requests, review queues and database access, and help plan changes around current traffic.',
     tags: ['Senior Engineer', 'Backend', 'Node.js', 'Architecture'],
     icon: Server,
     showOnHomepage: false,
-    metricDrivenHeader: 'Senior backend leadership for complex Node.js systems.',
+    metricDrivenHeader: 'Backend performance and reliability',
     capabilities: ['System Architecture', 'Database Migration Strategy', 'Docker Containerization', 'AWS / Cloud Deployment'],
     caseStudySlugs: ['devfix'],
     faqs: [
       { question: 'Can you handle devops and deployment?', answer: 'Yes, as a senior backend engineer, I write Dockerfiles, configure CI/CD pipelines via GitHub Actions, and deploy to AWS or Vercel.' },
-      { question: 'How do you handle database migrations without downtime?', answer: 'I use structured migration tools (like Prisma Migrate) and employ blue-green deployment strategies to ensure zero downtime during schema changes.' }
+      { question: 'How do you handle database migrations without downtime?', answer: 'I plan backward-compatible schema changes, test migrations on staging and check for locks. Some changes still require a maintenance window.' }
     ]
   },
   {
     slug: 'postgresql-database-architect',
     title: 'PostgreSQL Database Architect',
-    description: 'Design highly efficient, normalized, and scalable PostgreSQL database schemas for your enterprise application.',
+    description: 'I design PostgreSQL tables and indexes and inspect query plans to understand where requests spend time.',
     tags: ['PostgreSQL', 'Database Design', 'SQL', 'Prisma'],
     icon: Database,
     showOnHomepage: false,
-    metricDrivenHeader: 'High-performance relational data architecture.',
+    metricDrivenHeader: 'Data models, migrations and query plans',
     capabilities: ['Schema Normalization', 'Index Optimization', 'Complex SQL Joins', 'Prisma / Drizzle ORM Setup'],
     caseStudySlugs: ['omnibid'],
     faqs: [
-      { question: 'Why PostgreSQL over NoSQL (like MongoDB)?', answer: 'PostgreSQL provides strict ACID compliance, relational integrity, and incredibly powerful JSONB support, making it the most robust choice for 99% of SaaS products.' },
+      { question: 'Why PostgreSQL over NoSQL (like MongoDB)?', answer: 'I prefer PostgreSQL when records have relationships and several updates need to succeed together. Document databases can suit data that is usually read as a single unit.' },
       { question: 'Can you optimize slow database queries?', answer: 'Yes, I analyze query execution plans (EXPLAIN ANALYZE) to add appropriate B-Tree or Hash indexes and rewrite inefficient joins.' }
     ]
   },
@@ -387,26 +387,26 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-full-stack-typescript-developer',
     title: 'Hire Full-Stack TypeScript Developer',
-    description: 'Hire a developer who writes perfectly typed code from the database schema all the way to the frontend UI using TypeScript.',
+    description: 'I share types across application layers and validate incoming data where it enters the system.',
     tags: ['TypeScript', 'Full Stack', 'React', 'Node.js'],
     icon: Code,
     showOnHomepage: false,
-    metricDrivenHeader: 'End-to-end type safety for rapid, bug-free development.',
+    metricDrivenHeader: 'TypeScript across the database, API and UI',
     capabilities: ['tRPC Integration', 'Prisma ORM', 'Shared Type Libraries', 'Full-Stack Testing'],
     caseStudySlugs: ['borderless-ai', 'devfix'],
     faqs: [
       { question: 'What is the benefit of full-stack TypeScript?', answer: 'By using TypeScript on both the frontend and backend, we can share data models. If a database column changes, the frontend code immediately throws an error during development, preventing production crashes.' },
-      { question: 'Do you use tRPC?', answer: 'Yes, I frequently use tRPC in Next.js applications to completely eliminate the need for writing manual fetch calls and API types.' }
+      { question: 'Do you use tRPC?', answer: 'Yes. For a TypeScript client and server, tRPC can share procedure types so changes to a response show up during development.' }
     ]
   },
   {
     slug: 'remote-full-stack-engineer-react-node',
     title: 'Remote Full-Stack Engineer (React & Node)',
-    description: 'Hire a reliable, autonomous remote Full-Stack Engineer to build and maintain your React and Node.js applications.',
+    description: 'I work on React and Node.js features, review pull requests and document decisions so teammates can pick up the work.',
     tags: ['Remote', 'Full Stack', 'React', 'Node.js'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'Autonomous full-stack execution across timezones.',
+    metricDrivenHeader: 'A remote engineer for your product team',
     capabilities: ['Async Communication', 'React Frontend Dev', 'Node.js Backend Dev', 'Agile Delivery'],
     caseStudySlugs: ['lumida-wealth'],
     faqs: [
@@ -417,11 +417,11 @@ export const seoServices: Service[] = [
   {
     slug: 'freelance-full-stack-saas-developer',
     title: 'Freelance Full-Stack SaaS Developer',
-    description: 'Looking to build a SaaS? Hire a freelance full-stack developer who understands subscriptions, multi-tenancy, and onboarding.',
+    description: 'I help define the first customer workflow, then build accounts, a dashboard, subscriptions and deployment.',
     tags: ['SaaS', 'Full Stack', 'Freelance', 'Next.js'],
     icon: Cloud,
     showOnHomepage: false,
-    metricDrivenHeader: 'Build your SaaS product from idea to MRR.',
+    metricDrivenHeader: 'A first SaaS release with billing',
     capabilities: ['Stripe Integration', 'Tenant Isolation', 'User Onboarding Flows', 'SaaS Metrics Tracking'],
     caseStudySlugs: ['omnibid', 'devfix'],
     faqs: [
@@ -432,11 +432,11 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-mern-stack-developer-senior',
     title: 'Hire Senior MERN Stack Developer',
-    description: 'Hire a Senior MERN (MongoDB, Express, React, Node.js) stack developer to build highly interactive, scalable web apps.',
+    description: 'I develop MERN applications and work on existing codebases where API responses, database queries or screens need attention.',
     tags: ['MERN Stack', 'MongoDB', 'React', 'Node.js'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Expert MERN stack development for modern web apps.',
+    metricDrivenHeader: 'MongoDB, Express, React and Node.js',
     capabilities: ['MongoDB Aggregations', 'Express APIs', 'React SPA', 'Mongoose Modeling'],
     caseStudySlugs: ['saddar'],
     faqs: [
@@ -447,11 +447,11 @@ export const seoServices: Service[] = [
   {
     slug: 'startup-mvp-full-stack-developer',
     title: 'Startup MVP Full-Stack Developer',
-    description: 'Hire a fast-shipping full-stack developer to architect and launch your startup MVP (Minimum Viable Product) in weeks, not months.',
+    description: 'We choose one problem to solve, agree on what a successful test looks like and build a working version for feedback.',
     tags: ['MVP', 'Startup', 'Full Stack', 'Rapid Prototyping'],
     icon: Sparkles,
     showOnHomepage: false,
-    metricDrivenHeader: 'Turn your startup idea into a launched MVP rapidly.',
+    metricDrivenHeader: 'An MVP your first users can try',
     capabilities: ['Rapid Prototyping', 'Lean Architecture', 'Core Feature Focus', 'Analytics Setup'],
     caseStudySlugs: ['omnibid', 'borderless-ai'],
     faqs: [
@@ -464,11 +464,11 @@ export const seoServices: Service[] = [
   {
     slug: 'freelance-ai-engineer',
     title: 'Freelance AI Engineer',
-    description: 'Hire a freelance AI Engineer to integrate GPT-4, Claude, and intelligent automation into your existing software products.',
+    description: 'I build search, extraction and summarization features and test the responses against examples you provide.',
     tags: ['AI', 'Freelance', 'LLMs', 'Automation'],
     icon: Cpu,
     showOnHomepage: false,
-    metricDrivenHeader: 'Inject artificial intelligence into your business logic.',
+    metricDrivenHeader: 'AI features for existing products',
     capabilities: ['OpenAI Integration', 'Prompt Engineering', 'AI Feature Design', 'API Cost Optimization'],
     caseStudySlugs: ['borderless-ai', 'devfix'],
     faqs: [
@@ -479,26 +479,26 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-openai-api-developer',
     title: 'Hire OpenAI API Developer',
-    description: 'Looking to build with GPT-4o or Whisper? Hire an expert OpenAI API developer to build robust, cost-effective integrations.',
+    description: 'I integrate the OpenAI API into your backend, handle structured output and connect model calls to approved functions.',
     tags: ['OpenAI API', 'GPT-4', 'API Development', 'Streaming'],
     icon: Sparkles,
     showOnHomepage: false,
-    metricDrivenHeader: 'Master the OpenAI API ecosystem.',
+    metricDrivenHeader: 'Model calls, tools and streaming responses',
     capabilities: ['Structured Outputs (JSON)', 'Token Streaming', 'Vision API', 'Whisper Integration'],
     caseStudySlugs: ['lumida-wealth', 'borderless-ai'],
     faqs: [
-      { question: 'How do you ensure the OpenAI API returns reliable data?', answer: 'I use OpenAI\'s "Structured Outputs" (Function Calling) combined with Zod validation to ensure the AI always returns exact, machine-readable JSON rather than unpredictable text.' },
+      { question: 'How do you ensure the OpenAI API returns reliable data?', answer: 'I use structured outputs and Zod to validate the shape of a response. I check important values separately against source data and route uncertain results for review.' },
       { question: 'Can you make the AI response type out smoothly?', answer: 'Yes, I implement Server-Sent Events (SSE) to stream tokens to the frontend, creating a fast, ChatGPT-like typing experience.' }
     ]
   },
   {
     slug: 'ai-saas-mvp-developer',
     title: 'AI SaaS MVP Developer',
-    description: 'Launch your AI wrapper or AI-native SaaS product. I build the frontend, the billing, and the complex LLM backend orchestration.',
+    description: 'I build a working example before adding the account management, billing and monitoring needed for a SaaS release.',
     tags: ['AI SaaS', 'MVP', 'Next.js', 'LLMs'],
     icon: Cloud,
     showOnHomepage: false,
-    metricDrivenHeader: 'Build and launch your AI SaaS product.',
+    metricDrivenHeader: 'Test the core AI feature first',
     capabilities: ['Next.js App Setup', 'AI Text/Image Generation', 'Stripe Billing', 'User Auth'],
     caseStudySlugs: ['omnibid', 'devfix'],
     faqs: [
@@ -509,11 +509,11 @@ export const seoServices: Service[] = [
   {
     slug: 'rag-application-developer',
     title: 'RAG Application Developer (Retrieval-Augmented Generation)',
-    description: 'Build "Chat with your Data" applications. I build RAG pipelines using Pinecone, pgvector, and LangChain.',
+    description: 'I build retrieval pipelines that select relevant passages for a model and let users open the source material.',
     tags: ['RAG', 'Vector DB', 'pgvector', 'Semantic Search'],
     icon: Database,
     showOnHomepage: false,
-    metricDrivenHeader: 'Make LLMs understand your private company data.',
+    metricDrivenHeader: 'Search your own documents',
     capabilities: ['Document Parsing (PDF/Docx)', 'Embedding Generation', 'Vector Search', 'Context Injection'],
     caseStudySlugs: ['borderless-ai'],
     faqs: [
@@ -524,11 +524,11 @@ export const seoServices: Service[] = [
   {
     slug: 'langchain-node-js-developer',
     title: 'LangChain Node.js Developer',
-    description: 'Hire a LangChain expert to orchestrate complex AI workflows, memory management, and prompt chaining in JavaScript/TypeScript.',
+    description: 'I use LangChain.js to connect retrieval, model calls and tools, with checks between steps.',
     tags: ['LangChain', 'Node.js', 'TypeScript', 'AI Workflows'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Complex AI orchestration using LangChain.js.',
+    metricDrivenHeader: 'Multi-step workflows in Node.js',
     capabilities: ['Prompt Chaining', 'Agentic Workflows', 'Conversation Memory', 'Tool/Function Execution'],
     caseStudySlugs: ['devfix'],
     faqs: [
@@ -539,11 +539,11 @@ export const seoServices: Service[] = [
   {
     slug: 'llm-integration-consultant',
     title: 'LLM Integration Consultant',
-    description: 'Get strategic advice on how to securely and cost-effectively integrate Large Language Models into your existing enterprise software.',
+    description: 'I compare model quality, cost and latency on representative tasks before recommending an integration.',
     tags: ['LLM', 'Consultant', 'Enterprise Strategy', 'AI Security'],
     icon: Server,
     showOnHomepage: false,
-    metricDrivenHeader: 'Strategic LLM integration for enterprise software.',
+    metricDrivenHeader: 'Choosing how to use a language model',
     capabilities: ['Architecture Review', 'Data Privacy Strategy', 'Model Selection (Open vs Closed)', 'Cost Audits'],
     caseStudySlugs: ['lumida-wealth'],
     faqs: [
@@ -554,11 +554,11 @@ export const seoServices: Service[] = [
   {
     slug: 'custom-ai-chatbot-developer',
     title: 'Custom AI Chatbot Developer',
-    description: 'Build a highly intelligent, context-aware AI customer service or internal knowledge chatbot tailored to your exact data.',
+    description: 'I connect chat to your help articles or internal documents and plan what to do when there is no clear answer.',
     tags: ['Chatbot', 'AI Assistant', 'Customer Service', 'Web'],
     icon: Smartphone,
     showOnHomepage: false,
-    metricDrivenHeader: 'AI chatbots that actually solve customer problems.',
+    metricDrivenHeader: 'A chatbot that can hand a question to a person',
     capabilities: ['Custom UI Chat Interfaces', 'Conversation History', 'Human Handoff', 'Knowledge Base Integration'],
     caseStudySlugs: ['borderless-ai'],
     faqs: [
@@ -569,11 +569,11 @@ export const seoServices: Service[] = [
   {
     slug: 'freelance-ai-agent-developer',
     title: 'Freelance AI Agent Developer',
-    description: 'Hire a developer to build autonomous AI agents that can browse the web, write code, or execute multi-step workflows independently.',
+    description: 'I define which functions an agent can call and where the workflow should stop for human approval.',
     tags: ['AI Agents', 'Autonomous', 'Multi-Agent', 'Workflows'],
     icon: Cpu,
     showOnHomepage: false,
-    metricDrivenHeader: 'Build autonomous agents that do real work.',
+    metricDrivenHeader: 'Tools and permissions for AI agents',
     capabilities: ['Multi-Agent Architecture', 'Web Browsing Tools', 'Code Execution Sandboxes', 'Self-Correction Loops'],
     caseStudySlugs: ['devfix'],
     faqs: [
@@ -584,11 +584,11 @@ export const seoServices: Service[] = [
   {
     slug: 'pgvector-database-expert',
     title: 'pgvector Database Expert',
-    description: 'Integrate vector search directly into your PostgreSQL database using pgvector. Build scalable semantic search without external tools.',
+    description: 'I use pgvector to search embeddings alongside relational data and tune indexes for the queries your product runs.',
     tags: ['pgvector', 'PostgreSQL', 'Vector Search', 'Embeddings'],
     icon: Database,
     showOnHomepage: false,
-    metricDrivenHeader: 'Unified relational and vector data architecture.',
+    metricDrivenHeader: 'Vector search inside PostgreSQL',
     capabilities: ['pgvector Extension Setup', 'Cosine Similarity Search', 'HNSW Indexing', 'Prisma Integration'],
     caseStudySlugs: ['omnibid'],
     faqs: [
@@ -599,15 +599,15 @@ export const seoServices: Service[] = [
   {
     slug: 'ai-automation-developer',
     title: 'AI Automation Developer',
-    description: 'Automate tedious backend business processes (like invoice processing, data extraction, and email sorting) using AI and LLMs.',
+    description: 'I build workflows for invoice extraction and email sorting that flag uncertain results for review.',
     tags: ['Automation', 'AI', 'Data Extraction', 'Workflow'],
     icon: Sparkles,
     showOnHomepage: false,
-    metricDrivenHeader: 'Save thousands of hours with AI data automation.',
+    metricDrivenHeader: 'Document processing and review queues',
     capabilities: ['Unstructured Data Extraction', 'Automated Email Parsing', 'PDF OCR & LLM Analysis', 'Webhook Web-scraping'],
     caseStudySlugs: ['devfix'],
     faqs: [
-      { question: 'Can AI extract data from messy PDFs?', answer: 'Yes. By passing PDFs through OCR and then into a Vision LLM (like GPT-4o), we can perfectly extract specific fields (like invoice totals) into clean JSON databases.' },
+      { question: 'Can AI extract data from messy PDFs?', answer: 'OCR and vision models can extract fields such as invoice totals. Scans and unusual layouts can introduce errors, so I validate values and flag uncertain records.' },
       { question: 'Do you integrate with tools like n8n or Make?', answer: 'Yes, I frequently use n8n to orchestrate complex API automations, dropping custom Node.js and AI scripts directly into the visual workflow.' }
     ]
   },
@@ -616,11 +616,11 @@ export const seoServices: Service[] = [
   {
     slug: 'hire-remote-senior-software-engineer',
     title: 'Hire Remote Senior Software Engineer',
-    description: 'Looking to expand your team globally? Hire a highly communicative, remote Senior Software Engineer to drive product delivery.',
+    description: 'I join product teams for web, mobile and backend work, with written updates and agreed meeting times.',
     tags: ['Remote', 'Senior Engineer', 'Global Team', 'Communication'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'Reliable, autonomous remote engineering talent.',
+    metricDrivenHeader: 'Remote collaboration across time zones',
     capabilities: ['Async Workflows', 'Code Quality Standards', 'Technical Documentation', 'Cross-Timezone Collaboration'],
     caseStudySlugs: ['lumida-wealth', 'saddar'],
     faqs: [
@@ -631,11 +631,11 @@ export const seoServices: Service[] = [
   {
     slug: 'freelance-software-architect',
     title: 'Freelance Software Architect',
-    description: 'Ensure your startup is built on a solid foundation. Hire a freelance software architect to design your database schema, API, and cloud deployment.',
+    description: 'I review requirements, map data flows and recommend an API, database and deployment approach.',
     tags: ['Software Architect', 'System Design', 'Consulting', 'Infrastructure'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Build it right the first time.',
+    metricDrivenHeader: 'A technical plan before development starts',
     capabilities: ['System Design (Draw.io/Eraser)', 'Tech Stack Selection', 'Database Normalization', 'Scalability Planning'],
     caseStudySlugs: ['borderless-ai', 'omnibid'],
     faqs: [
@@ -646,11 +646,11 @@ export const seoServices: Service[] = [
   {
     slug: 'fractional-cto-react-node',
     title: 'Fractional CTO (React & Node.js)',
-    description: 'Get executive-level technical leadership part-time. I act as a Fractional CTO to guide your development team, manage vendors, and oversee architecture.',
+    description: 'I can help founders review technical plans, assess vendors and guide an engineering team through architecture decisions.',
     tags: ['Fractional CTO', 'Leadership', 'React', 'Node.js'],
     icon: Monitor,
     showOnHomepage: false,
-    metricDrivenHeader: 'Executive technical leadership, on demand.',
+    metricDrivenHeader: 'Part-time technical leadership',
     capabilities: ['Vendor Management', 'Technical Hiring', 'Sprint Planning', 'Code Audits'],
     caseStudySlugs: ['lumida-wealth'],
     faqs: [
@@ -661,11 +661,11 @@ export const seoServices: Service[] = [
   {
     slug: 'b2b-saas-developer-for-hire',
     title: 'B2B SaaS Developer for Hire',
-    description: 'Hire a specialist in B2B SaaS development. I build scalable platforms with complex permissions, org management, and secure data handling.',
+    description: 'I build B2B products with team invitations, roles and access checks for each customer account.',
     tags: ['B2B', 'SaaS', 'Enterprise', 'Multi-tenant'],
     icon: Cloud,
     showOnHomepage: false,
-    metricDrivenHeader: 'Complex logic and secure data for B2B SaaS.',
+    metricDrivenHeader: 'Organization accounts and permissions',
     capabilities: ['Organization/Team Management', 'Role-Based Access Control (RBAC)', 'Audit Logging', 'SOC2 Compliant Architecture Patterns'],
     caseStudySlugs: ['saddar', 'omnibid'],
     faqs: [
@@ -676,41 +676,41 @@ export const seoServices: Service[] = [
   {
     slug: 'fintech-app-developer-react-native',
     title: 'Fintech App Developer (React Native & Node.js)',
-    description: 'Build secure, performant financial technology applications. Experienced in transaction handling, Ledger architectures, and high-security mobile apps.',
+    description: 'My experience includes credit records at Udhaar Book and portfolio tracking at Lumida Wealth. I build mobile screens and the APIs behind them.',
     tags: ['Fintech', 'React Native', 'Security', 'Ledger'],
     icon: Database,
     showOnHomepage: false,
-    metricDrivenHeader: 'Secure, robust architecture for Fintech applications.',
+    metricDrivenHeader: 'Mobile payments and ledger workflows',
     capabilities: ['Ledger Database Design', 'Transaction Safety (ACID)', 'Plaid / Stripe Integration', 'Biometric App Security'],
     caseStudySlugs: ['lumida-wealth', 'udhaar-book'],
     faqs: [
-      { question: 'How do you ensure transaction data is never lost?', answer: 'I utilize PostgreSQL with strict ACID transactions, ensuring that financial debits and credits either completely succeed together or completely roll back if an error occurs.' },
+      { question: 'What if only one part of a transfer succeeds?', answer: 'I use PostgreSQL transactions to group related updates. If a debit or credit fails, the transaction rolls back. Backup and recovery planning are separate tasks.' },
       { question: 'Are your React Native apps secure enough for Fintech?', answer: 'Yes, I implement secure keystores, prevent screen recording/screenshots on sensitive views, and obfuscate the JavaScript bundle for maximum security.' }
     ]
   },
   {
     slug: 'multi-tenant-saas-architect',
     title: 'Multi-Tenant SaaS Architect',
-    description: 'Hire an architect who understands the complexities of multi-tenant databases, custom domains, and scalable cloud deployments.',
+    description: 'I design how tenant identity, permissions, database queries and custom domains work together in a SaaS product.',
     tags: ['Multi-tenant', 'SaaS', 'Architecture', 'Next.js'],
     icon: Layers,
     showOnHomepage: false,
-    metricDrivenHeader: 'Securely scale your application to thousands of businesses.',
+    metricDrivenHeader: 'Data boundaries between customers',
     capabilities: ['Postgres RLS', 'Subdomain Routing (Vercel)', 'Tenant-Specific Styling', 'Shared vs Isolated Database Strategies'],
     caseStudySlugs: ['omnibid'],
     faqs: [
-      { question: 'Should we use one database or multiple databases for our tenants?', answer: 'For 90% of SaaS apps, a shared database with strict Row-Level Security (RLS) or tenant_id columns is best. I only recommend isolated databases for strict enterprise compliance.' },
+      { question: 'Should we use one database or multiple databases for our tenants?', answer: 'A shared database can simplify operations. Separate databases can help when customers have different isolation or hosting requirements. I weigh those needs against migration and support costs.' },
       { question: 'Can you implement custom subdomains (e.g., tenant.myapp.com)?', answer: 'Yes, utilizing Next.js middleware and Vercel\'s wildcard domains, I can route users dynamically based on their subdomain.' }
     ]
   },
   {
     slug: 'stripe-integration-expert',
     title: 'Stripe Integration Expert',
-    description: 'Stop fighting with billing logic. Hire a Stripe integration expert to implement complex SaaS subscriptions, metered billing, and secure webhooks.',
+    description: 'I integrate Stripe Checkout, recurring plans and metered billing, with webhook handling for renewals and failed payments.',
     tags: ['Stripe', 'Billing', 'SaaS', 'API'],
     icon: Code,
     showOnHomepage: false,
-    metricDrivenHeader: 'Flawless subscription billing and payment processing.',
+    metricDrivenHeader: 'Subscriptions and payment events',
     capabilities: ['Stripe Checkout', 'Customer Portal', 'Metered / Usage-Based Billing', 'Webhook Security (Signature Verification)'],
     caseStudySlugs: ['devfix'],
     faqs: [
@@ -721,11 +721,11 @@ export const seoServices: Service[] = [
   {
     slug: 'vercel-deployment-expert',
     title: 'Vercel Deployment & Infrastructure Expert',
-    description: 'Optimize your Vercel hosting. I specialize in Edge Functions, Serverless API tuning, and reducing bandwidth/execution costs.',
+    description: 'I review function execution, caching and bandwidth on Vercel to identify where requests spend time and money.',
     tags: ['Vercel', 'DevOps', 'Next.js', 'Serverless'],
     icon: Cloud,
     showOnHomepage: false,
-    metricDrivenHeader: 'Maximize Vercel performance while minimizing costs.',
+    metricDrivenHeader: 'Understand your hosting bill',
     capabilities: ['Edge Functions', 'Vercel KV / Blob', 'Custom Domain Config', 'Serverless Cold-Start Optimization'],
     caseStudySlugs: ['borderless-ai', 'omnibid'],
     faqs: [
@@ -735,42 +735,42 @@ export const seoServices: Service[] = [
   },
   {
     slug: 'hire-pakistan-senior-software-engineer',
-    title: 'Hire Senior Software Engineer (Pakistan)',
-    description: 'Looking to hire top-tier engineering talent in Pakistan? I offer Silicon Valley-level architecture and code quality at competitive remote rates.',
+    title: 'Senior Software Engineer with experience in Pakistan',
+    description: 'I’ve worked on ledger, retail and B2B products in Pakistan. I’m based in Kuala Lumpur and work remotely with international teams.',
     tags: ['Remote', 'Pakistan', 'Senior Engineer', 'Outsourcing'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'World-class engineering talent, highly competitive rates.',
-    capabilities: ['Fluent English Communication', 'US/EU Timezone Overlap', 'Silicon Valley Tech Stack', 'Autonomous Work Ethic'],
+    metricDrivenHeader: 'Experience with Pakistani product teams',
+    capabilities: ['Fluent English Communication', 'US/EU Timezone Overlap', 'React, Node.js and TypeScript', 'Independent delivery'],
     caseStudySlugs: ['lumida-wealth', 'saddar'],
     faqs: [
-      { question: 'Is the time difference a problem for US/EU clients?', answer: 'Not at all. I explicitly manage my schedule to provide several hours of direct overlap with US (EST) and European timezones for daily standups and syncs.' },
-      { question: 'How does payment work for international contracts?', answer: 'I accept payments via standard platforms like Deel, Payoneer, Wise, or direct wire transfers, making the accounting process seamless for your company.' }
+      { question: 'Is the time difference a problem for US/EU clients?', answer: 'I’m based in UTC+8. Tell me which meetings need live attendance so we can agree on a workable schedule.' },
+      { question: 'How does payment work for international contracts?', answer: 'We agree on a payment method before starting. Options include bank transfer, Deel, Payoneer or Wise, depending on availability.' }
     ]
   },
   {
     slug: 'remote-asian-timezone-senior-developer',
-    title: 'Remote Asian Timezone Senior Developer',
-    description: 'Hire a Senior Developer located in the Asian timezone to provide "follow-the-sun" development, ensuring your codebase progresses while your US team sleeps.',
+    title: 'Remote Senior Developer in UTC+8',
+    description: 'I work in UTC+8. We can agree on meeting times and use written handovers so work can continue across time zones.',
     tags: ['Remote', 'Asia Timezone', 'Follow-The-Sun', 'Development'],
     icon: Globe,
     showOnHomepage: false,
-    metricDrivenHeader: 'Accelerate development with follow-the-sun execution.',
-    capabilities: ['Async Handoffs', 'Overnight Bug Fixing', 'Independent Problem Solving', 'Clear Documentation'],
+    metricDrivenHeader: 'Remote engineering from Kuala Lumpur',
+    capabilities: ['Async Handoffs', 'Issue investigation', 'Independent Problem Solving', 'Clear Documentation'],
     caseStudySlugs: ['udhaar-book', 'saddar'],
     faqs: [
-      { question: 'What is "follow-the-sun" development?', answer: 'It means when your US-based team finishes their day, they hand off tasks to me in Asia. I work while they sleep, and when they wake up, the features are complete and ready for review.' },
-      { question: 'Can you work independently without hand-holding?', answer: 'Yes. As a senior engineer, I am extremely comfortable reading existing codebases, interpreting loose PRDs, and making smart architectural decisions autonomously.' }
+      { question: 'What is "follow-the-sun" development?', answer: 'Teams in different time zones leave a written handover with the next task, open questions and relevant pull requests. That lets someone pick up the work during their own day.' },
+      { question: 'Can you work independently?', answer: 'Yes. I can review an existing codebase, identify missing requirements and propose an approach. I flag decisions that need product input.' }
     ]
   },
   {
     slug: 'ai-workflow-automation',
     title: 'AI Workflow Automation & Agentic Systems Engineer',
-    description: 'Design and deploy production-grade AI workflow automation, autonomous agent pipelines, and custom API orchestrators with deterministic gating.',
+    description: 'I connect models to APIs and background jobs. Code validates inputs and proposed changes, and uncertain cases can go to a reviewer.',
     tags: ['AI Automation', 'Agentic Workflows', 'LangChain', 'Node.js', 'Python', 'Docker', 'OpenAI API', 'MCP', 'Tool Calling'],
     icon: Sparkles,
     showOnHomepage: false,
-    metricDrivenHeader: 'Eliminate manual bottlenecks with self-verifying autonomous AI systems.',
+    metricDrivenHeader: 'Checks before an AI action runs',
     capabilities: [
       'Deterministic Safety Gates & Anti-Hallucination Layers',
       'Docker-Sandboxed Autonomous Code Execution',
@@ -781,20 +781,20 @@ export const seoServices: Service[] = [
     caseStudySlugs: ['omnibid', 'devfix'],
     faqs: [
       {
-        question: 'How do you prevent automated AI workflows from hallucinating or making errors?',
-        answer: 'I employ deterministic guardrails where code strictly enforces boundaries before and after model invocation. AI is used solely for reasoning, while hardcoded schemas and validation layers ensure 100% predictable execution.'
+        question: 'How do you check AI output before taking action?',
+        answer: 'I validate the response structure, check important values against source records and route uncertain cases for review. Models can still make mistakes.'
       },
       {
         question: 'What platforms and tools do you use for AI automation?',
-        answer: 'Depending on your needs, I architect custom Node.js/TypeScript and Python event-driven pipelines, utilize LangChain/LlamaIndex, integrate Model Context Protocol (MCP), or build Docker-sandboxed execution agents.'
+        answer: 'I use Node.js, TypeScript or Python for the workflow, LangChain or LlamaIndex for retrieval, MCP for tools and Docker for isolated tasks.'
       },
       {
         question: 'Can you automate complex multi-step developer workflows?',
-        answer: 'Yes. For example, in DevFix I built an autonomous agent that catches broken build errors, spins up an isolated Docker container, writes code patches, and verifies compilation before committing changes.'
+        answer: 'In DevFix, the tool reads a build failure, tries a patch in Docker and reruns the build. Passing that check establishes that the code compiles.'
       },
       {
         question: 'How do you handle API cost control and rate limiting?',
-        answer: 'I implement deterministic pre-filtering (dropping invalid jobs or spam before the LLM is invoked), semantic response caching, token usage monitoring, and automatic fallback routing to cost-efficient smaller models.'
+        answer: 'I filter invalid requests before model calls, cache suitable replies and track token use. Smaller models can handle simpler tasks.'
       }
     ]
   }

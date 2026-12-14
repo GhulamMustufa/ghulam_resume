@@ -4,16 +4,16 @@ import { ProjectsVaultClient, type SerializedProject } from '@/components/projec
 import type { Project } from '@/types/portfolio'
 
 export const metadata: Metadata = {
-  title: 'Engineering Case Studies & AI R&D Systems | Ghulam Mustafa',
+  title: 'Engineering projects and case studies',
   description:
-    'Complete archive of production case studies, offline-first mobile apps, distributed SaaS backends, and deterministic autonomous AI systems engineered by Ghulam Mustafa.',
+    'Ghulam Mustafa’s work on mobile payments, retail ordering, investment dashboards and independent AI projects.',
   alternates: {
     canonical: '/projects',
   },
   openGraph: {
-    title: 'Engineering Case Studies & AI R&D Systems | Ghulam Mustafa',
+    title: 'Engineering projects and case studies',
     description:
-      'Production mobile platforms, high-throughput APIs, and deterministic AI architectures serving 100K+ users.',
+      'Explore web and mobile products I worked on and AI tools I built to test specific engineering ideas.',
     url: 'https://ghulam-mustafa.com/projects',
   },
 }

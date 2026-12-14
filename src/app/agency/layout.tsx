@@ -1,3 +1,4 @@
+import styles from './brand.module.css'
 import React from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -8,18 +9,18 @@ import { AgencyHeader } from './components/AgencyHeader'
 export const metadata: Metadata = {
   metadataBase: new URL('https://agency.ghulam-mustafa.com'),
   title: {
-    default: 'GM Labs | High-Performance Software & Autonomous AI Systems',
+    default: 'GM Labs | Full-Stack, Mobile & Generative AI Development',
     template: '%s | GM Labs',
   },
   description:
-    'Boutique software engineering and autonomous AI systems studio founded by Ghulam Mustafa. Architecting high-concurrency mobile apps, resilient cloud backends, and deterministic AI pipelines.',
+    'Work directly with Ghulam Mustafa on web and mobile apps, LLM integrations, document search with RAG and AI agents that connect to your tools.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'GM Labs | Engineering High-Performance Software & AI Systems',
+    title: 'GM Labs | Full-Stack, Mobile & Generative AI Development',
     description:
-      'We partner with venture-backed startups and growth enterprises to build production mobile apps, high-throughput cloud backends, and agentic AI architectures.',
+      'Work directly with Ghulam Mustafa on web and mobile apps, LLM integrations, document search with RAG and AI agents that connect to your tools.',
     url: 'https://agency.ghulam-mustafa.com',
     siteName: 'GM Labs',
     type: 'website',
@@ -28,15 +29,15 @@ export const metadata: Metadata = {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'GM Labs | High-Performance Software & Autonomous AI Systems',
+        alt: 'GM Labs | Full-Stack, Mobile & Generative AI Development',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GM Labs | Engineering High-Performance Software & AI Systems',
+    title: 'GM Labs | Full-Stack, Mobile & Generative AI Development',
     description:
-      'We partner with venture-backed startups and growth enterprises to build production mobile apps, high-throughput cloud backends, and agentic AI architectures.',
+      'Work directly with Ghulam Mustafa on web and mobile apps, LLM integrations, document search with RAG and AI agents that connect to your tools.',
     images: ['/og-image.jpg'],
   },
 }
@@ -47,7 +48,7 @@ export default function AgencyLayout({
   children: React.ReactNode
 }) {
   return (
-    <div className="min-h-screen bg-[#070A10] text-[#E2E8F0] selection:bg-blue-600 selection:text-white font-sans antialiased">
+    <div className={styles.brand + ' min-h-screen selection:bg-blue-600 selection:text-white antialiased'}>
       {/* Subtle Ambient Glow */}
       <div 
         className="pointer-events-none fixed inset-0 z-0 opacity-40"
@@ -66,9 +67,9 @@ export default function AgencyLayout({
       </main>
 
       {/* Agency Footer */}
-      <footer className="relative z-10 border-t border-white/[0.08] bg-[#04060A] pt-10 sm:pt-14 pb-8 sm:pb-12 text-slate-400">
+      <footer className="relative z-10 border-t border-[var(--line)] bg-[var(--section)] pt-10 sm:pt-14 pb-8 sm:pb-12 text-slate-400">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-8 sm:gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 pb-8 sm:pb-10 border-b border-white/[0.06]">
+          <div className="grid gap-8 sm:gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 pb-8 sm:pb-10 border-b border-[var(--line)]">
             {/* Col 1: Brand & Positioning */}
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-2">
@@ -80,10 +81,10 @@ export default function AgencyLayout({
                 </span>
               </div>
               <p className="text-xs leading-relaxed text-slate-400 mt-1">
-                Boutique engineering practice specializing in high-throughput cloud platforms, mission-critical mobile apps, and deterministic autonomous AI systems.
+                An independent studio for web, mobile and generative AI applications.
               </p>
               <p className="text-xs text-slate-500 font-mono">
-                Founded &amp; Led by Ghulam Mustafa
+                Founded by Ghulam Mustafa
               </p>
             </div>
 
@@ -93,10 +94,10 @@ export default function AgencyLayout({
                 Practice Areas
               </p>
               <ul className="space-y-2 text-xs">
-                <li><Link href="/agency#services" className="hover:text-white transition-colors">Autonomous AI &amp; Agents</Link></li>
-                <li><Link href="/agency#services" className="hover:text-white transition-colors">React Native Mobile Engineering</Link></li>
-                <li><Link href="/agency#services" className="hover:text-white transition-colors">Full-Stack SaaS &amp; Cloud</Link></li>
-                <li><Link href="/agency#services" className="hover:text-white transition-colors">Architecture &amp; Latency Audits</Link></li>
+                <li><Link href="/agency#services" className="hover:text-white transition-colors">Generative AI &amp; LLM integration</Link></li>
+                <li><Link href="/agency#services" className="hover:text-white transition-colors">React Native development</Link></li>
+                <li><Link href="/agency#services" className="hover:text-white transition-colors">Web apps &amp; cloud services</Link></li>
+                <li><Link href="/agency#services" className="hover:text-white transition-colors">Performance reviews</Link></li>
               </ul>
             </div>
 
@@ -117,7 +118,7 @@ export default function AgencyLayout({
             {/* Col 4: Contact & Channels */}
             <div>
               <p className="font-mono text-xs font-bold text-white uppercase tracking-wider mb-3">
-                Direct Channels
+                Contact
               </p>
               <ul className="space-y-2.5 text-xs">
                 <li>
@@ -144,8 +145,8 @@ export default function AgencyLayout({
 
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
             <p>© {new Date().getFullYear()} GM Labs. All rights reserved.</p>
-            <p className="font-mono text-[0.7rem] text-slate-500">
-              Operational Hubs: Karachi, PK · Kuala Lumpur, MY · Remote-First
+            <p className="font-mono text-xs text-slate-500">
+              Kuala Lumpur, Malaysia · Karachi, Pakistan · Remote
             </p>
           </div>
         </div>

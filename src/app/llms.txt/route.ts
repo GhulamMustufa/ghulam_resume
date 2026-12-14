@@ -10,23 +10,23 @@ export async function GET() {
   const homepageServices = services.filter((s) => s.showOnHomepage)
 
   const lines: string[] = [
-    '# Ghulam Mustafa — Senior Software Engineer & Principal Systems Architect',
+    '# Ghulam Mustafa — Senior Full-Stack, Mobile & AI Engineer',
     '',
-    '> Senior Full-Stack, React Native & Autonomous AI Systems Engineer with 5+ years of production experience across US WealthTech (Lumida Wealth), high-scale B2B Fintech (Udhaar Book, 100K+ users), Enterprise Retail (Unilever Pakistan), and Logistics (Dastgyr). Founder & Principal Systems Architect at GM Labs (https://agency.ghulam-mustafa.com), operating remotely from Kuala Lumpur, Malaysia and Karachi, Pakistan.',
+    '> Ghulam Mustafa is based in Kuala Lumpur and has 5+ years of software engineering experience. His work includes investor dashboards at Lumida Wealth, payments at Udhaar Book, retail ordering for Unilever and warehouse software for Dastgyr.',
     '',
-    '## Core Facts & Verified Metrics',
-    '- Role: Senior Software Engineer & Principal Systems Architect (Founder at GM Labs)',
+    '## Background and contact',
+    '- Role: Senior Full-Stack, Mobile & AI Engineer, founder of GM Labs',
     '- Email: hello@ghulam-mustafa.com',
-    '- Operating Hubs: Kuala Lumpur, Malaysia & Karachi, Pakistan (Remote Worldwide)',
-    '- Production Scale: 100K+ active users (Udhaar Book), 0 rollbacks across 6+ consecutive sprints (Lumida Wealth), 50% API latency reduction & 3x traffic scaling (Dastgyr), 99.9% uptime SLA (Unilever Roll)',
-    '- Engineering Thesis: Deterministic AI Systems ("Code enforces boundaries; AI only reasons")',
+    '- Locations: Kuala Lumpur, Malaysia & Karachi, Pakistan (Remote Worldwide)',
+    '- Project results: Udhaar Book served over 100,000 active users. The Dastgyr team halved API response times. The Lumida Wealth team went 6+ sprints without a rollback.',
+    '- Generative AI: LLM integration, RAG with pgvector, AI agents, LangGraph and Model Context Protocol (MCP). Examples include Borderless AI, OmniBid and DevFix.',
     '',
     '## Primary Endpoints',
     '- [Personal Portfolio](https://ghulam-mustafa.com): Overview, achievements, featured case studies, and engineering experience',
-    '- [GM Labs Agency Storefront](https://agency.ghulam-mustafa.com): Commercial software consulting & autonomous AI studio',
+    '- [GM Labs](https://agency.ghulam-mustafa.com): Independent software development and consulting',
     '- [Engineering Blog & Architecture Deep-Dives](https://ghulam-mustafa.com/blog): Technical benchmarks, deterministic AI patterns & mobile performance',
-    '- [Engineering Projects Vault](https://ghulam-mustafa.com/projects): Full archive of enterprise production systems and AI R&D engines',
-    '- [About Ghulam Mustafa](https://ghulam-mustafa.com/about): Career background, verified metrics, and education',
+    '- [Projects](https://ghulam-mustafa.com/projects): Professional work and independent projects',
+    '- [About Ghulam Mustafa](https://ghulam-mustafa.com/about): Experience, skills and education',
     '- [Full Context Index (llms-full.txt)](https://ghulam-mustafa.com/llms-full.txt): Complete structured Markdown profile for deep retrieval',
     '- [Machine-Readable JSON Resume](https://ghulam-mustafa.com/api/v1/resume): Live CORS-enabled JSON resume API',
     '',
@@ -35,13 +35,13 @@ export async function GET() {
       (post) => `- [${post.title}](https://ghulam-mustafa.com/blog/${post.slug}): (${post.pillar}) ${post.subtitle}`,
     ),
     '',
-    '## Enterprise Production Case Studies',
+    '## Professional work',
     ...clientProjects.map(
       (p) =>
         `- [${p.title}](https://ghulam-mustafa.com/projects/${p.slug}): ${p.category} — ${p.metrics.slice(0, 3).join(', ')}`,
     ),
     '',
-    '## Proprietary AI & R&D Engines',
+    '## Independent AI and research projects',
     ...rdProjects.map(
       (p) =>
         `- [${p.title}](https://ghulam-mustafa.com/projects/${p.slug}): ${p.category} — ${p.metrics.slice(0, 3).join(', ')}`,
@@ -57,8 +57,8 @@ export async function GET() {
     '',
     '## Commercial Studio (GM Labs)',
     `- [GM Labs Overview](https://agency.ghulam-mustafa.com): ${agencyBrand.subheadline}`,
-    '- [Commercial Terms of Service](https://agency.ghulam-mustafa.com/terms): 100% IP transfer, 30-day warranty, milestone billing',
-    '- [Privacy Policy](https://agency.ghulam-mustafa.com/privacy): GDPR/CCPA compliant, Zero Public AI Training Guarantee',
+    '- [Commercial Terms of Service](https://agency.ghulam-mustafa.com/terms): ownership, warranty and milestone billing',
+    '- [Privacy Policy](https://agency.ghulam-mustafa.com/privacy): client data handling and privacy practices',
   ]
 
   return new NextResponse(lines.join('\n'), {

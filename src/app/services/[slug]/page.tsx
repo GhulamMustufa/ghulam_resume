@@ -184,9 +184,9 @@ export default async function ServicePage({ params }: Props) {
                 <h3 className="font-semibold text-lg mb-1 group-hover:text-[var(--color-accent-blue-text)] transition-colors" style={{ color: 'var(--color-text-main)' }}>
                   {project.title}
                 </h3>
-                <p className="text-sm line-clamp-2" style={{ color: 'var(--color-text-muted)' }}>
+                <div className="text-sm line-clamp-2" style={{ color: 'var(--color-text-muted)' }}>
                   {project.problem}
-                </p>
+                </div>
               </Link>
             ))}
           </div>

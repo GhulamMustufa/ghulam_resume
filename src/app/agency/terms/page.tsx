@@ -1,3 +1,4 @@
+import styles from '../brand.module.css'
 import React from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function AgencyTermsPage() {
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+    <div className={styles.legal + ' max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16'}>
       {/* Back button */}
       <Link
         href="/"
@@ -25,7 +26,7 @@ export default function AgencyTermsPage() {
         Back to GM Labs
       </Link>
 
-      <div className="border-b border-white/[0.08] pb-6 mb-8 sm:mb-10">
+      <div className="border-b border-[var(--line)] pb-6 mb-8 sm:mb-10">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-3">
           <ShieldCheck size={13} />
           COMMERCIAL AGREEMENT
@@ -38,7 +39,7 @@ export default function AgencyTermsPage() {
         </p>
       </div>
 
-      <div className="space-y-8 sm:space-y-10 text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">
+      <div className="space-y-8 sm:space-y-10 text-base text-slate-300 leading-relaxed font-sans">
         {/* Section 1 */}
         <section className="space-y-3">
           <h2 className="text-lg font-bold text-white tracking-tight">1. Overview &amp; Engagement Scope</h2>
@@ -150,7 +151,7 @@ export default function AgencyTermsPage() {
           <p>
             For commercial inquiries, invoicing disputes, payment verification, or legal notices, please reach out to our team:
           </p>
-          <div className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-4 font-mono text-xs text-slate-300 space-y-1.5">
+          <div className="rounded-xl border border-[var(--line)] bg-[var(--card)] p-4 font-mono text-base text-slate-300 space-y-1.5">
             <p><strong className="text-white">Operating Entity:</strong> {agencyBrand.legalName}</p>
             <p><strong className="text-white">Operational Hubs:</strong> Karachi, Pakistan &amp; Kuala Lumpur, Malaysia (Remote-First Digital Practice)</p>
             <p><strong className="text-white">Support SLA:</strong> Inquiries acknowledged within 24 business hours</p>

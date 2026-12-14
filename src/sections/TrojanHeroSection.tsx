@@ -70,7 +70,7 @@ export function TrojanHeroSection({ urlCompany, data }: { urlCompany: string, da
               className="text-title-1 font-semibold mb-6"
               style={{ color: 'var(--color-text-secondary)', letterSpacing: '-0.02em' }}
             >
-              Direct B2B Engineering Partner ready to accelerate the {jobTitle} roadmap.
+              My experience with the {jobTitle} role in mind
             </motion.h2>
 
             <motion.p
@@ -78,7 +78,7 @@ export function TrojanHeroSection({ urlCompany, data }: { urlCompany: string, da
               className="text-body-lg mb-8 max-w-2xl"
               style={{ color: 'var(--color-text-main)' }}
             >
-              I saw your open role for {jobTitle}. As an independent contractor (zero visa or local tax friction), I can jump into your codebase immediately. Here is why I am the perfect fit for {companyName}:
+              I’m interested in the {jobTitle} opening at {companyName}. Here’s how my experience relates to the work.
             </motion.p>
             
             {data && (

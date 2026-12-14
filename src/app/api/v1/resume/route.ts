@@ -12,7 +12,7 @@ export async function GET() {
   const resume = {
     personalInfo: {
       name: 'Ghulam Mustafa',
-      title: 'Senior Full-Stack & AI Engineer',
+      title: 'Senior Full-Stack, Mobile & AI Engineer',
       email: contactDetails.find((c) => c.label === 'Email')?.value,
       phone: {
         primary: contactDetails.find((c) => c.label === 'WhatsApp (MY)')?.value,
@@ -24,7 +24,7 @@ export async function GET() {
       })),
     },
     summary:
-      'Senior Full-Stack & AI Engineer specializing in React, Next.js, React Native, Node.js, and LLM integrations. Proven track record of shipping high-performance, scalable products for B2B enterprises, fintech startups, and high-traffic consumer apps.',
+      'Senior full-stack, mobile and AI engineer with 5+ years in software development. I build apps with React, Next.js, React Native and Node.js and integrate generative AI using LLMs, RAG and AI agents.',
     experience: experiences.map((exp) => ({
       role: exp.role,
       company: exp.company,

@@ -5,16 +5,16 @@ import { ExperienceSection } from '@/sections/ExperienceSection'
 import { EducationSection } from '@/sections/EducationSection'
 
 export const metadata: Metadata = {
-  title: 'About Ghulam Mustafa | Senior Software Engineer & AI Architect',
+  title: 'About Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
   description:
-    'Background, engineering philosophy, and enterprise track record of Ghulam Mustafa. Over 5 years scaling React Native mobile apps and autonomous AI SaaS platforms.',
+    'Ghulam Mustafa’s experience building mobile apps, web platforms and generative AI features for fintech, retail and logistics.',
   alternates: {
     canonical: '/about',
   },
   openGraph: {
-    title: 'About Ghulam Mustafa | Senior Software Engineer & AI Architect',
+    title: 'About Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
     description:
-      'Learn about Ghulam Mustafa: Senior Software Engineer with zero-rollback releases on high-net-worth fintech platforms and apps serving 100K+ active users.',
+      'Explore Ghulam Mustafa’s engineering roles, contributions to mobile and web products, technical skills and education.',
     url: 'https://ghulam-mustafa.com/about',
   },
 }
@@ -25,7 +25,7 @@ export default function AboutPage() {
       <div className="mb-12">
         <h1 className="text-4xl font-bold mb-4" style={{ color: 'var(--color-text-main)' }}>About Me</h1>
         <p className="text-lg" style={{ color: 'var(--color-text-secondary)' }}>
-          I am a Senior Software Engineer specializing in frontend and mobile development, with a strong focus on AI integration and scalable SaaS architectures. Here is a summary of my background, skills, and experience.
+          I’m Ghulam Mustafa, a senior software engineer based in Kuala Lumpur. I started with React and React Native. Working on retail orders and digital ledgers took me deeper into APIs, databases and offline storage. At Lumida Wealth, I integrated the OpenAI API into investment dashboards. My independent AI engineering work includes document retrieval, LLM evaluation and agents that test code changes.
         </p>
       </div>
       

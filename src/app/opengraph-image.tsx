@@ -1,13 +1,13 @@
 import { ImageResponse } from 'next/og'
 
-export const alt = 'Ghulam Mustafa — Product-Minded AI, SaaS & Mobile Engineer'
+export const alt = 'Ghulam Mustafa — Senior Full-Stack, Mobile & AI Engineer'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
 const stats = [
   { value: '100K+', label: 'App Users' },
   { value: '50%', label: 'API Latency Cut' },
-  { value: '99.9%', label: 'Uptime' },
+  { value: '40%', label: 'Faster Startup' },
   { value: '5+', label: 'Years Exp.' },
 ]
 
@@ -82,9 +82,9 @@ export default function Image() {
               marginBottom: '18px',
             }}
           >
-            Product-Minded{' '}
+            Senior{' '}
             <span style={{ color: '#38bdf8', marginLeft: '8px', marginRight: '8px' }}>
-              AI, SaaS &amp; Mobile
+              Full-Stack, Mobile &amp; AI
             </span>{' '}
             Engineer
           </div>
@@ -99,7 +99,7 @@ export default function Image() {
               letterSpacing: '0.5px',
             }}
           >
-            React · React Native · Node.js · TypeScript · Next.js · AI / LLM
+            React · React Native · Node.js · TypeScript · Next.js · Generative AI · LLMs · RAG
           </div>
         </div>
 
