@@ -3,8 +3,9 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, ChevronRight, Clock, Sparkles, Terminal } from 'lucide-react'
 import { blogPosts, getBlogPostBySlug } from '@/data/blogPosts'
-import { projects, services } from '@/data/portfolioData'
-import { seoServices } from '@/data/seoServices'
+import { projects } from '@/data/portfolioData'
+import { serviceHubs } from '@/data/seoServices'
+import { hubForLegacySlug } from '@/data/legacyServiceRedirects'
 import type { BlogPost } from '@/types/blog'
 
 export function generateStaticParams() {
@@ -80,7 +81,12 @@ export default async function BlogArticlePage({ params }: Props) {
   const relatedProject = post.relatedProjectSlug
     ? projects.find((p) => p.slug === post.relatedProjectSlug)
     : undefined
-  const relatedService = [...services, ...seoServices].find((s) => s.slug === post.relatedServiceSlug)
+  const relatedHubSlug = post.relatedServiceSlug
+    ? (serviceHubs.some((h) => h.slug === post.relatedServiceSlug)
+        ? post.relatedServiceSlug
+        : hubForLegacySlug(post.relatedServiceSlug))
+    : undefined
+  const relatedService = serviceHubs.find((s) => s.slug === relatedHubSlug)
   const curatedSlugs = post.relatedPostSlugs || []
   const relatedPosts = curatedSlugs
     .map((s) => getBlogPostBySlug(s))
@@ -521,6 +527,26 @@ export default async function BlogArticlePage({ params }: Props) {
                 </span>
               </Link>
             )}
+
+            <a
+              href="https://agency.ghulam-mustafa.com/checklist"
+              className="surface-card p-5 flex flex-col justify-between group"
+            >
+              <div>
+                <p className="text-mono text-[0.65rem] mb-1" style={{ color: 'var(--color-accent-green-text)' }}>
+                  FREE CHECKLIST
+                </p>
+                <h3 className="text-base font-semibold mb-1" style={{ color: 'var(--color-text-main)' }}>
+                  Safe AI Launch Checklist
+                </h3>
+                <p className="text-xs line-clamp-2" style={{ color: 'var(--color-text-muted)' }}>
+                  15 checks for guardrails, evals, human approval, cost and privacy before you ship AI.
+                </p>
+              </div>
+              <span className="mt-3 inline-flex items-center gap-1 text-xs font-medium" style={{ color: 'var(--color-accent-green-text)' }}>
+                Get the checklist <ArrowRight size={12} aria-hidden="true" />
+              </span>
+            </a>
           </div>
         </section>
       )}

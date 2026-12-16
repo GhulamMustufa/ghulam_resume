@@ -4,7 +4,6 @@ import {
   education,
   projects,
   skillGroups,
-  services,
   aiFocus,
 } from '@/data/portfolioData'
 import { seoServices } from '@/data/seoServices'
@@ -18,7 +17,7 @@ function textOf(primary: Project['problem'], fallback?: string): string {
 }
 
 export async function GET() {
-  const allServices = [...services, ...seoServices]
+  const allServices = seoServices // 8 deep hubs (Phase 3); homepage cards link to same hubs
 
   const lines: string[] = [
     '# Ghulam Mustafa & GM Labs — Complete Knowledge Index',

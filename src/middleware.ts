@@ -10,6 +10,14 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301)
   }
 
+  // 1b. Duplicate Vercel domain -> canonical domain (308, preserves path)
+  if ((request.headers.get('host') || url.hostname) === 'resume-ghulam.vercel.app') {
+    url.hostname = 'ghulam-mustafa.com'
+    url.protocol = 'https:'
+    url.port = ''
+    return NextResponse.redirect(url, 308)
+  }
+
   // 2. Subdomain routing for agency.ghulam-mustafa.com
   const hostname = request.headers.get('host') || url.hostname || ''
   const isAgencySubdomain = hostname.startsWith('agency.') || hostname === 'agency.ghulam-mustafa.com'

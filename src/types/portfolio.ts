@@ -101,4 +101,9 @@ export type Service = {
   capabilities?: string[]
   caseStudySlugs?: string[]
   faqs?: { question: string; answer: string }[]
+  // Phase 3 hub-page fields
+  intro?: string
+  proof?: { value: string; label: string }[]
+  process?: { step: string; detail: string }[]
+  relatedBlogSlugs?: string[]
 }

@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { projects, services } from '@/data/portfolioData'
+import { projects } from '@/data/portfolioData'
 import { seoServices } from '@/data/seoServices'
 import { agencyBrand } from '@/data/agencyData'
 import { blogPosts } from '@/data/blogPosts'
@@ -7,7 +7,6 @@ import { blogPosts } from '@/data/blogPosts'
 export async function GET() {
   const clientProjects = projects.filter((p) => p.track === 'client')
   const rdProjects = projects.filter((p) => p.track !== 'client')
-  const homepageServices = services.filter((s) => s.showOnHomepage)
 
   const lines: string[] = [
     '# Ghulam Mustafa — Senior Software Engineer; Founder & Lead Engineer, GM Labs',
@@ -51,10 +50,7 @@ export async function GET() {
     ),
     '',
     '## Core Practice Areas & Hiring Pages',
-    ...homepageServices.map(
-      (s) => `- [${s.title}](https://ghulam-mustafa.com/services/${s.slug}): ${s.description}`,
-    ),
-    ...seoServices.slice(0, 6).map(
+    ...seoServices.map(
       (s) => `- [${s.title}](https://ghulam-mustafa.com/services/${s.slug}): ${s.description}`,
     ),
     '',
