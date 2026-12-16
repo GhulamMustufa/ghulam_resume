@@ -106,7 +106,7 @@ export default function AgencyHomePage() {
 
           {/* Subheadline */}
           <p className="mt-4 sm:mt-6 text-sm sm:text-base lg:text-lg text-[var(--color-text-secondary)] leading-relaxed max-w-2xl">
-            One AI workflow in your product. Fixed scope, <strong className="text-[var(--color-text-main)]">USD 750–1,500</strong>, code checks + evals + human approval. Built by me, not handed off.
+            One agentic AI, RAG or LLM workflow in your product. Fixed scope, <strong className="text-[var(--color-text-main)]">USD 750–1,500</strong>, code checks + evals + human approval. Built by me, not handed off.
           </p>
           <div className="mt-8 w-full max-w-2xl"><GateRail /></div>
 

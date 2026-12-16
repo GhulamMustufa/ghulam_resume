@@ -16,20 +16,20 @@ const SITE_URL = 'https://ghulam-mustafa.com'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Ghulam Mustafa | Senior Software Engineer | Web, Mobile & AI',
+    default: 'Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
     template: '%s | Ghulam Mustafa',
   },
   description:
-    'Senior Software Engineer building production-grade SaaS, web/mobile applications, backend systems, and AI-powered products across the full stack.',
+    'Senior full-stack, mobile and AI engineer. I build AI agents, RAG and LLM features with guardrails, evals and human approval — on React, React Native, Next.js and Node.js.',
   authors: [{ name: 'Ghulam Mustafa' }],
 
   openGraph: {
     title: {
-      default: 'Ghulam Mustafa | Senior Software Engineer | Web, Mobile & AI',
+      default: 'Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
       template: '%s | Ghulam Mustafa',
     },
     description:
-      'Senior Software Engineer building production-grade SaaS, web/mobile applications, backend systems, and AI-powered products across the full stack.',
+      'Senior full-stack, mobile and AI engineer. I build AI agents, RAG and LLM features with guardrails, evals and human approval — on React, React Native, Next.js and Node.js.',
     type: 'website',
     url: SITE_URL,
     siteName: 'Ghulam Mustafa — Portfolio',
@@ -45,10 +45,10 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: {
-      default: 'Ghulam Mustafa | Senior Software Engineer | Web, Mobile & AI',
+      default: 'Ghulam Mustafa | Senior Full-Stack, Mobile & AI Engineer',
       template: '%s | Ghulam Mustafa',
     },
-    description: 'Senior Software Engineer building production-grade SaaS, web/mobile applications, backend systems, and AI-powered products across the full stack.',
+    description: 'Senior full-stack, mobile and AI engineer. I build AI agents, RAG and LLM features with guardrails, evals and human approval — on React, React Native, Next.js and Node.js.',
     images: ['/og-image.jpg'],
   },
 
@@ -85,7 +85,7 @@ function buildJsonLd(isAgency: boolean) {
         logo: 'https://agency.ghulam-mustafa.com/logo.png',
         image: 'https://agency.ghulam-mustafa.com/og-image.jpg',
         description:
-          'Mobile apps, web products and AI features for startups and growth-stage teams. You work with the founder directly.',
+          'AI agents, RAG and LLM features, plus mobile apps and web products for startups and growth-stage teams. You work with the founder directly.',
         email: 'hello@ghulam-mustafa.com',
         founder: {
           '@type': 'Person',
@@ -111,9 +111,9 @@ function buildJsonLd(isAgency: boolean) {
         '@id': 'https://ghulam-mustafa.com/#person',
         name: 'Ghulam Mustafa',
         alternateName: 'GhulamMustufa',
-        jobTitle: 'Senior Software Engineer; Founder & Lead Engineer, GM Labs',
+        jobTitle: 'Senior Full-Stack & Mobile Engineer; AI Engineer (LLM, RAG, agents); Founder & Lead Engineer, GM Labs',
         description:
-          'Senior full-stack and mobile engineer. React, React Native, Node.js and AI features with code checks and human approval. Previously Lumida Wealth; founder of GM Labs.',
+          'Senior full-stack, mobile and AI engineer specialising in LLM integration, agentic workflows and RAG with guardrails, evals and human approval. React, React Native, Next.js, Node.js. Previously Lumida Wealth; founder of GM Labs.',
         image: 'https://ghulam-mustafa.com/photo.jpg',
         url: SITE_URL,
         email: 'hello@ghulam-mustafa.com',
@@ -135,7 +135,10 @@ function buildJsonLd(isAgency: boolean) {
           'NestJS',
           'PostgreSQL',
           'pgvector RAG',
-          'AI Evals and Human Approval',
+          'LLM Integration',
+          'AI Agents',
+          'Agentic Workflows',
+          'AI Guardrails, Evals and Human Approval',
           'Docker',
           'Prisma',
           'Sentry',

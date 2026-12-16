@@ -37,9 +37,9 @@ const profilePageSchema = {
     '@id': 'https://ghulam-mustafa.com/#person',
     name: 'Ghulam Mustafa',
     alternateName: 'GhulamMustufa',
-    jobTitle: 'Senior Software Engineer; Founder & Lead Engineer, GM Labs',
+    jobTitle: 'Senior Full-Stack & Mobile Engineer; AI Engineer (LLM, RAG, agents); Founder & Lead Engineer, GM Labs',
     description:
-      'Senior full-stack and mobile engineer. React, React Native, Node.js and AI features with code checks and human approval. Previously Lumida Wealth; founder of GM Labs.',
+      'Senior full-stack, mobile and AI engineer specialising in LLM integration, agentic workflows and RAG with guardrails, evals and human approval. React, React Native, Next.js, Node.js. Previously Lumida Wealth; founder of GM Labs.',
     image: 'https://ghulam-mustafa.com/photo.jpg',
     url: 'https://ghulam-mustafa.com',
     sameAs: [

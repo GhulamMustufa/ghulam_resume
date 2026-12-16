@@ -35,7 +35,7 @@ export function HeroSection() {
               style={{ background: 'var(--color-accent-green-text)' }}
               aria-hidden="true"
             />
-            GM Labs founder · Open to senior roles + AI pilots
+            AI Engineer · GM Labs founder · Open to senior roles + AI pilots
           </span>
         </motion.div>
 
@@ -51,7 +51,7 @@ export function HeroSection() {
             >
               Senior full-stack &amp; mobile engineer.{' '}
               <span style={{ color: 'var(--color-accent-blue-text)' }}>
-                I ship AI that doesn&apos;t break production.
+                I build AI agents and RAG that don&apos;t break production.
               </span>
             </motion.h1>
 
@@ -61,7 +61,7 @@ export function HeroSection() {
               className="text-body-lg mt-4 max-w-2xl"
               style={{ color: 'var(--color-text-muted)' }}
             >
-              React, React Native and Node.js for 5+ years — Lumida Wealth, Udhaar Book (100K+ users), Dastgyr. Now running GM Labs and open to the right senior role.
+              AI engineer specialising in LLM integration, agentic workflows and RAG — on React, React Native, Next.js and Node.js, 5+ years. Lumida Wealth, Udhaar Book (100K+ users), Dastgyr. Now running GM Labs and open to the right senior role.
             </motion.p>
 
             <div className="mt-8 max-w-2xl"><GateRail /></div>
@@ -130,7 +130,7 @@ export function HeroSection() {
             >
               <Image
                 src="/photo.jpg"
-                alt="Ghulam Mustafa — Senior Full-Stack &amp; Mobile Engineer"
+                alt="Ghulam Mustafa — Senior Full-Stack, Mobile &amp; AI Engineer"
                 fill
                 sizes="(max-width: 640px) 144px, 176px"
                 className="object-cover object-top"

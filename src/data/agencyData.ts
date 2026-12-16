@@ -36,9 +36,9 @@ export const agencyBrand = {
   whatsappMY: '+60 14-813 0908',
   whatsappPK: '+92 308-701 5957',
   hubs: 'Kuala Lumpur, Malaysia · working remote',
-  tagline: 'React Native, Next.js and AI features that hold up in production',
+  tagline: 'AI agents, RAG and LLM features — plus React Native and Next.js — that hold up in production',
   subheadline:
-    'I build mobile apps, web products and AI features for startups and growth-stage teams. You work with me directly.',
+    'I build agentic AI workflows, RAG and LLM features, plus mobile apps and web products, for startups and growth-stage teams. You work with me directly.',
 }
 
 export const agencyStats = [
@@ -51,10 +51,10 @@ export const agencyStats = [
 export const agencyServices: AgencyService[] = [
   {
     id: 'agentic-ai',
-    eyebrow: 'AI Workflows',
-    title: 'AI Agents & Workflows, With Checks',
+    eyebrow: 'AI Engineering',
+    title: 'Agentic AI, RAG & LLM Workflows — With Checks',
     description:
-      'I add AI workflows to your product — agents and RAG with LangGraph/MCP where they fit — but the AI never has the final word. Code checks every output, and a human approves anything risky. That is how OmniBid blocks unsupported claims (80% on a 125-case eval, published).',
+      'I add agentic AI workflows to your product — LLM agents and RAG with LangGraph/MCP where they fit, guardrails and evals around them — but the AI never has the final word. Code checks every output, and a human approves anything risky. That is how OmniBid blocks unsupported claims (80% on a 125-case eval, published).',
     deliverables: [
       'Agent workflows with MCP and LangGraph where they fit, code checks first',
       'Checks before the model runs: prompt-injection and scam filters',

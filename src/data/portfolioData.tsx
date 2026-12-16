@@ -403,8 +403,8 @@ export const skillGroups: SkillGroup[] = [
     items: ['Node.js', 'NestJS', 'Express.js', 'Koa.js', 'GraphQL', 'RESTful APIs', 'Prisma ORM', 'JWT', 'OAuth2', 'PostgreSQL', 'MongoDB', 'Firebase', 'Supabase'],
   },
   {
-    name: 'AI + SaaS',
-    items: ['OpenAI API', 'Function Calling', 'Streaming APIs (SSE)', 'Prompt Engineering', 'LLM Integration', 'Real-time AI dashboards', 'SaaS Architecture'],
+    name: 'AI Engineering — LLM, RAG, Agents',
+    items: ['LLM Integration', 'AI Agents & Agentic Workflows', 'RAG (pgvector)', 'OpenAI API', 'Gemini', 'Function Calling', 'Guardrails & Evals', 'Human Approval', 'Streaming APIs (SSE)', 'Prompt Engineering', 'SaaS Architecture'],
   },
   {
     name: 'Cloud, QA & Tools',

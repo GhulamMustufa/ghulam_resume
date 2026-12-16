@@ -9,19 +9,19 @@ export async function GET() {
   const rdProjects = projects.filter((p) => p.track !== 'client')
 
   const lines: string[] = [
-    '# Ghulam Mustafa — Senior Software Engineer; Founder & Lead Engineer, GM Labs',
+    '# Ghulam Mustafa — Senior Full-Stack, Mobile & AI Engineer (LLM, RAG, agents); Founder & Lead Engineer, GM Labs',
     '',
-    '> Senior full-stack and mobile engineer (React, React Native, Node.js, practical AI integration), 5+ years. Previously Lumida Wealth (Aug 2025–Jun 2026), Udhaar Book (100K+ users), Unilever Pakistan, Dastgyr. Founder & Lead Engineer at GM Labs (https://agency.ghulam-mustafa.com), based in Kuala Lumpur, working remote.',
+    '> Senior full-stack, mobile and AI engineer specialising in LLM integration, agentic workflows and RAG with guardrails, evals and human approval (React, React Native, Next.js, Node.js), 5+ years. Previously Lumida Wealth (Aug 2025–Jun 2026), Udhaar Book (100K+ users), Unilever Pakistan, Dastgyr. Founder & Lead Engineer at GM Labs (https://agency.ghulam-mustafa.com), based in Kuala Lumpur, working remote.',
     '',
     '## Core Facts & Verified Metrics',
-    '- Role: Senior Software Engineer; Founder & Lead Engineer, GM Labs',
+    '- Role: Senior Full-Stack & Mobile Engineer; AI Engineer (LLM integration, agentic workflows, RAG); Founder & Lead Engineer, GM Labs',
     '- Availability: Currently building through GM Labs · Open to senior full-stack/mobile roles and selective AI pilots',
     '- Email: hello@ghulam-mustafa.com',
     '- Operating Hubs: Kuala Lumpur, Malaysia & Karachi, Pakistan (Remote Worldwide)',
     '- Production Scale: 100K+ active users (Udhaar Book), 0 rollbacks across 6+ consecutive sprints (Lumida Wealth), 50% API latency reduction & 3x traffic scaling (Dastgyr), 99.9% uptime observed (Unilever Roll)',
     '- Core Stack (production track record): React, Next.js, TypeScript, React Native/Expo, Node.js/NestJS, PostgreSQL, Firebase, OpenAI/Gemini integration, pgvector RAG, Docker, Prisma, Sentry/Crashlytics, Stripe, Hermes/offline-first',
     '- Extended Stack (also build with): LangGraph, LangChain.js, Python/FastAPI, Kubernetes-ready deployment, Swift/Kotlin native-module integration, Datadog-compatible observability, Redis/BullMQ, Turborepo, Pinecone, Anthropic/Claude, Storybook, AWS, Whisper/Vision/OCR, RabbitMQ/gRPC, MCP',
-    '- How he builds AI: AI suggests, code checks, a human approves',
+    '- AI specialisation: LLM integration, AI agents and agentic workflows, RAG (pgvector), guardrails, evals, human approval. How he builds AI: AI suggests, code checks, a human approves',
     '',
     '## Primary Endpoints',
     '- [Personal Portfolio](https://ghulam-mustafa.com): Overview, achievements, featured case studies, and engineering experience',

@@ -22,7 +22,7 @@ export async function GET() {
   const lines: string[] = [
     '# Ghulam Mustafa & GM Labs — Complete Knowledge Index',
     '',
-    '> Profile for Ghulam Mustafa (senior full-stack and mobile engineer; Founder & Lead Engineer, GM Labs) and GM Labs, his studio for AI pilots and product builds.',
+    '> Profile for Ghulam Mustafa (senior full-stack, mobile and AI engineer — LLM integration, agentic workflows, RAG; Founder & Lead Engineer, GM Labs) and GM Labs, his studio for AI pilots and product builds.',
     '',
     '## Identity & Contact',
     '- Name: Ghulam Mustafa',
