@@ -19,7 +19,7 @@ const isValidTheme = (t: string | null): t is ThemeName =>
 
 function readSavedTheme(): ThemeName {
   try {
-    const saved = localStorage.getItem(THEME_KEY)
+    const saved = localStorage.getItem(THEME_KEY) || document.cookie.match(/portfolio-theme=(light|dark)/)?.[1] || null
     return isValidTheme(saved) ? saved : saved?.startsWith('dark') ? 'dark' : 'light'
   } catch {
     return 'light'
@@ -28,10 +28,12 @@ function readSavedTheme(): ThemeName {
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setThemeState] = useState<ThemeName>(readSavedTheme)
+  useEffect(() => { const on = (e: StorageEvent) => { if (e.key === THEME_KEY && isValidTheme(e.newValue)) setThemeState(e.newValue) }; window.addEventListener('storage', on); return () => window.removeEventListener('storage', on) }, [])
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
-    localStorage.setItem(THEME_KEY, theme)
+    try { localStorage.setItem(THEME_KEY, theme) } catch {}
+    document.cookie = `${THEME_KEY}=${theme}; path=/; max-age=31536000; domain=.ghulam-mustafa.com; SameSite=Lax`
   }, [theme])
 
   return (

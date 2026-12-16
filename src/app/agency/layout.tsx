@@ -52,7 +52,7 @@ export default function AgencyLayout({
       <div 
         className="pointer-events-none fixed inset-0 z-0 opacity-40"
         style={{
-          background: 'radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.12) 0%, rgba(7, 10, 16, 0) 65%)',
+          background: 'radial-gradient(circle at 50% 0%, rgba(14,124,91,0.08) 0%, transparent 65%)',
         }}
         aria-hidden="true"
       />
@@ -75,7 +75,7 @@ export default function AgencyLayout({
                 <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] font-mono font-bold text-xs">
                   GM
                 </span>
-                <span className="font-mono text-base font-bold text-white tracking-wider">
+                <span className="font-mono text-base font-bold text-[var(--color-text-main)] tracking-wider">
                   GM LABS
                 </span>
               </div>
@@ -89,52 +89,52 @@ export default function AgencyLayout({
 
             {/* Col 2: Practice Areas */}
             <div>
-              <p className="font-mono text-xs font-bold text-white uppercase tracking-wider mb-3">
+              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-3">
                 Practice Areas
               </p>
               <ul className="space-y-2 text-xs">
-                <li><Link href="/agency#services" className="hover:text-white transition-colors">Autonomous AI &amp; Agents</Link></li>
-                <li><Link href="/agency#services" className="hover:text-white transition-colors">React Native Mobile Engineering</Link></li>
-                <li><Link href="/agency#services" className="hover:text-white transition-colors">Full-Stack SaaS &amp; Cloud</Link></li>
-                <li><Link href="/agency#services" className="hover:text-white transition-colors">Architecture &amp; Latency Audits</Link></li>
+                <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">Autonomous AI &amp; Agents</Link></li>
+                <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">React Native Mobile Engineering</Link></li>
+                <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">Full-Stack SaaS &amp; Cloud</Link></li>
+                <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">Architecture &amp; Latency Audits</Link></li>
               </ul>
             </div>
 
             {/* Col 3: Legal & Compliance */}
             <div>
-              <p className="font-mono text-xs font-bold text-white uppercase tracking-wider mb-3">
+              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-3">
                 Commercial &amp; Legal
               </p>
               <ul className="space-y-2 text-xs">
-                <li><Link href="/agency/checklist" className="hover:text-white transition-colors">Free Safe AI Launch Checklist</Link></li>
-                <li><Link href="/agency/terms" className="hover:text-white transition-colors">Commercial Terms of Service</Link></li>
-                <li><Link href="/agency/privacy" className="hover:text-white transition-colors">Privacy Policy (GDPR/CCPA)</Link></li>
-                <li><a href="https://ghulam-mustafa.com/blog" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">Engineering Blog <ArrowUpRight size={11} /></a></li>
-                <li><a href="https://ghulam-mustafa.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">Founder Portfolio <ArrowUpRight size={11} /></a></li>
-                <li><a href="https://github.com/GhulamMustufa" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">Open Source Repos <ArrowUpRight size={11} /></a></li>
+                <li><Link href="/agency/checklist" className="hover:text-[var(--color-accent-text)] transition-colors">Free Safe AI Launch Checklist</Link></li>
+                <li><Link href="/agency/terms" className="hover:text-[var(--color-accent-text)] transition-colors">Commercial Terms of Service</Link></li>
+                <li><Link href="/agency/privacy" className="hover:text-[var(--color-accent-text)] transition-colors">Privacy Policy (GDPR/CCPA)</Link></li>
+                <li><a href="https://ghulam-mustafa.com/blog" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-accent-text)] transition-colors inline-flex items-center gap-1">Engineering Blog <ArrowUpRight size={11} /></a></li>
+                <li><a href="https://ghulam-mustafa.com" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-accent-text)] transition-colors inline-flex items-center gap-1">Founder Portfolio <ArrowUpRight size={11} /></a></li>
+                <li><a href="https://github.com/GhulamMustufa" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-accent-text)] transition-colors inline-flex items-center gap-1">Open Source Repos <ArrowUpRight size={11} /></a></li>
               </ul>
             </div>
 
             {/* Col 4: Contact & Channels */}
             <div>
-              <p className="font-mono text-xs font-bold text-white uppercase tracking-wider mb-3">
+              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-3">
                 Direct Channels
               </p>
               <ul className="space-y-2.5 text-xs">
                 <li>
-                  <a href={`mailto:${agencyBrand.email}`} className="hover:text-white transition-colors inline-flex items-center gap-2">
+                  <a href={`mailto:${agencyBrand.email}`} className="hover:text-[var(--color-accent-text)] transition-colors inline-flex items-center gap-2">
                     <Mail size={13} className="text-[var(--color-accent-text)]" />
                     <span>{agencyBrand.email}</span>
                   </a>
                 </li>
                 <li>
-                  <a href="https://wa.me/60148130908" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-2">
+                  <a href="https://wa.me/60148130908" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-accent-text)] transition-colors inline-flex items-center gap-2">
                     <MessageCircle size={13} className="text-[var(--color-accent-text)]" />
                     <span>WhatsApp (MY): +60 14-813 0908</span>
                   </a>
                 </li>
                 <li>
-                  <a href="https://wa.me/923087015957" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-2">
+                  <a href="https://wa.me/923087015957" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-accent-text)] transition-colors inline-flex items-center gap-2">
                     <MessageCircle size={13} className="text-[var(--color-accent-text)]" />
                     <span>WhatsApp (PK): +92 308-701 5957</span>
                   </a>
@@ -151,6 +151,8 @@ export default function AgencyLayout({
           </div>
         </div>
       </footer>
+      <div className="h-20 md:hidden" aria-hidden="true" />
+      <div className="sticky-cta md:hidden"><a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-primary w-full">Book a 15-min fit call</a></div>
     </div>
   )
 }

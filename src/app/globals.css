@@ -134,7 +134,7 @@ h1,h2,.font-display{font-family:var(--font-display),Georgia,serif;letter-spacing
 body{font-size:16px;line-height:1.6}
 :focus-visible{outline:2px solid var(--color-accent-text);outline-offset:2px}
 .gate-rail{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:.5rem;align-items:center}
-@media(max-width:640px){.gate-rail{grid-template-columns:1fr}.gate-arrow{transform:rotate(90deg);justify-self:center}}
+@media(max-width:640px){.gate-rail{grid-template-columns:1fr auto 1fr auto 1fr;gap:.25rem}.gate-step{padding:.5rem .4rem;text-align:center}.gate-step small{font-size:.65rem;white-space:nowrap}.gate-step b{display:block;white-space:nowrap}.gate-step b{font-size:.85rem}}
 .gate-step{border:1px solid var(--color-border);border-radius:6px;padding:.875rem 1rem;background:var(--color-surface-1)}
 .gate-step small{font-family:var(--font-mono),monospace;font-size:.75rem;letter-spacing:.1em}
 .ledger-row{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding:.875rem .125rem;border-bottom:1px solid var(--color-border)}
@@ -382,3 +382,22 @@ body {
   background: #f1f5f9;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
+
+/* UX fix pass: unified buttons, tap targets, skim-first mobile */
+.btn-primary,.btn-secondary,.accent-button,.subtle-button{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.625rem 1.25rem;border-radius:6px;font-size:.875rem;font-weight:600;white-space:nowrap;text-decoration:none}
+.btn-primary{background:var(--color-cta-bg);color:var(--color-cta-text)}
+.btn-primary:hover{background:var(--color-cta-hover)}
+.btn-secondary{background:var(--color-surface-1);border:1px solid var(--color-border-strong);color:var(--color-text-main)}
+header nav a,footer li a{display:inline-flex;align-items:center;min-height:44px}
+img,video{max-width:100%;height:auto}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+pre{overflow-x:auto;max-width:100%}
+html,body{overflow-x:hidden}
+@media(max-width:640px){
+ .section-space{margin-bottom:2.25rem}
+ .text-display{font-size:2.35rem}
+}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.625rem 1rem calc(.625rem + env(safe-area-inset-bottom));background:var(--color-header-bg);border-top:1px solid var(--color-border);backdrop-filter:blur(10px)}
+@media(min-width:768px){.sticky-cta{display:none}}
+
+footer a{display:inline-flex;align-items:center;min-height:44px}

@@ -54,7 +54,11 @@ export default function AgencyHomePage() {
       setCopiedEmail(true)
       setTimeout(() => setCopiedEmail(false), 2000)
     } catch {
-      setCopiedEmail(false)
+      const ta = document.createElement('textarea')
+      ta.value = agencyBrand.email
+      document.body.appendChild(ta); ta.select()
+      try { document.execCommand('copy'); setCopiedEmail(true); setTimeout(() => setCopiedEmail(false), 2000) } catch { setCopiedEmail(false) }
+      ta.remove()
     }
   }
 
@@ -118,7 +122,7 @@ export default function AgencyHomePage() {
   }
 
   return (
-    <div className="space-y-14 sm:space-y-20 pb-16 sm:pb-24">
+    <div className="space-y-12 sm:space-y-20 pb-10 sm:pb-24">
       {/* Schema.org Structured Data for Search Engine Crawling */}
       <script
         type="application/ld+json"
@@ -137,7 +141,7 @@ export default function AgencyHomePage() {
           {/* Availability Badge */}
           <div className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-md border border-[var(--color-accent-border)] bg-[var(--color-accent-bg)] max-w-full px-3 py-1.5 text-xs sm:whitespace-nowrap font-mono font-medium text-[var(--color-accent-text)]">
             <span className="h-2 w-2 rounded-full bg-[var(--color-cta-bg)] animate-pulse shrink-0" />
-            <span>SAFE AI PILOT · 7 DAYS · FIXED SCOPE · USD 750–1,500</span>
+            <span className="whitespace-nowrap">SAFE AI PILOT · 7 DAYS · USD 750–1,500</span>
           </div>
 
           {/* Main Headline */}
@@ -148,9 +152,7 @@ export default function AgencyHomePage() {
 
           {/* Subheadline */}
           <p className="mt-4 sm:mt-6 text-sm sm:text-base lg:text-lg text-[var(--color-text-secondary)] leading-relaxed max-w-2xl">
-            The Safe AI Pilot: one AI workflow added to your product, fixed scope,{' '}
-            <strong className="text-[var(--color-text-main)]">USD 750–1,500</strong> — with deterministic guardrails, evals and
-            human approval built in from day one. Founder-led by Ghulam Mustafa. {agencyBrand.subheadline}
+            One AI workflow in your product. Fixed scope, <strong className="text-[var(--color-text-main)]">USD 750–1,500</strong>, guardrails + evals + human approval. Founder-led.
           </p>
           <div className="mt-8 w-full max-w-2xl"><GateRail /></div>
 
@@ -185,6 +187,7 @@ export default function AgencyHomePage() {
           </p>
         </div>
 
+        <nav aria-label="Quick links" className="mt-6 flex flex-wrap gap-x-5 gap-y-1 text-sm font-semibold"><a className="inline-flex min-h-[44px] items-center text-[var(--color-accent-text)]" href="#case-studies">Results</a><a className="inline-flex min-h-[44px] items-center text-[var(--color-accent-text)]" href="#engagement">Pricing</a><a className="inline-flex min-h-[44px] items-center text-[var(--color-accent-text)]" href="#process">Process</a><a className="inline-flex min-h-[44px] items-center text-[var(--color-accent-text)]" href="#faq">FAQ</a></nav>
         {/* Stats Grid */}
         <div className="mt-10 sm:mt-14 grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4">
           {agencyStats.map((stat) => (
@@ -195,7 +198,7 @@ export default function AgencyHomePage() {
               <p className="text-xl sm:text-3xl font-extrabold font-mono text-[var(--color-text-main)] tracking-tight">
                 {stat.value}
               </p>
-              <p className="mt-1 text-[0.7rem] sm:text-xs text-[var(--color-text-muted)] leading-tight sm:leading-relaxed">
+              <p className="mt-1 text-xs sm:text-xs text-[var(--color-text-muted)] leading-tight sm:leading-relaxed">
                 {stat.label}
               </p>
             </div>
@@ -301,14 +304,14 @@ export default function AgencyHomePage() {
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-[0.64rem] font-mono font-semibold px-2 py-0.5 rounded bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)]">
+                  <span className="text-xs font-mono font-semibold px-2 py-0.5 rounded bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)]">
                     {acc.eyebrow}
                   </span>
                 </div>
                 <h3 className="text-base sm:text-lg font-bold text-[var(--color-text-main)] tracking-tight mb-1.5">
                   {acc.title}
                 </h3>
-                <p className="text-[0.72rem] font-mono font-semibold text-[var(--color-accent-text)] mb-3">
+                <p className="text-xs font-mono font-semibold text-[var(--color-accent-text)] mb-3">
                   {acc.proofMetric}
                 </p>
                 <p className="text-xs text-[var(--color-text-secondary)] leading-relaxed mb-4">
@@ -427,7 +430,7 @@ export default function AgencyHomePage() {
             </div>
 
             <div className="flex-1 space-y-3.5 text-center sm:text-left">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)]">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)]">
                 FOUNDER-LED ENGINEERING PRACTICE
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-[var(--color-text-main)] tracking-tight">
@@ -505,7 +508,7 @@ export default function AgencyHomePage() {
               className="rounded-md sm:rounded-md border border-[var(--color-border)] bg-white/[0.02] p-5 sm:p-7 flex flex-col justify-between hover:border-[var(--color-accent-border)] transition-colors"
             >
               <div>
-                <span className="inline-block text-[0.65rem] font-mono font-semibold px-2.5 py-1 rounded-md bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] mb-3 sm:mb-4">
+                <span className="inline-block text-xs font-mono font-semibold px-2.5 py-1 rounded-md bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] mb-3 sm:mb-4">
                   {model.badge}
                 </span>
                 <h3 className="text-base sm:text-lg font-bold text-[var(--color-text-main)] tracking-tight">{model.title}</h3>
@@ -712,7 +715,7 @@ export default function AgencyHomePage() {
                     key={type}
                     type="button"
                     onClick={() => setSelectedProjectType(type)}
-                    className={`rounded-lg px-3 py-1.5 text-xs font-mono transition-all ${
+                    className={`min-h-[44px] rounded-md px-3 py-2 text-xs font-mono transition-all ${
                       selectedProjectType === type
                         ? 'border border-[var(--color-accent-border)] bg-[var(--color-cta-bg)]/20 text-[var(--color-accent-text)] font-semibold'
                         : 'border border-[var(--color-border)] bg-white/[0.03] text-[var(--color-text-muted)] hover:border-[var(--color-border)] hover:text-[var(--color-text-main)]'
@@ -761,7 +764,7 @@ export default function AgencyHomePage() {
               </button>
             </div>
 
-            <div className="pt-6 sm:pt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-[0.7rem] sm:text-xs text-[var(--color-text-muted)] font-mono text-center">
+            <div className="pt-6 sm:pt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-xs text-[var(--color-text-muted)] font-mono text-center">
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2 size={13} className="text-[var(--color-accent-text)]" /> 100% IP Transfer
               </span>

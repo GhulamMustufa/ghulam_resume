@@ -15,7 +15,7 @@ export function HeroSection() {
         variants={staggerContainer}
         initial="hidden"
         animate="visible"
-        className="hero-surface p-6 sm:p-8 lg:p-10"
+        className="hero-surface px-1 py-4 sm:p-8 lg:p-10"
       >
         {/* Availability badge — IDE style */}
         <motion.div variants={fadeInUp} className="mb-6 flex items-start sm:items-center gap-2">
@@ -35,7 +35,7 @@ export function HeroSection() {
               style={{ background: 'var(--color-accent-green-text)' }}
               aria-hidden="true"
             />
-            Currently building through GM Labs · Open to senior full-stack/mobile roles and selective AI pilots
+            GM Labs founder · Open to senior roles + AI pilots
           </span>
         </motion.div>
 
@@ -61,12 +61,12 @@ export function HeroSection() {
               className="text-body-lg mt-4 max-w-2xl"
               style={{ color: 'var(--color-text-muted)' }}
             >
-              Architecting production-grade applications across the full stack. I specialize in shipping high-performance React Native mobile apps, scalable Node.js backends, and integrating LLMs into real-world SaaS products.
+              React Native, Node.js and safe AI in production. 100K+ users shipped, zero rollbacks across 6+ sprints.
             </motion.p>
 
             <div className="mt-8 max-w-2xl"><GateRail /></div>
             {/* CTAs */}
-            <motion.div variants={fadeInUp} className="mt-8 flex flex-wrap items-center gap-3">
+            <motion.div variants={fadeInUp} className="mt-6 flex flex-wrap items-center gap-3 [&>a]:flex-1 sm:[&>a]:flex-none">
               <a
                 href="/resume.pdf"
                 download="Ghulam_Mustafa_Resume.pdf"
@@ -122,7 +122,7 @@ export function HeroSection() {
             className="order-first flex shrink-0 justify-center md:order-last md:justify-end"
           >
             <div
-              className="relative h-36 w-36 overflow-hidden sm:h-44 sm:w-44 md:h-52 md:w-44"
+              className="relative h-24 w-24 overflow-hidden sm:h-44 sm:w-44 md:h-52 md:w-44"
               style={{
                 borderRadius: 'var(--radius-base, 8px)',
                 border: '1px solid var(--color-border-strong)',

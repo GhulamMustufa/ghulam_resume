@@ -111,7 +111,7 @@ export function SiteHeader() {
           {mounted && (
             <button
               onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-              className="flex h-7 w-7 items-center justify-center transition"
+              className="flex h-11 w-11 items-center justify-center transition"
               style={{
                 border: '1px solid var(--color-border-default)',
                 borderRadius: '6px',
@@ -127,7 +127,7 @@ export function SiteHeader() {
           {/* Hire Me CTA */}
           <Link
             href="/#contact"
-            className="accent-button inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold"
+            className="accent-button inline-flex min-h-[44px] items-center gap-1.5 px-3 text-xs font-semibold"
           >
             Hire Me
             <ArrowRight size={12} />
@@ -137,7 +137,7 @@ export function SiteHeader() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="flex h-7 w-7 items-center justify-center transition md:hidden"
+            className="flex h-11 w-11 items-center justify-center transition md:hidden"
             style={{
               border: '1px solid var(--color-border-default)',
               borderRadius: '6px',
