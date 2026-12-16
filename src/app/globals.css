@@ -147,9 +147,11 @@
 h1,h2,.font-display{font-family:var(--font-display),Georgia,serif;letter-spacing:-.01em}
 body{font-size:16px;line-height:1.6}
 :focus-visible{outline:2px solid var(--color-accent-text);outline-offset:2px}
-.gate-rail{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:.5rem;align-items:center}
-@media(max-width:640px){.gate-rail{grid-template-columns:1fr auto 1fr auto 1fr;gap:.25rem}.gate-step{padding:.5rem .4rem;text-align:center}.gate-step small{font-size:.65rem;white-space:nowrap}.gate-step b{display:block;white-space:nowrap}.gate-step b{font-size:.85rem}}
-.gate-step{border:1px solid var(--color-border);border-radius:6px;padding:.875rem 1rem;background:var(--color-surface-1);min-width:0;overflow:hidden}
+.gate-rail{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:.5rem;align-items:stretch}
+.gate-arrow{align-self:center}
+@media(max-width:640px){.gate-rail{gap:.25rem}.gate-step{padding:.625rem .35rem;text-align:center}.gate-step small{font-size:.62rem;letter-spacing:.05em;white-space:nowrap}.gate-label{font-size:.92rem}}
+.gate-step{border:1px solid var(--color-border);border-radius:6px;padding:.875rem 1rem;background:var(--color-surface-1);min-width:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.gate-label{white-space:nowrap}
 .gate-step small{font-family:var(--font-mono),monospace;font-size:.75rem;letter-spacing:.1em}
 .ledger-row{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding:.875rem .125rem;border-bottom:1px solid var(--color-border)}
 .ledger-num{font-family:var(--font-mono),monospace;font-size:1.625rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -419,6 +421,10 @@ html,body{overflow-x:clip}
  .section-space{margin-bottom:2.25rem}
  .text-display{font-size:2.35rem}
 }
-.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.625rem 1rem calc(.625rem + env(safe-area-inset-bottom));background:var(--color-header-bg);border-top:1px solid var(--color-border);backdrop-filter:blur(10px)}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.625rem 1rem calc(.625rem + env(safe-area-inset-bottom));background:var(--color-header-bg);border-top:1px solid var(--color-border);backdrop-filter:blur(10px);transform:translateY(110%);visibility:hidden;pointer-events:none;transition:transform .25s ease,visibility 0s linear .25s}
+.sticky-cta[data-visible="true"]{transform:translateY(0);visibility:visible;pointer-events:auto;transition:transform .25s ease}
 @media(min-width:768px){.sticky-cta{display:none}}
+@media(prefers-reduced-motion:reduce){.sticky-cta{transition:none}}
+/* Back-to-top sits above the agency sticky bar on mobile, never on top of it */
+@media(max-width:767px){body:has(.agency-shell) .scroll-to-top{bottom:calc(5.75rem + env(safe-area-inset-bottom))}}
 

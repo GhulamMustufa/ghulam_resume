@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { ArrowUpRight, Mail, MessageCircle } from 'lucide-react'
 import { agencyBrand } from '@/data/agencyData'
 import { AgencyHeader } from './components/AgencyHeader'
+import { AgencyStickyCta } from './components/AgencyStickyCta'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://agency.ghulam-mustafa.com'),
@@ -47,7 +48,7 @@ export default function AgencyLayout({
   children: React.ReactNode
 }) {
   return (
-    <div className="min-h-screen bg-[var(--color-page-bg)] text-[var(--color-text-main)]  font-sans antialiased">
+    <div className="agency-shell min-h-screen bg-[var(--color-page-bg)] text-[var(--color-text-main)]  font-sans antialiased">
       {/* Subtle Ambient Glow */}
       <div 
         className="pointer-events-none fixed inset-0 z-0 opacity-40"
@@ -152,7 +153,7 @@ export default function AgencyLayout({
         </div>
       </footer>
       <div className="h-20 md:hidden" aria-hidden="true" />
-      <div className="sticky-cta md:hidden"><a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-primary w-full">Book a 15-min fit call</a></div>
+      <AgencyStickyCta />
     </div>
   )
 }
