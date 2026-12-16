@@ -21,7 +21,7 @@ export function TestimonialsSection() {
             key={index}
             {...fadeInUp}
             transition={{ ...fadeInUp.transition, delay: index * 0.08 }}
-            className="surface-card rounded-2xl p-5 flex flex-col justify-between"
+            className="surface-card rounded-md p-5 flex flex-col justify-between"
           >
             <p className="text-sm leading-relaxed text-[var(--color-text-main)]">&ldquo;{item.quote}&rdquo;</p>
             

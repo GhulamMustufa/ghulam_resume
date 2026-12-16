@@ -1,4 +1,4 @@
-import { Mail, Phone, ExternalLink, Monitor, Smartphone, Sparkles, Server } from 'lucide-react'
+import { Mail, Phone, ExternalLink, Monitor, Smartphone, Workflow, Server } from 'lucide-react'
 import { GitHubIcon, LinkedInIcon } from '@/components/ui/SocialIcons'
 import type {
   Achievement,
@@ -618,7 +618,7 @@ export const services: Service[] = [
     description:
       'Add LLM-powered capabilities to your product — chat interfaces, document summarisation, data extraction, and AI workflows.',
     tags: ['OpenAI API', 'GPT-4', 'Node.js', 'Streaming', 'Prompt Engineering', 'LangChain', 'Vercel AI SDK', 'pgvector', 'RAG', 'Function Calling'],
-    icon: Sparkles,
+    icon: Workflow,
     showOnHomepage: true,
   },
   {

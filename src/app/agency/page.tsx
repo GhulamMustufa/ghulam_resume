@@ -1,11 +1,12 @@
 'use client'
 
 import React, { useState } from 'react'
+import { GateRail } from '@/components/GateRail'
 import Image from 'next/image'
 import { 
   ArrowRight, 
   CheckCircle2, 
-  Sparkles, 
+  Workflow, 
   Smartphone, 
   Server, 
   Gauge, 
@@ -29,7 +30,7 @@ import {
 } from '@/data/agencyData'
 
 const serviceIcons = {
-  'agentic-ai': Sparkles,
+  'agentic-ai': Workflow,
   'mobile-engineering': Smartphone,
   'cloud-saas': Server,
   'audits-optimization': Gauge,
@@ -134,25 +135,24 @@ export default function AgencyHomePage() {
       <section className="pt-8 sm:pt-14 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
         <div className="flex flex-col items-start max-w-4xl">
           {/* Availability Badge */}
-          <div className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 sm:px-3.5 text-[0.7rem] sm:text-xs font-mono font-medium text-emerald-400">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
+          <div className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-md border border-[var(--color-accent-border)] bg-[var(--color-accent-bg)] max-w-full px-3 py-1.5 text-xs sm:whitespace-nowrap font-mono font-medium text-[var(--color-accent-text)]">
+            <span className="h-2 w-2 rounded-full bg-[var(--color-cta-bg)] animate-pulse shrink-0" />
             <span>SAFE AI PILOT · 7 DAYS · FIXED SCOPE · USD 750–1,500</span>
           </div>
 
           {/* Main Headline */}
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.15] sm:leading-[1.1]">
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[var(--color-text-main)] leading-[1.15] sm:leading-[1.1]">
             Ship one safe AI workflow in{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-300 to-indigo-400">
-              7 days.
-            </span>
+            7 days.
           </h1>
 
           {/* Subheadline */}
-          <p className="mt-4 sm:mt-6 text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed max-w-2xl">
+          <p className="mt-4 sm:mt-6 text-sm sm:text-base lg:text-lg text-[var(--color-text-secondary)] leading-relaxed max-w-2xl">
             The Safe AI Pilot: one AI workflow added to your product, fixed scope,{' '}
-            <strong className="text-white">USD 750–1,500</strong> — with deterministic guardrails, evals and
+            <strong className="text-[var(--color-text-main)]">USD 750–1,500</strong> — with deterministic guardrails, evals and
             human approval built in from day one. Founder-led by Ghulam Mustafa. {agencyBrand.subheadline}
           </p>
+          <div className="mt-8 w-full max-w-2xl"><GateRail /></div>
 
           {/* CTAs */}
           <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 w-full sm:w-auto">
@@ -160,26 +160,26 @@ export default function AgencyHomePage() {
               href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-blue-600 px-6 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all active:scale-[0.99] sm:hover:scale-[1.02]"
+              className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-md bg-[var(--color-cta-bg)] px-6 text-sm font-semibold text-[var(--color-cta-text)] hover:bg-[var(--color-cta-bg)] transition-all active:scale-[0.99] sm:hover:scale-[1.02]"
             >
               Book a 15-min fit call
               <ArrowRight size={15} />
             </a>
             <a
               href={`mailto:${agencyBrand.email}?subject=${encodeURIComponent('Safe AI Pilot — 7-day fixed scope')}`}
-              className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/10 bg-white/[0.04] px-6 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-white/[0.08] hover:border-white/20 transition-all text-center"
+              className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] px-6 text-xs sm:text-sm font-semibold text-[var(--color-text-secondary)] hover:bg-[var(--color-bg-hover)] hover:border-[var(--color-border)] transition-all text-center"
             >
               <Mail size={15} />
               {agencyBrand.email}
             </a>
           </div>
-          <p className="mt-4 text-xs sm:text-sm text-slate-400">
+          <p className="mt-4 text-xs sm:text-sm text-[var(--color-text-muted)]">
             Not ready to talk?{' '}
-            <a href="/agency/checklist" className="font-semibold text-blue-400 hover:text-blue-300 underline underline-offset-4">
+            <a href="/agency/checklist" className="font-semibold text-[var(--color-accent-text)] hover:text-[var(--color-accent-text)] underline underline-offset-4">
               Get the free Safe AI Launch Checklist
             </a>{' '}
             ·{' '}
-            <a href="#case-studies" className="font-semibold text-slate-300 hover:text-white underline underline-offset-4">
+            <a href="#case-studies" className="font-semibold text-[var(--color-text-secondary)] hover:text-[var(--color-text-main)] underline underline-offset-4">
               See client results
             </a>
           </p>
@@ -190,42 +190,37 @@ export default function AgencyHomePage() {
           {agencyStats.map((stat) => (
             <div
               key={stat.label}
-              className="rounded-xl sm:rounded-2xl border border-white/[0.06] bg-white/[0.02] p-3.5 sm:p-5 backdrop-blur-sm"
+              className="rounded-md sm:rounded-md border border-[var(--color-border)] bg-white/[0.02] p-3.5 sm:p-5 backdrop-blur-sm"
             >
-              <p className="text-xl sm:text-3xl font-extrabold font-mono text-white tracking-tight">
+              <p className="text-xl sm:text-3xl font-extrabold font-mono text-[var(--color-text-main)] tracking-tight">
                 {stat.value}
               </p>
-              <p className="mt-1 text-[0.7rem] sm:text-xs text-slate-400 leading-tight sm:leading-relaxed">
+              <p className="mt-1 text-[0.7rem] sm:text-xs text-[var(--color-text-muted)] leading-tight sm:leading-relaxed">
                 {stat.label}
               </p>
             </div>
           ))}
         </div>
 
-        {/* Battle-Tested Enterprise Tech Stack Strip */}
-        <div className="mt-8 pt-6 border-t border-white/[0.06]">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3.5">
-            <p className="text-[0.68rem] font-mono font-semibold uppercase tracking-widest text-blue-400">
-              CORE PRODUCTION STACK · EXTENDED STACK ALSO AVAILABLE
-            </p>
-            <p className="text-[0.68rem] font-mono text-slate-500">
-              Founder-Led · Highlighted = Production Track Record
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            {agencyTechStack.map((tech) => (
-              <span
-                key={tech.name}
-                className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-mono transition-colors ${
-                  tech.highlight
-                    ? 'border border-blue-500/30 bg-blue-500/10 text-blue-300 font-medium'
-                    : 'border border-white/[0.08] bg-white/[0.02] text-slate-300 hover:border-white/20'
-                }`}
-              >
-                {tech.highlight && <span className="h-1.5 w-1.5 rounded-full bg-blue-400 shrink-0" />}
-                <span>{tech.name}</span>
-                <span className="text-[0.65rem] text-slate-500 font-sans">· {tech.category}</span>
-              </span>
+        {/* Tech stack: grouped plain list, no chip wall */}
+        <div className="mt-10 pt-6 border-t-2 border-[var(--color-text-main)]">
+          <div className="grid gap-8 md:grid-cols-2">
+            {[
+              { label: 'Core production stack', note: 'Production track record', items: agencyTechStack.filter((t) => !t.category.startsWith('Extended Stack')), muted: false },
+              { label: 'Also build with', note: 'Extended stack, available for engagements', items: agencyTechStack.filter((t) => t.category.startsWith('Extended Stack')), muted: true },
+            ].map((group) => (
+              <div key={group.label}>
+                <h3 className="font-display text-lg text-[var(--color-text-main)]">{group.label}</h3>
+                <p className="mt-0.5 text-xs text-[var(--color-text-muted)]">{group.note}</p>
+                <ul className="mt-3 divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
+                  {group.items.map((tech) => (
+                    <li key={tech.name} className="flex items-baseline justify-between gap-4 py-2.5">
+                      <span className={`text-sm ${group.muted ? 'text-[var(--color-text-secondary)]' : 'font-medium text-[var(--color-text-main)]'}`}>{tech.name}</span>
+                      <span className="shrink-0 text-right font-mono text-xs text-[var(--color-text-muted)]">{tech.category.replace('Extended Stack · ', '')}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
         </div>
@@ -235,65 +230,45 @@ export default function AgencyHomePage() {
           2. FEATURED CLIENT CASE STUDIES
       ───────────────────────────────────────── */}
       <section id="case-studies" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
           <div>
-            <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">
+            <p className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">
               PROVEN PRODUCTION TRACK RECORD
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
               Enterprise Systems Led by Our Founder
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-slate-400 max-w-md">
+          <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md">
             Anonymized benchmarks from mission-critical platforms architected by Ghulam Mustafa prior to and alongside GM Labs.{' '}
-            <a href="https://ghulam-mustafa.com/projects" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-400 hover:text-blue-300 underline underline-offset-4">
+            <a href="https://ghulam-mustafa.com/projects" target="_blank" rel="noopener noreferrer" className="font-semibold text-[var(--color-accent-text)] hover:text-[var(--color-accent-text)] underline underline-offset-4">
               Full project case studies
             </a>
           </p>
         </div>
 
-        <div className="grid gap-4 sm:gap-6 md:grid-cols-2">
+        <div className="divide-y divide-[var(--color-border)] border-y-2 border-[var(--color-text-main)]">
           {agencyCaseStudies.map((cs) => (
-            <article
-              key={cs.id}
-              className="rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-white/[0.02] p-5 sm:p-7 md:p-8 flex flex-col justify-between hover:border-blue-500/30 transition-colors"
-            >
-              <div>
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 sm:mb-4">
-                  <span className="text-[0.68rem] font-mono font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-blue-400">
-                    {cs.category}
-                  </span>
-                  <span className="text-xs font-mono font-bold text-emerald-400">
-                    {cs.metric}
-                  </span>
-                </div>
-
-                <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight mb-1.5">
-                  {cs.title}
-                </h3>
-                <p className="text-xs text-slate-500 font-medium mb-3 sm:mb-4">{cs.client}</p>
-
-                <div className="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
+            <article key={cs.id} className="grid gap-4 py-7 sm:py-8 md:grid-cols-[1fr_220px] md:gap-10">
+              <div className="min-w-0">
+                <p className="font-mono text-xs uppercase tracking-widest text-[var(--color-accent-text)]">{cs.category}</p>
+                <h3 className="font-display mt-2 text-2xl leading-tight text-[var(--color-text-main)] sm:text-3xl">{cs.title}</h3>
+                <p className="mt-1 text-sm text-[var(--color-text-muted)]">{cs.client}</p>
+                <div className="mt-4 grid gap-4 text-sm leading-relaxed sm:grid-cols-2">
                   <div>
-                    <span className="text-slate-500 font-mono text-[0.68rem] uppercase block">Challenge</span>
-                    <p className="mt-0.5 text-slate-400">{cs.context}</p>
+                    <p className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-muted)]">Challenge</p>
+                    <p className="mt-1 text-[var(--color-text-secondary)]">{cs.context}</p>
                   </div>
                   <div>
-                    <span className="text-slate-500 font-mono text-[0.68rem] uppercase block">Outcome &amp; Engineering</span>
-                    <p className="mt-0.5 text-slate-200">{cs.outcome}</p>
+                    <p className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-muted)]">Outcome &amp; engineering</p>
+                    <p className="mt-1 text-[var(--color-text-secondary)]">{cs.outcome}</p>
                   </div>
                 </div>
+                <p className="mt-4 font-mono text-xs leading-relaxed text-[var(--color-text-muted)]">{cs.technologies.join(' · ')}</p>
               </div>
-
-              <div className="flex flex-wrap gap-1.5 pt-3.5 border-t border-white/[0.06]">
-                {cs.technologies.map((tech) => (
-                  <span
-                    key={tech}
-                    className="rounded-md border border-white/[0.06] bg-white/[0.04] px-2 py-0.5 text-[0.68rem] font-mono text-slate-400"
-                  >
-                    {tech}
-                  </span>
-                ))}
+              <div className="md:border-l md:border-[var(--color-border)] md:pl-8">
+                <p className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-muted)]">Result</p>
+                <p className="mt-2 font-mono text-xl font-bold leading-snug text-[var(--color-accent-text)]">{cs.metric}</p>
               </div>
             </article>
           ))}
@@ -304,16 +279,16 @@ export default function AgencyHomePage() {
           2B. PROPRIETARY AI R&D ACCELERATORS
       ───────────────────────────────────────── */}
       <section id="accelerators" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
           <div>
-            <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-emerald-400 uppercase tracking-widest mb-1">
+            <p className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">
               PRE-BUILT ENGINEERING IP
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
               Proprietary AI R&amp;D Accelerators
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-slate-400 max-w-md">
+          <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md">
             Start on Day 1 with verified guardrails, ledger invariants, and RAG architectures—cutting AI delivery cycles in half.
           </p>
         </div>
@@ -322,47 +297,47 @@ export default function AgencyHomePage() {
           {agencyAccelerators.map((acc) => (
             <article
               key={acc.id}
-              className="rounded-2xl sm:rounded-3xl border border-emerald-500/20 bg-gradient-to-b from-emerald-950/15 via-white/[0.02] to-transparent p-5 sm:p-6 flex flex-col justify-between hover:border-emerald-400/40 transition-colors"
+              className="rounded-md sm:rounded-md border border-[var(--color-accent-border)] bg-[var(--color-surface-1)] via-white/[0.02] to-transparent p-5 sm:p-6 flex flex-col justify-between hover:border-[var(--color-accent-border)] transition-colors"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-[0.64rem] font-mono font-semibold px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+                  <span className="text-[0.64rem] font-mono font-semibold px-2 py-0.5 rounded bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)]">
                     {acc.eyebrow}
                   </span>
                 </div>
-                <h3 className="text-base sm:text-lg font-bold text-white tracking-tight mb-1.5">
+                <h3 className="text-base sm:text-lg font-bold text-[var(--color-text-main)] tracking-tight mb-1.5">
                   {acc.title}
                 </h3>
-                <p className="text-[0.72rem] font-mono font-semibold text-blue-400 mb-3">
+                <p className="text-[0.72rem] font-mono font-semibold text-[var(--color-accent-text)] mb-3">
                   {acc.proofMetric}
                 </p>
-                <p className="text-xs text-slate-300 leading-relaxed mb-4">
+                <p className="text-xs text-[var(--color-text-secondary)] leading-relaxed mb-4">
                   {acc.description}
                 </p>
 
                 <div className="space-y-1.5 mb-5">
                   {acc.capabilities.map((cap) => (
-                    <div key={cap} className="flex items-start gap-2 text-xs text-slate-400">
-                      <CheckCircle2 size={12} className="text-emerald-400 shrink-0 mt-0.5" />
+                    <div key={cap} className="flex items-start gap-2 text-xs text-[var(--color-text-muted)]">
+                      <CheckCircle2 size={12} className="text-[var(--color-accent-text)] shrink-0 mt-0.5" />
                       <span>{cap}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="pt-3.5 border-t border-white/[0.06] flex items-center justify-between gap-2">
+              <div className="pt-3.5 border-t border-[var(--color-border)] flex items-center justify-between gap-2">
                 <a
                   href={acc.referenceUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs font-mono text-slate-300 hover:text-white inline-flex items-center gap-1 transition-colors"
+                  className="text-xs font-mono text-[var(--color-text-secondary)] hover:text-[var(--color-text-main)] inline-flex items-center gap-1 transition-colors"
                 >
                   Architecture Spec
                   <ExternalLink size={11} />
                 </a>
                 <a
                   href="#contact"
-                  className="text-xs font-mono font-semibold text-blue-400 hover:text-blue-300 inline-flex items-center gap-1 transition-colors"
+                  className="text-xs font-mono font-semibold text-[var(--color-accent-text)] hover:text-[var(--color-accent-text)] inline-flex items-center gap-1 transition-colors"
                 >
                   Deploy
                   <ArrowRight size={12} />
@@ -377,65 +352,58 @@ export default function AgencyHomePage() {
           3. PRACTICE AREAS (SERVICES)
       ───────────────────────────────────────── */}
       <section id="services" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
           <div>
-            <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">
+            <p className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">
               OUR CAPABILITIES
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
               Core Practice Areas
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-slate-400 max-w-md">
+          <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md">
             Full-cycle software engineering from technical architecture to scalable production delivery.
           </p>
         </div>
 
         <div className="grid gap-4 sm:gap-6 sm:grid-cols-2">
           {agencyServices.map((service) => {
-            const Icon = serviceIcons[service.id as keyof typeof serviceIcons] || Sparkles
+            const Icon = serviceIcons[service.id as keyof typeof serviceIcons] || Workflow
             return (
               <div
                 key={service.id}
-                className="rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-white/[0.02] p-5 sm:p-7 md:p-8 flex flex-col justify-between hover:border-blue-500/30 transition-colors"
+                className="rounded-md sm:rounded-md border border-[var(--color-border)] bg-white/[0.02] p-5 sm:p-7 md:p-8 flex flex-col justify-between hover:border-[var(--color-accent-border)] transition-colors"
               >
                 <div>
-                  <div className="h-9 w-9 sm:h-10 sm:w-10 rounded-xl bg-blue-600/10 border border-blue-500/20 text-blue-400 flex items-center justify-center mb-4">
+                  <div className="h-9 w-9 sm:h-10 sm:w-10 rounded-md bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] flex items-center justify-center mb-4">
                     <Icon size={18} />
                   </div>
-                  <p className="text-[0.68rem] font-mono font-semibold text-blue-400 uppercase tracking-wider mb-1">
+                  <p className="text-xs font-mono font-semibold text-[var(--color-accent-text)] uppercase tracking-wider mb-1">
                     {service.eyebrow}
                   </p>
-                  <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight mb-2">
+                  <h3 className="text-lg sm:text-xl font-bold text-[var(--color-text-main)] tracking-tight mb-2">
                     {service.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4 sm:mb-5">
+                  <p className="text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed mb-4 sm:mb-5">
                     {service.description}
                   </p>
 
                   <div className="space-y-2 mb-5">
-                    <p className="text-[0.68rem] font-mono text-slate-500 uppercase tracking-wider">
+                    <p className="text-xs font-mono text-[var(--color-text-muted)] uppercase tracking-wider">
                       Key Deliverables
                     </p>
                     {service.deliverables.map((item) => (
-                      <div key={item} className="flex items-start gap-2 text-xs text-slate-300">
-                        <CheckCircle2 size={13} className="text-emerald-400 shrink-0 mt-0.5" />
+                      <div key={item} className="flex items-start gap-2 text-xs text-[var(--color-text-secondary)]">
+                        <CheckCircle2 size={13} className="text-[var(--color-accent-text)] shrink-0 mt-0.5" />
                         <span>{item}</span>
                       </div>
                     ))}
                   </div>
                 </div>
 
-                <div className="flex flex-wrap gap-1.5 pt-3.5 border-t border-white/[0.06]">
-                  {service.technologies.map((t) => (
-                    <span
-                      key={t}
-                      className="rounded-md border border-white/[0.06] bg-white/[0.04] px-2 py-0.5 text-[0.68rem] font-mono text-slate-400"
-                    >
-                      {t}
-                    </span>
-                  ))}
-                </div>
+                <p className="pt-3.5 border-t border-[var(--color-border)] font-mono text-xs leading-relaxed text-[var(--color-text-muted)]">
+                  {service.technologies.join(' · ')}
+                </p>
               </div>
             )
           })}
@@ -446,9 +414,9 @@ export default function AgencyHomePage() {
           4. FOUNDER & TECHNICAL LEADERSHIP
       ───────────────────────────────────────── */}
       <section id="founder" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.03] to-white/[0.01] p-5 sm:p-8 md:p-10 relative overflow-hidden">
+        <div className="rounded-md sm:rounded-md border border-[var(--color-border)] bg-gradient-to-b from-white/[0.03] to-white/[0.01] p-5 sm:p-8 md:p-10 relative overflow-hidden">
           <div className="flex flex-col sm:flex-row gap-5 sm:gap-8 items-center sm:items-start">
-            <div className="relative h-32 w-32 sm:h-44 sm:w-44 md:h-52 md:w-52 rounded-xl sm:rounded-2xl overflow-hidden border border-white/10 shrink-0 shadow-2xl">
+            <div className="relative h-32 w-32 sm:h-44 sm:w-44 md:h-52 md:w-52 rounded-md sm:rounded-md overflow-hidden border border-[var(--color-border)] shrink-0 shadow-2xl">
               <Image
                 src="/photo.jpg"
                 alt="Ghulam Mustafa - Founder of GM Labs"
@@ -459,13 +427,13 @@ export default function AgencyHomePage() {
             </div>
 
             <div className="flex-1 space-y-3.5 text-center sm:text-left">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[0.68rem] font-mono font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)]">
                 FOUNDER-LED ENGINEERING PRACTICE
               </div>
-              <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-white tracking-tight">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-[var(--color-text-main)] tracking-tight">
                 Architected &amp; Led by Ghulam Mustafa
               </h2>
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-2xl">
+              <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed max-w-2xl">
                 With 5+ years shipping high-scale software across fintech, B2B marketplaces, and wealth management platforms, Ghulam leads every GM Labs client engagement from initial system architecture to production launch. No junior handoffs, no bureaucratic overhead.
               </p>
 
@@ -475,36 +443,36 @@ export default function AgencyHomePage() {
                   href="https://devfix.ghulam-mustafa.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-xl border border-white/[0.06] bg-black/40 p-3 hover:border-blue-500/40 transition-colors group"
+                  className="rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] p-3 hover:border-[var(--color-accent-border)] transition-colors group"
                 >
-                  <p className="text-xs font-bold text-white group-hover:text-blue-400 flex items-center justify-between">
+                  <p className="text-xs font-bold text-[var(--color-text-main)] group-hover:text-[var(--color-accent-text)] flex items-center justify-between">
                     DevFix 🛠️ <ExternalLink size={12} />
                   </p>
-                  <p className="text-[0.68rem] text-slate-400 mt-0.5">80% Recovery Rate Benchmark</p>
+                  <p className="text-xs text-[var(--color-text-muted)] mt-0.5">80% Recovery Rate Benchmark</p>
                 </a>
 
                 <a
                   href="https://omnibid.ghulam-mustafa.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-xl border border-white/[0.06] bg-black/40 p-3 hover:border-blue-500/40 transition-colors group"
+                  className="rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] p-3 hover:border-[var(--color-accent-border)] transition-colors group"
                 >
-                  <p className="text-xs font-bold text-white group-hover:text-blue-400 flex items-center justify-between">
+                  <p className="text-xs font-bold text-[var(--color-text-main)] group-hover:text-[var(--color-accent-text)] flex items-center justify-between">
                     OmniBid 🧠 <ExternalLink size={12} />
                   </p>
-                  <p className="text-[0.68rem] text-slate-400 mt-0.5">96.4% (28 Cases) · 80% (125-Case Eval)</p>
+                  <p className="text-xs text-[var(--color-text-muted)] mt-0.5">96.4% (28 Cases) · 80% (125-Case Eval)</p>
                 </a>
 
                 <a
                   href="https://borderless.ghulam-mustafa.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-xl border border-white/[0.06] bg-black/40 p-3 hover:border-blue-500/40 transition-colors group"
+                  className="rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] p-3 hover:border-[var(--color-accent-border)] transition-colors group"
                 >
-                  <p className="text-xs font-bold text-white group-hover:text-blue-400 flex items-center justify-between">
+                  <p className="text-xs font-bold text-[var(--color-text-main)] group-hover:text-[var(--color-accent-text)] flex items-center justify-between">
                     Borderless AI 🌍 <ExternalLink size={12} />
                   </p>
-                  <p className="text-[0.68rem] text-slate-400 mt-0.5">1,454 Pathways Modeled · Live: 14 Regions</p>
+                  <p className="text-xs text-[var(--color-text-muted)] mt-0.5">1,454 Pathways Modeled · Live: 14 Regions</p>
                 </a>
               </div>
             </div>
@@ -516,16 +484,16 @@ export default function AgencyHomePage() {
           5. ENGAGEMENT MODELS
       ───────────────────────────────────────── */}
       <section id="engagement" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
           <div>
-            <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">
+            <p className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">
               TRANSPARENT PARTNERSHIP
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
               Engagement Models
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-slate-400 max-w-md">
+          <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md">
             Clear scopes, fixed milestones, and dedicated sprint capacity tailored to your growth stage.
           </p>
         </div>
@@ -534,23 +502,23 @@ export default function AgencyHomePage() {
           {engagementModels.map((model) => (
             <div
               key={model.title}
-              className="rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-white/[0.02] p-5 sm:p-7 flex flex-col justify-between hover:border-blue-500/30 transition-colors"
+              className="rounded-md sm:rounded-md border border-[var(--color-border)] bg-white/[0.02] p-5 sm:p-7 flex flex-col justify-between hover:border-[var(--color-accent-border)] transition-colors"
             >
               <div>
-                <span className="inline-block text-[0.65rem] font-mono font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-blue-400 mb-3 sm:mb-4">
+                <span className="inline-block text-[0.65rem] font-mono font-semibold px-2.5 py-1 rounded-md bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] mb-3 sm:mb-4">
                   {model.badge}
                 </span>
-                <h3 className="text-base sm:text-lg font-bold text-white tracking-tight">{model.title}</h3>
-                <p className="text-xs font-mono text-emerald-400 mt-0.5 mb-2.5">{model.duration}</p>
-                <p className="text-xs text-slate-400 leading-relaxed mb-3">{model.description}</p>
-                <p className="text-[0.68rem] text-slate-500 font-mono mb-4">
-                  <strong className="text-slate-400">Best for:</strong> {model.idealFor}
+                <h3 className="text-base sm:text-lg font-bold text-[var(--color-text-main)] tracking-tight">{model.title}</h3>
+                <p className="text-xs font-mono text-[var(--color-accent-text)] mt-0.5 mb-2.5">{model.duration}</p>
+                <p className="text-xs text-[var(--color-text-muted)] leading-relaxed mb-3">{model.description}</p>
+                <p className="text-xs text-[var(--color-text-muted)] font-mono mb-4">
+                  <strong className="text-[var(--color-text-muted)]">Best for:</strong> {model.idealFor}
                 </p>
 
-                <div className="space-y-2 pt-3.5 border-t border-white/[0.06] mb-5">
+                <div className="space-y-2 pt-3.5 border-t border-[var(--color-border)] mb-5">
                   {model.features.map((feat) => (
-                    <div key={feat} className="flex items-start gap-2 text-xs text-slate-300">
-                      <CheckCircle2 size={13} className="text-blue-400 shrink-0 mt-0.5" />
+                    <div key={feat} className="flex items-start gap-2 text-xs text-[var(--color-text-secondary)]">
+                      <CheckCircle2 size={13} className="text-[var(--color-accent-text)] shrink-0 mt-0.5" />
                       <span>{feat}</span>
                     </div>
                   ))}
@@ -560,7 +528,7 @@ export default function AgencyHomePage() {
               <a
                 href={model.title === 'Safe AI Pilot' ? 'https://cal.com/ghulam-mustafa-ecxxcu/15min' : '#contact'}
                 {...(model.title === 'Safe AI Pilot' ? { target: '_blank', rel: 'noreferrer' } : {})}
-                className="flex h-11 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-white/10 bg-white/[0.04] px-3 text-xs font-semibold text-white hover:bg-blue-600 hover:border-blue-600 transition-colors"
+                className="flex h-11 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] px-3 text-xs font-semibold text-[var(--color-text-main)] hover:bg-[var(--color-cta-bg)] hover:border-[var(--color-accent-border)] transition-colors"
               >
                 {model.title === 'Safe AI Pilot' ? 'Book a 15-min fit call' : `Inquire for ${model.title}`}
                 <ArrowRight size={13} />
@@ -574,23 +542,23 @@ export default function AgencyHomePage() {
           6. HOW WE WORK (PROCESS)
       ───────────────────────────────────────── */}
       <section id="process" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
-          <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">
+        <div className="mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
+          <p className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">
             METHODOLOGY
           </p>
-          <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
             Safe AI Pilot: How It Works in 3 Steps
           </h2>
         </div>
 
         <div className="grid gap-3.5 sm:gap-6 md:grid-cols-3">
           {agencyProcess.map((p) => (
-            <div key={p.step} className="rounded-2xl sm:rounded-3xl border border-white/[0.06] bg-white/[0.02] p-5 sm:p-7">
-              <span className="text-2xl sm:text-3xl font-extrabold font-mono text-blue-500/40 block mb-2 sm:mb-3">
+            <div key={p.step} className="rounded-md sm:rounded-md border border-[var(--color-border)] bg-white/[0.02] p-5 sm:p-7">
+              <span className="text-2xl sm:text-3xl font-extrabold font-mono text-[var(--color-accent-text)]/40 block mb-2 sm:mb-3">
                 {p.step}
               </span>
-              <h3 className="text-sm sm:text-base font-bold text-white mb-1.5">{p.title}</h3>
-              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">{p.description}</p>
+              <h3 className="text-sm sm:text-base font-bold text-[var(--color-text-main)] mb-1.5">{p.title}</h3>
+              <p className="text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed">{p.description}</p>
             </div>
           ))}
         </div>
@@ -600,17 +568,17 @@ export default function AgencyHomePage() {
           6B. WHO IT'S FOR / NOT FOR + LEAD MAGNET
       ───────────────────────────────────────── */}
       <section id="who-its-for" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
-          <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">
+        <div className="mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
+          <p className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">
             HONEST FIT CHECK
           </p>
-          <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
             Who the Safe AI Pilot Is For
           </h2>
         </div>
         <div className="grid gap-4 sm:gap-6 md:grid-cols-2">
-          <div className="rounded-2xl sm:rounded-3xl border border-emerald-500/20 bg-emerald-950/10 p-5 sm:p-7">
-            <h3 className="text-base sm:text-lg font-bold text-white mb-4">This is for you if…</h3>
+          <div className="rounded-md sm:rounded-md border border-[var(--color-accent-border)] bg-[var(--color-accent-bg)] p-5 sm:p-7">
+            <h3 className="text-base sm:text-lg font-bold text-[var(--color-text-main)] mb-4">This is for you if…</h3>
             <div className="space-y-2.5">
               {[
                 'You have a live product or real users and want one AI workflow added safely',
@@ -618,15 +586,15 @@ export default function AgencyHomePage() {
                 'You care about guardrails, evals and human approval — not demo magic',
                 'You want to work directly with the founder-engineer, no handoffs',
               ].map((item) => (
-                <div key={item} className="flex items-start gap-2 text-xs sm:text-sm text-slate-300">
-                  <CheckCircle2 size={14} className="text-emerald-400 shrink-0 mt-0.5" />
+                <div key={item} className="flex items-start gap-2 text-xs sm:text-sm text-[var(--color-text-secondary)]">
+                  <CheckCircle2 size={14} className="text-[var(--color-accent-text)] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </div>
               ))}
             </div>
           </div>
-          <div className="rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-white/[0.02] p-5 sm:p-7">
-            <h3 className="text-base sm:text-lg font-bold text-white mb-4">This is not for you if…</h3>
+          <div className="rounded-md sm:rounded-md border border-[var(--color-border)] bg-white/[0.02] p-5 sm:p-7">
+            <h3 className="text-base sm:text-lg font-bold text-[var(--color-text-main)] mb-4">This is not for you if…</h3>
             <div className="space-y-2.5">
               {[
                 'You only have an idea — no product, users or data yet',
@@ -634,7 +602,7 @@ export default function AgencyHomePage() {
                 'You want a full engineering team or a whole product built overnight',
                 'You want AI with no human review on high-stakes decisions',
               ].map((item) => (
-                <div key={item} className="flex items-start gap-2 text-xs sm:text-sm text-slate-400">
+                <div key={item} className="flex items-start gap-2 text-xs sm:text-sm text-[var(--color-text-muted)]">
                   <span className="text-rose-400 shrink-0 mt-0.5 font-bold" aria-hidden="true">✕</span>
                   <span>{item}</span>
                 </div>
@@ -643,17 +611,17 @@ export default function AgencyHomePage() {
           </div>
         </div>
 
-        <div className="mt-4 sm:mt-6 rounded-2xl sm:rounded-3xl border border-blue-500/20 bg-gradient-to-b from-blue-950/20 via-white/[0.02] to-transparent p-5 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="mt-4 sm:mt-6 rounded-md sm:rounded-md border border-[var(--color-accent-border)] bg-[var(--color-surface-1)] via-white/[0.02] to-transparent p-5 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <p className="text-[0.68rem] font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">FREE LEAD MAGNET</p>
-            <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">Safe AI Launch Checklist</h3>
-            <p className="text-xs sm:text-sm text-slate-400 mt-1 max-w-xl">
+            <p className="text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">FREE LEAD MAGNET</p>
+            <h3 className="text-lg sm:text-xl font-bold text-[var(--color-text-main)] tracking-tight">Safe AI Launch Checklist</h3>
+            <p className="text-xs sm:text-sm text-[var(--color-text-muted)] mt-1 max-w-xl">
               15 practical checks — guardrails, evals, human approval, cost/latency and privacy — before you ship AI to real users. Free, no email required.
             </p>
           </div>
           <a
             href="/agency/checklist"
-            className="inline-flex h-12 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-blue-600 px-6 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all"
+            className="inline-flex h-12 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md bg-[var(--color-cta-bg)] px-6 text-sm font-semibold text-[var(--color-cta-text)] hover:bg-[var(--color-cta-bg)] transition-all"
           >
             Get the free checklist
             <ArrowRight size={15} />
@@ -665,16 +633,16 @@ export default function AgencyHomePage() {
           7. FREQUENTLY ASKED QUESTIONS (FAQ)
       ───────────────────────────────────────── */}
       <section id="faq" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
           <div>
-            <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">
+            <p className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">
               QUESTIONS &amp; ANSWERS
             </p>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
               Frequently Asked Questions
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-slate-400 max-w-md">
+          <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md">
             Direct, transparent answers regarding intellectual property, engineering velocity, AI safety, and sprint engagement models.
           </p>
         </div>
@@ -685,28 +653,26 @@ export default function AgencyHomePage() {
             return (
               <div
                 key={faq.question}
-                className="rounded-2xl border border-white/[0.06] bg-white/[0.02] overflow-hidden transition-colors hover:border-white/10"
+                className="rounded-md border border-[var(--color-border)] bg-white/[0.02] overflow-hidden transition-colors hover:border-[var(--color-border)]"
               >
                 <button
                   type="button"
                   onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
-                  className="w-full text-left p-5 sm:p-6 flex items-start justify-between gap-4 focus:outline-none"
+                  className="w-full min-h-11 text-left p-5 sm:p-6 flex items-start justify-between gap-4"
                   aria-expanded={isOpen}
                 >
                   <div className="space-y-1.5 pr-2">
-                    <span className="inline-block text-[0.65rem] font-mono font-semibold px-2 py-0.5 rounded bg-blue-500/10 border border-blue-500/20 text-blue-400">
-                      {faq.category}
-                    </span>
-                    <h3 className="text-sm sm:text-base font-bold text-white tracking-tight leading-snug">
+                    <span className="block font-mono text-xs font-semibold uppercase tracking-wider text-[var(--color-accent-text)]">{faq.category}</span>
+                    <h3 className="text-sm sm:text-base font-bold text-[var(--color-text-main)] tracking-tight leading-snug">
                       {faq.question}
                     </h3>
                   </div>
-                  <div className={`shrink-0 mt-1 h-7 w-7 rounded-lg border border-white/10 bg-white/[0.04] flex items-center justify-center text-slate-400 transition-transform duration-200 ${isOpen ? 'rotate-180 text-blue-400 border-blue-500/30 bg-blue-500/10' : ''}`}>
+                  <div className={`shrink-0 mt-1 h-7 w-7 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-1)] flex items-center justify-center text-[var(--color-text-muted)] transition-transform duration-200 ${isOpen ? 'rotate-180 text-[var(--color-accent-text)] border-[var(--color-accent-border)] bg-[var(--color-cta-bg)]/10' : ''}`}>
                     <ChevronDown size={15} />
                   </div>
                 </button>
                 {isOpen && (
-                  <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/[0.04] mt-1">
+                  <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed border-t border-[var(--color-border)] mt-1">
                     <p className="pt-3">{faq.answer}</p>
                   </div>
                 )}
@@ -720,24 +686,24 @@ export default function AgencyHomePage() {
           8. CONTACT & INTAKE SECTION
       ───────────────────────────────────────── */}
       <section id="contact" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-        <div className="rounded-2xl sm:rounded-3xl border border-blue-500/20 bg-gradient-to-b from-blue-950/20 via-white/[0.02] to-transparent p-6 sm:p-10 md:p-12">
+        <div className="rounded-md sm:rounded-md border border-[var(--color-accent-border)] bg-[var(--color-surface-1)] via-white/[0.02] to-transparent p-6 sm:p-10 md:p-12">
           <div className="max-w-3xl mx-auto text-center space-y-3.5 sm:space-y-4">
-            <span className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest">
+            <span className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest">
               LET&apos;S COLLABORATE
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[var(--color-text-main)] tracking-tight">
               Ready to Engineer Your Next Competitive Advantage?
             </h2>
-            <p className="text-xs sm:text-sm md:text-base text-slate-300 leading-relaxed">
+            <p className="text-xs sm:text-sm md:text-base text-[var(--color-text-secondary)] leading-relaxed">
               Whether you need to ship a new product from scratch, integrate deterministic AI workflows, or scale an existing codebase, let&apos;s talk technical requirements.
             </p>
-            <p className="text-sm sm:text-base font-semibold text-white">
+            <p className="text-sm sm:text-base font-semibold text-[var(--color-text-main)]">
               Start small: Safe AI Pilot — 7 days, fixed scope, USD 750–1,500.
             </p>
 
             {/* Interactive Scope Pre-Selection */}
             <div className="pt-3 pb-1">
-              <p className="text-[0.68rem] font-mono uppercase tracking-wider text-slate-400 mb-2.5">
+              <p className="text-xs font-mono uppercase tracking-wider text-[var(--color-text-muted)] mb-2.5">
                 Select your primary technical requirement:
               </p>
               <div className="flex flex-wrap items-center justify-center gap-2">
@@ -748,8 +714,8 @@ export default function AgencyHomePage() {
                     onClick={() => setSelectedProjectType(type)}
                     className={`rounded-lg px-3 py-1.5 text-xs font-mono transition-all ${
                       selectedProjectType === type
-                        ? 'border border-blue-500 bg-blue-600/20 text-blue-300 font-semibold shadow-sm shadow-blue-500/20'
-                        : 'border border-white/10 bg-white/[0.03] text-slate-400 hover:border-white/20 hover:text-white'
+                        ? 'border border-[var(--color-accent-border)] bg-[var(--color-cta-bg)]/20 text-[var(--color-accent-text)] font-semibold'
+                        : 'border border-[var(--color-border)] bg-white/[0.03] text-[var(--color-text-muted)] hover:border-[var(--color-border)] hover:text-[var(--color-text-main)]'
                     }`}
                   >
                     {type}
@@ -763,14 +729,14 @@ export default function AgencyHomePage() {
                 href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
                 target="_blank"
                 rel="noreferrer"
-                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-emerald-600 px-3 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 hover:bg-emerald-500 transition-all active:scale-[0.99]"
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-md bg-[var(--color-cta-bg)] px-3 text-sm font-semibold text-[var(--color-cta-text)] hover:bg-[var(--color-cta-bg)] transition-all active:scale-[0.99]"
               >
                 Book 15-min call
                 <ArrowRight size={15} className="shrink-0" />
               </a>
               <a
                 href={`mailto:${agencyBrand.email}?subject=${encodeURIComponent(`Project Inquiry: ${selectedProjectType} via GM Labs`)}`}
-                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-blue-600 px-3 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all active:scale-[0.99]"
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-md bg-[var(--color-cta-bg)] px-3 text-sm font-semibold text-[var(--color-cta-text)] hover:bg-[var(--color-cta-bg)] transition-all active:scale-[0.99]"
               >
                 <Mail size={15} className="shrink-0" />
                 <span>Email us</span>
@@ -780,7 +746,7 @@ export default function AgencyHomePage() {
                 href={`https://wa.me/60148130908?text=${encodeURIComponent(`Hi Ghulam, I am reaching out via GM Labs regarding: ${selectedProjectType}. Let's discuss technical requirements.`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 text-xs sm:text-sm font-semibold text-emerald-300 hover:bg-emerald-500/20 transition-all text-center"
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-md border border-[var(--color-accent-border)] bg-[var(--color-cta-bg)]/10 px-3 text-xs sm:text-sm font-semibold text-[var(--color-accent-text)] hover:bg-[var(--color-cta-bg)]/20 transition-all text-center"
               >
                 <MessageCircle size={15} className="shrink-0" />
                 <span>WhatsApp</span>
@@ -788,22 +754,22 @@ export default function AgencyHomePage() {
 
               <button
                 onClick={handleCopyEmail}
-                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-white/10 bg-white/[0.04] px-3 text-xs sm:text-sm font-semibold text-slate-300 hover:bg-white/[0.08] transition-all"
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] px-3 text-xs sm:text-sm font-semibold text-[var(--color-text-secondary)] hover:bg-[var(--color-bg-hover)] transition-all"
               >
-                {copiedEmail ? <Check size={15} className="shrink-0 text-emerald-400" /> : <Copy size={15} className="shrink-0" />}
+                {copiedEmail ? <Check size={15} className="shrink-0 text-[var(--color-accent-text)]" /> : <Copy size={15} className="shrink-0" />}
                 <span>{copiedEmail ? 'Copied!' : 'Copy email'}</span>
               </button>
             </div>
 
-            <div className="pt-6 sm:pt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-[0.7rem] sm:text-xs text-slate-400 font-mono text-center">
+            <div className="pt-6 sm:pt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-[0.7rem] sm:text-xs text-[var(--color-text-muted)] font-mono text-center">
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 size={13} className="text-emerald-400" /> 100% IP Transfer
+                <CheckCircle2 size={13} className="text-[var(--color-accent-text)]" /> 100% IP Transfer
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 size={13} className="text-emerald-400" /> 30-Day Bug Warranty
+                <CheckCircle2 size={13} className="text-[var(--color-accent-text)]" /> 30-Day Bug Warranty
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 size={13} className="text-emerald-400" /> Mutual NDA Protected
+                <CheckCircle2 size={13} className="text-[var(--color-accent-text)]" /> Mutual NDA Protected
               </span>
             </div>
           </div>

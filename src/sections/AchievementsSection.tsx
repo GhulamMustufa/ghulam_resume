@@ -14,7 +14,7 @@ export function AchievementsSection() {
             key={item.metric}
             {...fadeInUp}
             transition={{ ...fadeInUp.transition, delay: index * 0.06 }}
-            className="surface-card flex flex-col gap-3 rounded-2xl p-5"
+            className="surface-card flex flex-col gap-3 rounded-md p-5"
           >
             <span className="self-start rounded-full border border-[var(--color-accent-blue-border)] bg-[var(--color-accent-blue-bg)] px-3 py-1 text-xs font-semibold text-[var(--color-accent-blue-text)]">
               {item.metric}

@@ -189,7 +189,7 @@ export function ProjectsSection() {
       </motion.div>
 
       {/* Vault Link Banner */}
-      <div className="mt-5 flex flex-col sm:flex-row items-center justify-between gap-3 rounded-xl px-4 py-3" style={{ background: 'var(--color-bg-subtle)', border: '1px solid var(--color-border-default)' }}>
+      <div className="mt-5 flex flex-col sm:flex-row items-center justify-between gap-3 rounded-md px-4 py-3" style={{ background: 'var(--color-bg-subtle)', border: '1px solid var(--color-border-default)' }}>
         <p className="text-xs sm:text-sm" style={{ color: 'var(--color-text-secondary)' }}>
           Showing <strong style={{ color: 'var(--color-text-main)' }}>{featuredProjects.length}</strong> flagship systems. View {projects.length - featuredProjects.length} more AI R&amp;D, smart infrastructure &amp; enterprise builds in the archive.
         </p>

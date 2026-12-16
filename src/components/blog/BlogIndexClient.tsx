@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
-import { ArrowLeft, ArrowUpRight, BookOpen, Clock, Search, Sparkles } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, BookOpen, Clock, Search, Workflow } from 'lucide-react'
 import type { BlogPillar, BlogPost } from '@/types/blog'
 
 type FilterOption = 'All' | BlogPillar
@@ -109,7 +109,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
 
       {filtered.length === 0 ? (
         <div
-          className="rounded-2xl p-8 text-center"
+          className="rounded-md p-8 text-center"
           style={{ background: 'var(--color-bg-subtle)', border: '1px solid var(--color-border-default)' }}
         >
           <p className="text-sm" style={{ color: 'var(--color-text-secondary)' }}>
@@ -191,7 +191,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
                     </span>
                   ))}
                 </div>
-                <span className="text-[0.68rem] font-mono" style={{ color: 'var(--color-text-muted)' }}>
+                <span className="text-xs font-mono" style={{ color: 'var(--color-text-muted)' }}>
                   {post.publishedAt}
                 </span>
               </div>
@@ -202,7 +202,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
 
       {/* Agency Conversion Bridge */}
       <div
-        className="mt-12 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        className="mt-12 rounded-md p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
         style={{
           background: 'var(--color-bg-subtle)',
           border: '1px solid var(--color-border-default)',
@@ -213,7 +213,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
             className="text-mono mb-1 flex items-center gap-1.5 text-xs font-semibold"
             style={{ color: 'var(--color-accent-blue-text)' }}
           >
-            <Sparkles size={13} />
+            <Workflow size={13} />
             ENGINEERING IN PRODUCTION · GM LABS
           </p>
           <h3 className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>

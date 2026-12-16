@@ -13,7 +13,7 @@ export function ContactSection() {
   const [copiedEmail, setCopiedEmail] = useState(false)
   const { theme } = useTheme()
   const email = 'hello@ghulam-mustafa.com'
-  const isLightPremium = theme === 'light-premium'
+  const isLightPremium = theme === 'light'
 
   const handleCopyEmail = async () => {
     try {
@@ -95,7 +95,7 @@ export function ContactSection() {
             </div>
           </div>
           
-          <div className="bg-white/5 p-6 rounded-xl border border-white/10">
+          <div className="bg-white/5 p-6 rounded-md border border-white/10">
              {/* The dark theme form will adapt to css variables, but we can override text colors if needed, or let ContactForm handle it via CSS variables */}
             <ContactForm />
           </div>

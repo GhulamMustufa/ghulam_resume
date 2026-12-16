@@ -22,7 +22,7 @@ export function ServicesSection() {
             key={service.title}
             {...fadeInUp}
             transition={{ ...fadeInUp.transition, delay: index * 0.08 }}
-            className="surface-card group relative flex flex-col rounded-2xl p-5"
+            className="surface-card group relative flex flex-col rounded-md p-5"
           >
             <Link
               href={`/services/${service.slug}`}

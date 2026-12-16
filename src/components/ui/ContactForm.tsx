@@ -9,7 +9,7 @@ export function ContactForm() {
 
   if (state?.success) {
     return (
-      <div className="flex flex-col items-center justify-center p-8 text-center bg-[var(--color-bg-subtle)] border border-[var(--color-border-subtle)] rounded-xl h-full">
+      <div className="flex flex-col items-center justify-center p-8 text-center bg-[var(--color-bg-subtle)] border border-[var(--color-border-subtle)] rounded-md h-full">
         <CheckCircle2 size={48} className="text-[var(--color-accent-green-text)] mb-4" />
         <h3 className="text-xl font-bold mb-2" style={{ color: 'var(--color-text-main)' }}>Message Sent!</h3>
         <p style={{ color: 'var(--color-text-secondary)' }}>

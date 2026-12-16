@@ -19,26 +19,26 @@ export default function AgencyTermsPage() {
       {/* Back button */}
       <Link
         href="/"
-        className="inline-flex items-center gap-2 text-xs font-mono text-slate-400 hover:text-white transition-colors mb-6"
+        className="inline-flex items-center gap-2 text-xs font-mono text-[var(--color-text-muted)] hover:text-white transition-colors mb-6"
       >
         <ArrowLeft size={14} />
         Back to GM Labs
       </Link>
 
-      <div className="border-b border-white/[0.08] pb-6 mb-8 sm:mb-10">
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-3">
+      <div className="border-b border-[var(--color-border)] pb-6 mb-8 sm:mb-10">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)] mb-3">
           <ShieldCheck size={13} />
           COMMERCIAL AGREEMENT
         </span>
         <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
           Terms of Service &amp; Client Agreement
         </h1>
-        <p className="mt-2 text-xs sm:text-sm text-slate-400">
+        <p className="mt-2 text-xs sm:text-sm text-[var(--color-text-muted)]">
           Last updated: October 2026 · Operating Entity: {agencyBrand.legalName}
         </p>
       </div>
 
-      <div className="space-y-8 sm:space-y-10 text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">
+      <div className="space-y-8 sm:space-y-10 text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed font-sans">
         {/* Section 1 */}
         <section className="space-y-3">
           <h2 className="text-lg font-bold text-white tracking-tight">1. Overview &amp; Engagement Scope</h2>
@@ -56,7 +56,7 @@ export default function AgencyTermsPage() {
           <p>
             We operate on a <strong>100% Client Ownership</strong> standard:
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>
               Upon receipt of full payment for each respective milestone or invoice, all custom source code, documentation, designs, and digital assets produced specifically for the Client become the exclusive intellectual property of the Client.
             </li>
@@ -72,7 +72,7 @@ export default function AgencyTermsPage() {
           <p>
             Engagements are billed in United States Dollars (USD) or equivalent agreed currencies via secure electronic payment gateways (including Stripe, direct wire transfer, or escrow):
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>
               <strong>Fixed-Price Sprints:</strong> Billed on a milestone basis (typically 50% deposit upon kickoff, remainder tied to delivery and verified staging sign-off).
             </li>
@@ -91,7 +91,7 @@ export default function AgencyTermsPage() {
           <p>
             We stand behind our production quality:
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>
               All fixed-scope deliverables include a complimentary <strong>30-day warranty</strong> starting upon production deployment or delivery handover.
             </li>
@@ -118,7 +118,7 @@ export default function AgencyTermsPage() {
           <p>
             Either party may terminate an ongoing engagement with fourteen (14) days written notice:
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>
               In the event of early termination, Client is responsible solely for work completed up to the date of notice, and all completed work and code will be immediately transferred to Client upon settlement.
             </li>
@@ -137,7 +137,7 @@ export default function AgencyTermsPage() {
           <p>
             GM Labs delivers digital software engineering services exclusively through electronic means:
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>Custom source code is delivered via private GitHub / GitLab repository handovers with full commit history.</li>
             <li>Live applications and cloud services are deployed to Client-controlled cloud infrastructure (AWS, GCP, Vercel, Supabase) with verified staging sign-off.</li>
             <li>Architecture documentation, API schemas, and deployment playbooks are delivered digitally upon sprint conclusion.</li>
@@ -150,7 +150,7 @@ export default function AgencyTermsPage() {
           <p>
             For commercial inquiries, invoicing disputes, payment verification, or legal notices, please reach out to our team:
           </p>
-          <div className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-4 font-mono text-xs text-slate-300 space-y-1.5">
+          <div className="rounded-md border border-[var(--color-border)] bg-white/[0.02] p-4 font-mono text-xs text-[var(--color-text-muted)] space-y-1.5">
             <p><strong className="text-white">Operating Entity:</strong> {agencyBrand.legalName}</p>
             <p><strong className="text-white">Operational Hubs:</strong> Karachi, Pakistan &amp; Kuala Lumpur, Malaysia (Remote-First Digital Practice)</p>
             <p><strong className="text-white">Support SLA:</strong> Inquiries acknowledged within 24 business hours</p>

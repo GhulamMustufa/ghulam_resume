@@ -27,7 +27,7 @@ export function AIFocusSection() {
             key={item.title}
             {...fadeInUp}
             transition={{ ...fadeInUp.transition, delay: index * 0.08 }}
-            className="surface-card rounded-2xl p-5"
+            className="surface-card rounded-md p-5"
           >
             <div className="mb-3 flex items-center justify-between gap-2">
               <BrainCircuit className="text-[var(--color-accent-blue-text)]" size={18} />

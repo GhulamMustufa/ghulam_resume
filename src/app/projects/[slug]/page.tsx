@@ -127,7 +127,7 @@ export default async function ProjectPage({ params }: Props) {
       </header>
 
       {(project.image || project.imageLight || project.imageDark) && (
-        <div className="relative mb-12 w-full overflow-hidden aspect-video rounded-xl border border-[var(--color-border-default)] bg-[var(--color-bg-subtle)]">
+        <div className="relative mb-12 w-full overflow-hidden aspect-video rounded-md border border-[var(--color-border-default)] bg-[var(--color-bg-subtle)]">
           {project.image && (
             <Image
               src={project.image}
@@ -216,7 +216,7 @@ export default async function ProjectPage({ params }: Props) {
       </div>
 
       {relatedHub && (
-        <section className="mt-16 surface-card p-8 rounded-2xl">
+        <section className="mt-16 surface-card p-8 rounded-md">
           <h2 className="text-2xl font-bold mb-3" style={{ color: 'var(--color-text-main)' }}>
             Need something like this built?
           </h2>
@@ -224,13 +224,13 @@ export default async function ProjectPage({ params }: Props) {
             {relatedHub.description}
           </p>
           <div className="flex flex-wrap gap-3">
-            <Link href={`/services/${relatedHub.slug}`} className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+            <Link href={`/services/${relatedHub.slug}`} className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
               {relatedHub.title.split(' — ')[0]}
             </Link>
-            <a href="https://agency.ghulam-mustafa.com/checklist" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
+            <a href="https://agency.ghulam-mustafa.com/checklist" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
               Free Safe AI Checklist
             </a>
-            <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
+            <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
               Book a 15-min fit call
             </a>
           </div>

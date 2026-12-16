@@ -92,9 +92,9 @@ export default async function ServiceHubPage({ params }: Props) {
       </div>
 
       {/* Hero */}
-      <div className="surface-card p-8 sm:p-12 rounded-2xl mb-12">
+      <div className="surface-card p-8 sm:p-12 rounded-md mb-12">
         <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-6">
-          <div className="p-3 rounded-xl bg-[var(--color-bg-subtle)] border border-[var(--color-border-default)] w-fit">
+          <div className="p-3 rounded-md bg-[var(--color-bg-subtle)] border border-[var(--color-border-default)] w-fit">
             <service.icon className="text-[var(--color-accent-blue-text)]" size={32} />
           </div>
           {service.metricDrivenHeader && (
@@ -111,10 +111,10 @@ export default async function ServiceHubPage({ params }: Props) {
           {service.intro ?? service.description}
         </p>
         <div className="flex flex-wrap gap-3 mb-8">
-          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
             Book a 15-min fit call <ArrowRight size={15} />
           </a>
-          <a href="mailto:hello@ghulam-mustafa.com" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
+          <a href="mailto:hello@ghulam-mustafa.com" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
             hello@ghulam-mustafa.com
           </a>
         </div>
@@ -131,7 +131,7 @@ export default async function ServiceHubPage({ params }: Props) {
       {service.proof && service.proof.length > 0 && (
         <section className="mb-16 grid sm:grid-cols-3 gap-4" aria-label="Proof">
           {service.proof.map((p) => (
-            <div key={p.label} className="surface-card p-6 rounded-xl text-center">
+            <div key={p.label} className="surface-card p-6 rounded-md text-center">
               <div className="text-2xl font-bold mb-1" style={{ color: 'var(--color-text-main)' }}>{p.value}</div>
               <div className="text-sm" style={{ color: 'var(--color-text-muted)' }}>{p.label}</div>
             </div>
@@ -145,7 +145,7 @@ export default async function ServiceHubPage({ params }: Props) {
           <h2 className="text-2xl font-bold mb-8" style={{ color: 'var(--color-text-main)' }}>Core Capabilities</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {service.capabilities.map((cap) => (
-              <div key={cap} className="flex items-start gap-3 p-4 rounded-xl border border-[var(--color-border-subtle)] bg-[var(--color-bg-subtle)]">
+              <div key={cap} className="flex items-start gap-3 p-4 rounded-md border border-[var(--color-border-subtle)] bg-[var(--color-bg-subtle)]">
                 <CheckCircle2 className="text-[var(--color-accent-blue-text)] shrink-0 mt-0.5" size={20} />
                 <span style={{ color: 'var(--color-text-secondary)' }}>{cap}</span>
               </div>
@@ -160,7 +160,7 @@ export default async function ServiceHubPage({ params }: Props) {
           <h2 className="text-2xl font-bold mb-8" style={{ color: 'var(--color-text-main)' }}>How It Works</h2>
           <div className="grid sm:grid-cols-3 gap-4">
             {service.process.map((s, i) => (
-              <div key={s.step} className="surface-card p-6 rounded-xl">
+              <div key={s.step} className="surface-card p-6 rounded-md">
                 <div className="text-sm font-semibold mb-2" style={{ color: 'var(--color-accent-blue-text)' }}>0{i + 1}</div>
                 <h3 className="font-semibold mb-2" style={{ color: 'var(--color-text-main)' }}>{s.step}</h3>
                 <p className="text-sm" style={{ color: 'var(--color-text-muted)', lineHeight: 1.6 }}>{s.detail}</p>
@@ -192,7 +192,7 @@ export default async function ServiceHubPage({ params }: Props) {
           <div className="grid sm:grid-cols-2 gap-6">
             {relatedProjects.map((project) => (
               <Link href={`/projects/${project.slug}`} key={project.slug} className="group block">
-                <div className="relative aspect-video rounded-xl overflow-hidden mb-4 border border-[var(--color-border-subtle)]">
+                <div className="relative aspect-video rounded-md overflow-hidden mb-4 border border-[var(--color-border-subtle)]">
                   {project.image ? (
                     <Image src={project.image} alt={`${project.title} project screenshot`} fill className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 768px) 100vw, 50vw" />
                   ) : (
@@ -214,12 +214,12 @@ export default async function ServiceHubPage({ params }: Props) {
         <h2 className="text-2xl font-bold mb-8" style={{ color: 'var(--color-text-main)' }}>Related Reading</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {relatedPosts.map((post) => (
-            <Link key={post.slug} href={`/blog/${post.slug}`} className="surface-card p-5 rounded-xl block group">
+            <Link key={post.slug} href={`/blog/${post.slug}`} className="surface-card p-5 rounded-md block group">
               <h3 className="font-semibold mb-1 group-hover:text-[var(--color-accent-blue-text)] transition-colors" style={{ color: 'var(--color-text-main)' }}>{post.title}</h3>
               <p className="text-sm line-clamp-2" style={{ color: 'var(--color-text-muted)' }}>{post.description}</p>
             </Link>
           ))}
-          <a href="https://agency.ghulam-mustafa.com/checklist" className="surface-card p-5 rounded-xl block group">
+          <a href="https://agency.ghulam-mustafa.com/checklist" className="surface-card p-5 rounded-md block group">
             <h3 className="font-semibold mb-1 group-hover:text-[var(--color-accent-blue-text)] transition-colors" style={{ color: 'var(--color-text-main)' }}>Free: Safe AI Launch Checklist</h3>
             <p className="text-sm" style={{ color: 'var(--color-text-muted)' }}>15 checks for guardrails, evals, human approval, cost and privacy before you ship AI.</p>
           </a>
@@ -232,7 +232,7 @@ export default async function ServiceHubPage({ params }: Props) {
           <h2 className="text-2xl font-bold mb-8" style={{ color: 'var(--color-text-main)' }}>Frequently Asked Questions</h2>
           <div className="space-y-4">
             {service.faqs.map((faq) => (
-              <div key={faq.question} className="surface-card p-6 rounded-xl">
+              <div key={faq.question} className="surface-card p-6 rounded-md">
                 <h3 className="font-semibold text-lg mb-2" style={{ color: 'var(--color-text-main)' }}>{faq.question}</h3>
                 <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.6 }}>{faq.answer}</p>
               </div>
@@ -242,14 +242,14 @@ export default async function ServiceHubPage({ params }: Props) {
       )}
 
       {/* CTA */}
-      <section className="surface-card p-8 rounded-2xl mb-16 text-center">
+      <section className="surface-card p-8 rounded-md mb-16 text-center">
         <h2 className="text-2xl font-bold mb-3" style={{ color: 'var(--color-text-main)' }}>Start small: Safe AI Pilot — 7 days, fixed scope, USD 750–1,500</h2>
         <p className="mb-6" style={{ color: 'var(--color-text-secondary)' }}>One workflow, guardrails and evals included, price agreed before we start.</p>
         <div className="flex flex-wrap justify-center gap-3">
-          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
             Book a 15-min fit call <ArrowRight size={15} />
           </a>
-          <a href="mailto:hello@ghulam-mustafa.com" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
+          <a href="mailto:hello@ghulam-mustafa.com" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
             hello@ghulam-mustafa.com
           </a>
         </div>

@@ -1,10 +1,1 @@
-export type ThemeName =
-  | 'dark-ide'
-  | 'light-premium'
-  | 'light-minimal'
-  | 'light-warm'
-  | 'light-mono'
-  | 'dark-graphite'
-  | 'dark-oled'
-  | 'dark-violet'
-  | 'dark-midnight'
+export type ThemeName = 'light' | 'dark'
