@@ -19,18 +19,18 @@ export default function AgencyTermsPage() {
       {/* Back button */}
       <Link
         href="/"
-        className="inline-flex items-center gap-2 text-xs font-mono text-[var(--color-text-muted)] hover:text-white transition-colors mb-6"
+        className="inline-flex items-center gap-2 text-xs font-mono text-[var(--color-text-muted)] hover:text-[var(--color-accent-text)] transition-colors mb-6"
       >
         <ArrowLeft size={14} />
         Back to GM Labs
       </Link>
 
       <div className="border-b border-[var(--color-border)] pb-6 mb-8 sm:mb-10">
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)] mb-3">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)] mb-3">
           <ShieldCheck size={13} />
           COMMERCIAL AGREEMENT
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[var(--color-text-main)] tracking-tight">
           Terms of Service &amp; Client Agreement
         </h1>
         <p className="mt-2 text-xs sm:text-sm text-[var(--color-text-muted)]">
@@ -41,7 +41,7 @@ export default function AgencyTermsPage() {
       <div className="space-y-8 sm:space-y-10 text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed font-sans">
         {/* Section 1 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">1. Overview &amp; Engagement Scope</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">1. Overview &amp; Engagement Scope</h2>
           <p>
             These Terms of Service govern all software engineering, technical architecture, consulting, and AI systems implementation services provided by <strong>{agencyBrand.legalName}</strong> (&quot;GM Labs&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) to our business clients (&quot;Client&quot;, &quot;you&quot;).
           </p>
@@ -52,7 +52,7 @@ export default function AgencyTermsPage() {
 
         {/* Section 2 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">2. Intellectual Property (IP) Ownership</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">2. Intellectual Property (IP) Ownership</h2>
           <p>
             We operate on a <strong>100% Client Ownership</strong> standard:
           </p>
@@ -68,7 +68,7 @@ export default function AgencyTermsPage() {
 
         {/* Section 3 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">3. Invoicing, Payments &amp; Milestones</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">3. Invoicing, Payments &amp; Milestones</h2>
           <p>
             Engagements are billed in United States Dollars (USD) or equivalent agreed currencies via secure electronic payment gateways (including Stripe, direct wire transfer, or escrow):
           </p>
@@ -87,7 +87,7 @@ export default function AgencyTermsPage() {
 
         {/* Section 4 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">4. 30-Day Bug Warranty &amp; SLA</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">4. 30-Day Bug Warranty &amp; SLA</h2>
           <p>
             We stand behind our production quality:
           </p>
@@ -106,7 +106,7 @@ export default function AgencyTermsPage() {
 
         {/* Section 5 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">5. Confidentiality &amp; Mutual NDA</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">5. Confidentiality &amp; Mutual NDA</h2>
           <p>
             Both parties agree to hold all proprietary trade secrets, user data, source code, and commercial strategies disclosed during the engagement in strict confidence. We routinely execute bilateral Non-Disclosure Agreements (NDAs) prior to codebase access or architecture discovery.
           </p>
@@ -114,7 +114,7 @@ export default function AgencyTermsPage() {
 
         {/* Section 6 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">6. Cancellation, Termination &amp; Refunds</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">6. Cancellation, Termination &amp; Refunds</h2>
           <p>
             Either party may terminate an ongoing engagement with fourteen (14) days written notice:
           </p>
@@ -133,7 +133,7 @@ export default function AgencyTermsPage() {
 
         {/* Section 7 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">7. Digital Delivery &amp; Fulfillment Policy</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">7. Digital Delivery &amp; Fulfillment Policy</h2>
           <p>
             GM Labs delivers digital software engineering services exclusively through electronic means:
           </p>
@@ -146,16 +146,16 @@ export default function AgencyTermsPage() {
 
         {/* Section 8 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">8. Contact, Operating Hubs &amp; Legal Notices</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">8. Contact, Operating Hubs &amp; Legal Notices</h2>
           <p>
             For commercial inquiries, invoicing disputes, payment verification, or legal notices, please reach out to our team:
           </p>
           <div className="rounded-md border border-[var(--color-border)] bg-white/[0.02] p-4 font-mono text-xs text-[var(--color-text-muted)] space-y-1.5">
-            <p><strong className="text-white">Operating Entity:</strong> {agencyBrand.legalName}</p>
-            <p><strong className="text-white">Operational Hubs:</strong> Karachi, Pakistan &amp; Kuala Lumpur, Malaysia (Remote-First Digital Practice)</p>
-            <p><strong className="text-white">Support SLA:</strong> Inquiries acknowledged within 24 business hours</p>
-            <p><strong className="text-white">Direct Email:</strong> {agencyBrand.email}</p>
-            <p><strong className="text-white">Website:</strong> https://agency.ghulam-mustafa.com</p>
+            <p><strong className="text-[var(--color-text-main)]">Operating Entity:</strong> {agencyBrand.legalName}</p>
+            <p><strong className="text-[var(--color-text-main)]">Operational Hubs:</strong> Karachi, Pakistan &amp; Kuala Lumpur, Malaysia (Remote-First Digital Practice)</p>
+            <p><strong className="text-[var(--color-text-main)]">Support SLA:</strong> Inquiries acknowledged within 24 business hours</p>
+            <p><strong className="text-[var(--color-text-main)]">Direct Email:</strong> {agencyBrand.email}</p>
+            <p><strong className="text-[var(--color-text-main)]">Website:</strong> https://agency.ghulam-mustafa.com</p>
           </div>
         </section>
       </div>

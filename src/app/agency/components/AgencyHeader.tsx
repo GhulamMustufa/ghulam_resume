@@ -33,7 +33,7 @@ export function AgencyHeader() {
   }, [mobileMenuOpen])
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[var(--color-border)] bg-[var(--color-page-bg)] backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-[var(--color-header-border)] bg-[var(--color-header-bg)] shadow-[0_8px_24px_rgba(16,20,24,0.10)] backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link 
@@ -70,7 +70,7 @@ export function AgencyHeader() {
         <div className="flex items-center gap-2.5">
           <Link
             href="/agency#contact"
-            className="hidden sm:inline-flex items-center gap-1.5 rounded-md bg-[var(--color-cta-bg)] px-3.5 py-1.5 text-xs font-semibold text-[var(--color-cta-text)] shadow-sm hover:bg-[var(--color-cta-bg)] transition-all hover:scale-[1.02]"
+            className="hidden sm:inline-flex items-center gap-1.5 rounded-md bg-[var(--color-cta-bg)] px-4 min-h-[44px] text-sm font-semibold text-[var(--color-cta-text)] shadow-sm hover:bg-[var(--color-cta-bg)] transition-all hover:scale-[1.02]"
           >
             Start a Project
             <ArrowUpRight size={14} />
@@ -81,7 +81,7 @@ export function AgencyHeader() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="inline-flex md:hidden items-center justify-center h-9 w-9 rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-hover)] transition-colors focus:outline-none"
+            className="inline-flex md:hidden items-center justify-center h-11 w-11 rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-hover)] transition-colors focus:outline-none"
             aria-label="Toggle navigation menu"
             aria-expanded={mobileMenuOpen}
           >
@@ -92,7 +92,7 @@ export function AgencyHeader() {
 
       {/* Mobile Drawer Overlay */}
       {mobileMenuOpen && (
-        <div className="fixed inset-x-0 top-[53px] bottom-0 z-50 bg-[var(--color-page-bg)] backdrop-blur-xl border-t border-[var(--color-border)] px-5 py-6 flex flex-col justify-between overflow-y-auto md:hidden">
+        <div className="fixed inset-x-0 top-[68px] bottom-0 z-50 bg-[var(--color-page-bg)] backdrop-blur-xl border-t border-[var(--color-border)] px-5 py-6 flex flex-col justify-between overflow-y-auto md:hidden">
           <nav className="space-y-4">
             <p className="text-xs font-mono uppercase tracking-widest text-[var(--color-text-muted)] font-bold px-2">
               Navigation
@@ -101,49 +101,49 @@ export function AgencyHeader() {
               <Link
                 href="/agency#services"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
+                className="px-3 py-3 min-h-[44px] flex items-center rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
               >
                 Practice Areas
               </Link>
               <Link
                 href="/agency#case-studies"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
+                className="px-3 py-3 min-h-[44px] flex items-center rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
               >
                 Client Work &amp; Case Studies
               </Link>
               <Link
                 href="/agency#accelerators"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
+                className="px-3 py-3 min-h-[44px] flex items-center rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
               >
                 Proprietary AI Accelerators
               </Link>
               <Link
                 href="/agency#engagement"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
+                className="px-3 py-3 min-h-[44px] flex items-center rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
               >
                 Engagement Models &amp; Pricing
               </Link>
               <Link
                 href="/agency#process"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
+                className="px-3 py-3 min-h-[44px] flex items-center rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
               >
                 Delivery Process
               </Link>
               <Link
                 href="/agency#founder"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
+                className="px-3 py-3 min-h-[44px] flex items-center rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
               >
                 Founder (Ghulam Mustafa)
               </Link>
               <Link
                 href="/agency#faq"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
+                className="px-3 py-3 min-h-[44px] flex items-center rounded-md text-sm font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors"
               >
                 Frequently Asked Questions (FAQ)
               </Link>
@@ -156,7 +156,7 @@ export function AgencyHeader() {
               <Link
                 href="/terms"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2 rounded-md text-xs font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors flex items-center justify-between"
+                className="px-3 py-3 min-h-[44px] rounded-md text-xs font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors flex items-center justify-between"
               >
                 <span>Terms of Service</span>
                 <Shield size={13} className="text-[var(--color-accent-text)]" />
@@ -164,7 +164,7 @@ export function AgencyHeader() {
               <Link
                 href="/privacy"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2 rounded-md text-xs font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors flex items-center justify-between"
+                className="px-3 py-3 min-h-[44px] rounded-md text-xs font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors flex items-center justify-between"
               >
                 <span>Privacy Policy</span>
                 <Shield size={13} className="text-[var(--color-accent-text)]" />
@@ -173,7 +173,7 @@ export function AgencyHeader() {
                 href="https://ghulam-mustafa.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-3 py-2 rounded-md text-xs font-medium text-[var(--color-accent-text)] hover:bg-[var(--color-cta-bg)]/10 transition-colors flex items-center justify-between"
+                className="px-3 py-3 min-h-[44px] rounded-md text-xs font-medium text-[var(--color-accent-text)] hover:bg-[var(--color-cta-bg)]/10 transition-colors flex items-center justify-between"
               >
                 <span>Ghulam&apos;s Personal Portfolio</span>
                 <ExternalLink size={13} />
@@ -182,7 +182,7 @@ export function AgencyHeader() {
                 href="https://ghulam-mustafa.com/blog"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-3 py-2 rounded-md text-xs font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors flex items-center justify-between"
+                className="px-3 py-3 min-h-[44px] rounded-md text-xs font-medium text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-[var(--color-text-main)] transition-colors flex items-center justify-between"
               >
                 <span>Engineering Architecture Blog</span>
                 <ExternalLink size={13} />

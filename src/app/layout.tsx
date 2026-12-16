@@ -141,7 +141,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {/* Prevent theme flash before React hydrates */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{const t=localStorage.getItem('portfolio-theme');const valid=['dark-ide','light','dark-midnight','dark-graphite','dark-oled','dark-violet','light-minimal','light-warm','light-mono'];if(valid.includes(t))document.documentElement.setAttribute('data-theme',t);else document.documentElement.setAttribute('data-theme','dark-ide')}catch(e){document.documentElement.setAttribute('data-theme','dark-ide')}`,
+            __html: `try{var t=localStorage.getItem('portfolio-theme')||(document.cookie.match(/portfolio-theme=(light|dark)/)||[])[1];document.documentElement.setAttribute('data-theme',t&&t.indexOf('dark')===0?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}`,
           }}
         />
         <script

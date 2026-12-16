@@ -33,7 +33,7 @@ export function PortfolioShell({
 
   // If viewing GM Labs agency routes or subdomain, render children without portfolio shell, header, or footer
   if (isAgency) {
-    return <>{children}</>
+    return <ThemeProvider>{children}</ThemeProvider>
   }
 
   // Personal portfolio layout

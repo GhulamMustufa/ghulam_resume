@@ -54,7 +54,7 @@ export default function ServicesIndexPage() {
           Or grab the free Safe AI Launch Checklist first.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
-          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-primary">
             Book a 15-min fit call <ArrowRight size={15} />
           </a>
           <a href="https://agency.ghulam-mustafa.com/checklist" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>

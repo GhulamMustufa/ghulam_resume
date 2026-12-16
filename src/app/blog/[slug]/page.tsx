@@ -210,10 +210,10 @@ export default async function BlogArticlePage({ params }: Props) {
       </nav>
 
       {/* Back Link & Meta */}
-      <div className="mb-8 flex items-center justify-between gap-4">
+      <div className="mb-6 flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
         <Link
           href="/blog"
-          className="inline-flex items-center gap-2 text-sm transition-colors hover:text-[var(--color-text-main)]"
+          className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold transition-colors hover:text-[var(--color-text-main)]"
           style={{ color: 'var(--color-text-muted)' }}
         >
           <ArrowLeft size={16} aria-hidden="true" />
@@ -282,7 +282,7 @@ export default async function BlogArticlePage({ params }: Props) {
         <ol className="space-y-1.5">
           {post.sections.map((section, i) => (
             <li key={section.id} className="text-sm">
-              <a href={`#${section.id}`} className="hover:underline" style={{ color: 'var(--color-text-secondary)' }}>
+              <a href={`#${section.id}`} className="flex min-h-[44px] items-center hover:underline" style={{ color: 'var(--color-text-secondary)' }}>
                 <span className="font-mono mr-2" style={{ color: 'var(--color-accent-green-text)' }}>{String(i + 1).padStart(2, '0')}</span>
                 {section.heading}
               </a>
@@ -323,7 +323,7 @@ export default async function BlogArticlePage({ params }: Props) {
         </ul>
 
         <div
-          className="rounded-lg px-3.5 py-2.5 font-mono text-xs"
+          className="rounded-md px-3.5 py-2.5 font-mono text-xs"
           style={{
             background: 'var(--color-surface-1)',
             border: '1px solid var(--color-border-default)',
@@ -509,7 +509,7 @@ export default async function BlogArticlePage({ params }: Props) {
                 className="surface-card p-5 flex flex-col justify-between group"
               >
                 <div>
-                  <p className="text-mono text-[0.65rem] mb-1" style={{ color: 'var(--color-accent-blue-text)' }}>
+                  <p className="text-mono text-xs mb-1" style={{ color: 'var(--color-accent-blue-text)' }}>
                     REFERENCED SYSTEM
                   </p>
                   <h3 className="text-base font-semibold mb-1" style={{ color: 'var(--color-text-main)' }}>
@@ -531,7 +531,7 @@ export default async function BlogArticlePage({ params }: Props) {
                 className="surface-card p-5 flex flex-col justify-between group"
               >
                 <div>
-                  <p className="text-mono text-[0.65rem] mb-1" style={{ color: 'var(--color-accent-green-text)' }}>
+                  <p className="text-mono text-xs mb-1" style={{ color: 'var(--color-accent-green-text)' }}>
                     IMPLEMENTATION SERVICE
                   </p>
                   <h3 className="text-base font-semibold mb-1" style={{ color: 'var(--color-text-main)' }}>
@@ -552,7 +552,7 @@ export default async function BlogArticlePage({ params }: Props) {
               className="surface-card p-5 flex flex-col justify-between group"
             >
               <div>
-                <p className="text-mono text-[0.65rem] mb-1" style={{ color: 'var(--color-accent-green-text)' }}>
+                <p className="text-mono text-xs mb-1" style={{ color: 'var(--color-accent-green-text)' }}>
                   FREE CHECKLIST
                 </p>
                 <h3 className="text-base font-semibold mb-1" style={{ color: 'var(--color-text-main)' }}>
@@ -599,7 +599,7 @@ export default async function BlogArticlePage({ params }: Props) {
           href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
           target="_blank"
           rel="noopener noreferrer"
-          className="accent-button shrink-0 inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold"
+          className="btn-primary shrink-0 w-full sm:w-auto"
         >
           Book 15-min call
           <ArrowUpRight size={14} aria-hidden="true" />
@@ -631,7 +631,7 @@ export default async function BlogArticlePage({ params }: Props) {
                 href={`/blog/${other.slug}`}
                 className="surface-card p-4 block"
               >
-                <span className="text-mono text-[0.62rem]" style={{ color: 'var(--color-accent-blue-text)' }}>
+                <span className="text-mono text-xs" style={{ color: 'var(--color-accent-blue-text)' }}>
                   {other.pillar.toUpperCase()}
                 </span>
                 <h3 className="mt-1 text-sm font-semibold" style={{ color: 'var(--color-text-main)' }}>

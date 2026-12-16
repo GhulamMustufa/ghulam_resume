@@ -111,7 +111,7 @@ export default async function ServiceHubPage({ params }: Props) {
           {service.intro ?? service.description}
         </p>
         <div className="flex flex-wrap gap-3 mb-8">
-          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-primary">
             Book a 15-min fit call <ArrowRight size={15} />
           </a>
           <a href="mailto:hello@ghulam-mustafa.com" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
@@ -246,7 +246,7 @@ export default async function ServiceHubPage({ params }: Props) {
         <h2 className="text-2xl font-bold mb-3" style={{ color: 'var(--color-text-main)' }}>Start small: Safe AI Pilot — 7 days, fixed scope, USD 750–1,500</h2>
         <p className="mb-6" style={{ color: 'var(--color-text-secondary)' }}>One workflow, guardrails and evals included, price agreed before we start.</p>
         <div className="flex flex-wrap justify-center gap-3">
-          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-primary">
             Book a 15-min fit call <ArrowRight size={15} />
           </a>
           <a href="mailto:hello@ghulam-mustafa.com" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>

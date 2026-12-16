@@ -72,7 +72,7 @@ export function ContactSection() {
                   target={action.href.startsWith('http') ? '_blank' : undefined}
                   rel={action.href.startsWith('http') ? 'noreferrer' : undefined}
                   onClick={() => track('Click Contact Action', { action: action.label })}
-                  className="cta-btn inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold"
+                  className="cta-btn inline-flex items-center gap-2 min-h-[48px] px-5 py-2.5 text-sm font-semibold"
                 >
                   <action.icon size={15} />
                   {action.label}
@@ -81,7 +81,7 @@ export function ContactSection() {
               <button
                 type="button"
                 onClick={handleCopyEmail}
-                className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold transition"
+                className="inline-flex items-center gap-2 min-h-[48px] px-5 py-2.5 text-sm font-semibold transition"
                 style={{
                   background: 'transparent',
                   border: '1px solid rgba(255,255,255,0.2)',

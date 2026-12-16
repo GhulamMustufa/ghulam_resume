@@ -19,18 +19,18 @@ export default function AgencyPrivacyPage() {
       {/* Back button */}
       <Link
         href="/"
-        className="inline-flex items-center gap-2 text-xs font-mono text-[var(--color-text-muted)] hover:text-white transition-colors mb-6"
+        className="inline-flex items-center gap-2 text-xs font-mono text-[var(--color-text-muted)] hover:text-[var(--color-accent-text)] transition-colors mb-6"
       >
         <ArrowLeft size={14} />
         Back to GM Labs
       </Link>
 
       <div className="border-b border-[var(--color-border)] pb-6 mb-8 sm:mb-10">
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)] mb-3">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)] mb-3">
           <Lock size={13} />
           DATA PROTECTION &amp; PRIVACY
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[var(--color-text-main)] tracking-tight">
           Privacy Policy
         </h1>
         <p className="mt-2 text-xs sm:text-sm text-[var(--color-text-muted)]">
@@ -41,7 +41,7 @@ export default function AgencyPrivacyPage() {
       <div className="space-y-8 sm:space-y-10 text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed font-sans">
         {/* Section 1 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">1. Introduction &amp; Scope</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">1. Introduction &amp; Scope</h2>
           <p>
             At <strong>{agencyBrand.legalName}</strong> (&quot;GM Labs&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), we respect the privacy of our website visitors, clients, and prospective engineering partners. This Privacy Policy details how we collect, handle, store, and safeguard personal and business information gathered through our agency portal (<code>agency.ghulam-mustafa.com</code>) and during our technical consulting engagements.
           </p>
@@ -52,7 +52,7 @@ export default function AgencyPrivacyPage() {
 
         {/* Section 2 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">2. Information We Collect</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">2. Information We Collect</h2>
           <p>
             We strictly limit data collection to what is necessary to evaluate, scope, execute, and deliver client software projects:
           </p>
@@ -71,9 +71,9 @@ export default function AgencyPrivacyPage() {
 
         {/* Section 3 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">3. Protection of Client Code &amp; AI Training Policy</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">3. Protection of Client Code &amp; AI Training Policy</h2>
           <div className="p-4 rounded-md border border-[var(--color-accent-border)] bg-[var(--color-cta-bg)]/[0.04]">
-            <p className="font-semibold text-white mb-1">
+            <p className="font-semibold text-[var(--color-text-main)] mb-1">
               No Public AI Training Policy:
             </p>
             <p className="text-xs text-[var(--color-text-muted)]">
@@ -84,7 +84,7 @@ export default function AgencyPrivacyPage() {
 
         {/* Section 4 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">4. How We Use Your Information</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">4. How We Use Your Information</h2>
           <p>We process collected data exclusively for the following legitimate business purposes:</p>
           <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>To review project inquiries and prepare technical architecture proposals or Statements of Work (SOW).</li>
@@ -96,7 +96,7 @@ export default function AgencyPrivacyPage() {
 
         {/* Section 5 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">5. Third-Party Service Providers</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">5. Third-Party Service Providers</h2>
           <p>
             We do not sell, rent, or trade your personal or business data. We may share necessary information with trusted enterprise service providers under strict confidentiality agreements:
           </p>
@@ -109,7 +109,7 @@ export default function AgencyPrivacyPage() {
 
         {/* Section 6 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">6. Data Security &amp; Retention</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">6. Data Security &amp; Retention</h2>
           <p>
             We implement stringent technical and organizational security controls, including TLS 1.3 encryption for web transit, two-factor authentication (2FA) across all administrative tools, and automated security scans.
           </p>
@@ -120,7 +120,7 @@ export default function AgencyPrivacyPage() {
 
         {/* Section 7 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">7. Your Rights (GDPR &amp; CCPA)</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">7. Your Rights (GDPR &amp; CCPA)</h2>
           <p>
             Depending on your jurisdiction, you possess the following rights regarding your personal information:
           </p>
@@ -137,17 +137,17 @@ export default function AgencyPrivacyPage() {
 
         {/* Section 8 */}
         <section className="space-y-3">
-          <h2 className="text-lg font-bold text-white tracking-tight">8. Contact &amp; Privacy Officer</h2>
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">8. Contact &amp; Privacy Officer</h2>
           <p>
             If you have questions or concerns regarding this Privacy Policy or our security practices, please reach out to:
           </p>
           <div className="rounded-md border border-[var(--color-border)] bg-white/[0.02] p-4 font-mono text-xs text-[var(--color-text-muted)] space-y-1.5">
-            <p><strong className="text-white">Operating Entity:</strong> {agencyBrand.legalName}</p>
-            <p><strong className="text-white">Operational Hubs:</strong> Karachi, Pakistan &amp; Kuala Lumpur, Malaysia (Remote-First Digital Practice)</p>
-            <p><strong className="text-white">Data Protection Officer:</strong> Ghulam Mustafa</p>
-            <p><strong className="text-white">Support SLA:</strong> Response within 24 business hours</p>
-            <p><strong className="text-white">Email:</strong> {agencyBrand.email}</p>
-            <p><strong className="text-white">Website:</strong> https://agency.ghulam-mustafa.com</p>
+            <p><strong className="text-[var(--color-text-main)]">Operating Entity:</strong> {agencyBrand.legalName}</p>
+            <p><strong className="text-[var(--color-text-main)]">Operational Hubs:</strong> Karachi, Pakistan &amp; Kuala Lumpur, Malaysia (Remote-First Digital Practice)</p>
+            <p><strong className="text-[var(--color-text-main)]">Data Protection Officer:</strong> Ghulam Mustafa</p>
+            <p><strong className="text-[var(--color-text-main)]">Support SLA:</strong> Response within 24 business hours</p>
+            <p><strong className="text-[var(--color-text-main)]">Email:</strong> {agencyBrand.email}</p>
+            <p><strong className="text-[var(--color-text-main)]">Website:</strong> https://agency.ghulam-mustafa.com</p>
           </div>
         </section>
       </div>
