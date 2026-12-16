@@ -529,12 +529,21 @@ export default function AgencyHomePage() {
               </div>
 
               <a
-                href={model.title === 'Safe AI Pilot' ? 'https://cal.com/ghulam-mustafa-ecxxcu/15min' : '#contact'}
+                href={model.title === 'Safe AI Pilot' ? 'https://cal.com/ghulam-mustafa-ecxxcu/15min' : `mailto:${agencyBrand.email}?subject=${encodeURIComponent(`Inquiry: ${model.title} via GM Labs`)}`}
                 {...(model.title === 'Safe AI Pilot' ? { target: '_blank', rel: 'noreferrer' } : {})}
-                className="flex h-11 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] px-3 text-xs font-semibold text-[var(--color-text-main)] hover:bg-[var(--color-cta-bg)] hover:border-[var(--color-accent-border)] transition-colors"
+                aria-label={model.title === 'Safe AI Pilot' ? 'Book a 15-min fit call for the Safe AI Pilot' : `Inquire for ${model.title}`}
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] px-4 text-sm font-semibold text-[var(--color-text-main)] hover:bg-[var(--color-cta-bg)] hover:border-[var(--color-accent-border)] transition-colors"
               >
-                {model.title === 'Safe AI Pilot' ? 'Book a 15-min fit call' : `Inquire for ${model.title}`}
-                <ArrowRight size={13} />
+                {model.title === 'Safe AI Pilot'
+                  ? 'Book 15-min call'
+                  : model.title === 'MVP Acceleration Sprint'
+                    ? 'Inquire — MVP Sprint'
+                    : model.title === 'Lead Engineer Retainer'
+                      ? 'Inquire — Retainer'
+                      : model.title === 'Architecture & AI Advisory'
+                        ? 'Inquire — Advisory'
+                        : 'Inquire'}
+                <ArrowRight size={14} className="shrink-0" />
               </a>
             </div>
           ))}

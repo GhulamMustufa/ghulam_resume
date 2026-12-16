@@ -33,7 +33,7 @@ export function AgencyHeader() {
   }, [mobileMenuOpen])
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[var(--color-border)] bg-[var(--color-page-bg)] backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-[var(--color-header-border)] bg-[var(--color-header-bg)] shadow-[0_8px_24px_rgba(16,20,24,0.10)] backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link 
