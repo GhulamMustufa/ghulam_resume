@@ -249,14 +249,14 @@ export default async function ProjectPage({ params }: Props) {
           <p className="mb-6" style={{ color: 'var(--color-text-secondary)', lineHeight: 1.7 }}>
             {relatedHub.description}
           </p>
-          <div className="flex flex-wrap gap-3">
-            <Link href={`/services/${relatedHub.slug}`} className="btn-primary">
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <Link href={`/services/${relatedHub.slug}`} className="btn-primary btn-wrap w-full sm:w-auto">
               {relatedHub.title.split(' — ')[0]}
             </Link>
-            <a href="https://agency.ghulam-mustafa.com/checklist" className="btn-secondary">
+            <a href="https://agency.ghulam-mustafa.com/checklist" className="btn-secondary w-full sm:w-auto">
               Free Safe AI Checklist
             </a>
-            <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-secondary">
+            <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-secondary w-full sm:w-auto">
               Book a 15-min fit call
             </a>
           </div>
