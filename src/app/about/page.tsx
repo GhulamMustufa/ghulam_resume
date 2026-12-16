@@ -5,7 +5,7 @@ import { ExperienceSection } from '@/sections/ExperienceSection'
 import { EducationSection } from '@/sections/EducationSection'
 
 export const metadata: Metadata = {
-  title: 'About Ghulam Mustafa | Senior Software Engineer & AI Architect',
+  title: 'About — Senior Software Engineer & AI Architect',
   description:
     'Background, engineering philosophy, and enterprise track record of Ghulam Mustafa. Over 5 years scaling React Native mobile apps and autonomous AI SaaS platforms.',
   alternates: {

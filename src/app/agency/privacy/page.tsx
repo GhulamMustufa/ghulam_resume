@@ -74,10 +74,10 @@ export default function AgencyPrivacyPage() {
           <h2 className="text-lg font-bold text-white tracking-tight">3. Protection of Client Code &amp; AI Training Policy</h2>
           <div className="p-4 rounded-xl border border-blue-500/20 bg-blue-500/[0.04]">
             <p className="font-semibold text-white mb-1">
-              Zero Public AI Training Guarantee:
+              No Public AI Training Policy:
             </p>
             <p className="text-xs text-slate-300">
-              We strictly guarantee that your proprietary source code, internal schemas, API payloads, and project documentation are <strong>never used to train public machine learning models</strong>. Any LLM tooling utilized during development employs enterprise zero-data-retention APIs.
+              Your proprietary source code, internal schemas, API payloads, and project documentation are <strong>never used to train public machine learning models</strong>. Zero-retention API options and private deployment are available where required, and the data-handling setup is agreed with you before work starts.
             </p>
           </div>
         </section>
@@ -90,7 +90,7 @@ export default function AgencyPrivacyPage() {
             <li>To review project inquiries and prepare technical architecture proposals or Statements of Work (SOW).</li>
             <li>To execute engineering deliverables, run tests, and deploy software services under active contracts.</li>
             <li>To generate milestone invoices, verify payments via commercial processors (e.g., Stripe, direct wire), and maintain required accounting records.</li>
-            <li>To provide technical warranty support and SLA incident response during the post-launch period.</li>
+            <li>To provide technical warranty support and warranty incident response during the post-launch period.</li>
           </ul>
         </section>
 

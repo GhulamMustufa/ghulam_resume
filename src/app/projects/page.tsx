@@ -4,7 +4,7 @@ import { ProjectsVaultClient, type SerializedProject } from '@/components/projec
 import type { Project } from '@/types/portfolio'
 
 export const metadata: Metadata = {
-  title: 'Engineering Case Studies & AI R&D Systems | Ghulam Mustafa',
+  title: 'Engineering Case Studies & AI R&D Systems',
   description:
     'Complete archive of production case studies, offline-first mobile apps, distributed SaaS backends, and deterministic autonomous AI systems engineered by Ghulam Mustafa.',
   alternates: {

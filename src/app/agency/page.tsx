@@ -191,10 +191,10 @@ export default function AgencyHomePage() {
         <div className="mt-8 pt-6 border-t border-white/[0.06]">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3.5">
             <p className="text-[0.68rem] font-mono font-semibold uppercase tracking-widest text-blue-400">
-              CORE ENTERPRISE ARCHITECTURE &amp; PRODUCTION STACK
+              CORE PRODUCTION STACK · EXTENDED STACK ALSO AVAILABLE
             </p>
             <p className="text-[0.68rem] font-mono text-slate-500">
-              Zero Junior Hand-offs · Senior Systems Engineering
+              Founder-Led · Highlighted = Production Track Record
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
@@ -474,7 +474,7 @@ export default function AgencyHomePage() {
                   <p className="text-xs font-bold text-white group-hover:text-blue-400 flex items-center justify-between">
                     OmniBid 🧠 <ExternalLink size={12} />
                   </p>
-                  <p className="text-[0.68rem] text-slate-400 mt-0.5">96.4% Benchmark Accuracy</p>
+                  <p className="text-[0.68rem] text-slate-400 mt-0.5">96.4% (28 Cases) · 80% (125-Case Eval)</p>
                 </a>
 
                 <a
@@ -486,7 +486,7 @@ export default function AgencyHomePage() {
                   <p className="text-xs font-bold text-white group-hover:text-blue-400 flex items-center justify-between">
                     Borderless AI 🌍 <ExternalLink size={12} />
                   </p>
-                  <p className="text-[0.68rem] text-slate-400 mt-0.5">1,454+ Pathways in 70+ Countries</p>
+                  <p className="text-[0.68rem] text-slate-400 mt-0.5">1,454 Pathways Modeled · Live: 14 Regions</p>
                 </a>
               </div>
             </div>

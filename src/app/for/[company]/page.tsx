@@ -19,7 +19,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const resolvedParams = await params;
   return {
-    title: `Proposal for ${resolvedParams.company} | Ghulam Mustafa`,
+    title: `Proposal for ${resolvedParams.company}`,
     robots: {
       index: false,
       follow: false,

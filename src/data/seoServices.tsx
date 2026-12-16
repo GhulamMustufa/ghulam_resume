@@ -86,7 +86,7 @@ export const seoServices: Service[] = [
     icon: Smartphone,
     showOnHomepage: false,
     metricDrivenHeader: 'One senior engineer to lead both your iOS and Android platforms.',
-    capabilities: ['iOS (Swift/Objective-C) Integration', 'Android (Kotlin/Java) Integration', 'App Store Connect', 'Google Play Console'],
+    capabilities: ['iOS (Swift/Objective-C) Native-Module Integration', 'Android (Kotlin/Java) Native-Module Integration', 'App Store Connect', 'Google Play Console'],
     caseStudySlugs: ['lumida-wealth', 'udhaar-book'],
     faqs: [
       { question: 'Do you know native iOS and Android development?', answer: 'Yes, while I build primarily in React Native, I have the native expertise required to write custom bridges and debug Xcode/Android Studio build issues.' },
@@ -524,7 +524,7 @@ export const seoServices: Service[] = [
   {
     slug: 'langchain-node-js-developer',
     title: 'LangChain Node.js Developer',
-    description: 'Hire a LangChain expert to orchestrate complex AI workflows, memory management, and prompt chaining in JavaScript/TypeScript.',
+    description: 'LangChain.js development services for complex AI workflows, memory management, and prompt chaining in JavaScript/TypeScript — chosen per project, with deterministic gates first.',
     tags: ['LangChain', 'Node.js', 'TypeScript', 'AI Workflows'],
     icon: Layers,
     showOnHomepage: false,
@@ -533,7 +533,7 @@ export const seoServices: Service[] = [
     caseStudySlugs: ['devfix'],
     faqs: [
       { question: 'Why use LangChain instead of direct API calls?', answer: 'LangChain provides a unified interface for swapping models (e.g., moving from OpenAI to Anthropic) and includes built-in tools for document chunking, memory, and multi-step agent reasoning.' },
-      { question: 'Do you use LangChain or Vercel AI SDK?', answer: 'I use both. Vercel AI SDK is best for frontend streaming, while LangChain.js is excellent for complex backend reasoning pipelines.' }
+      { question: 'Do you use LangChain or Vercel AI SDK?', answer: 'LangChain.js or Vercel AI SDK — chosen per project. Vercel AI SDK fits frontend streaming; LangChain.js fits complex backend reasoning pipelines. By default I use direct APIs with deterministic gates.' }
     ]
   },
   {
@@ -607,7 +607,7 @@ export const seoServices: Service[] = [
     capabilities: ['Unstructured Data Extraction', 'Automated Email Parsing', 'PDF OCR & LLM Analysis', 'Webhook Web-scraping'],
     caseStudySlugs: ['devfix'],
     faqs: [
-      { question: 'Can AI extract data from messy PDFs?', answer: 'Yes. By passing PDFs through OCR and then into a Vision LLM (like GPT-4o), we can perfectly extract specific fields (like invoice totals) into clean JSON databases.' },
+      { question: 'Can AI extract data from messy PDFs?', answer: 'Yes. OCR plus a Vision LLM (like GPT-4o) can extract specific fields (like invoice totals) into clean JSON, with confidence checks and human review for low-confidence fields.' },
       { question: 'Do you integrate with tools like n8n or Make?', answer: 'Yes, I frequently use n8n to orchestrate complex API automations, dropping custom Node.js and AI scripts directly into the visual workflow.' }
     ]
   },

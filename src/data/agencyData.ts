@@ -38,13 +38,13 @@ export const agencyBrand = {
   hubs: 'Karachi, Pakistan & Kuala Lumpur, Malaysia (Remote-First Digital Practice)',
   tagline: 'Engineering High-Performance Software & Autonomous AI Systems',
   subheadline:
-    'We partner with venture-backed startups and growth-stage enterprises to architect production web platforms, mission-critical mobile apps, and deterministic AI systems.',
+    'Built for startups and growth-stage teams: production web platforms, mission-critical mobile apps, and deterministic AI systems.',
 }
 
 export const agencyStats = [
   { value: '100K+', label: 'Active Users on Deployed Platforms' },
   { value: '50%', label: 'API Latency Reduction on Core Services' },
-  { value: '99.9%', label: 'Production Uptime SLA Maintained' },
+  { value: '99.9%', label: 'Uptime Observed on Unilever Roll' },
   { value: '0', label: 'Rollbacks Across 6+ Consecutive Sprints' },
 ]
 
@@ -54,14 +54,14 @@ export const agencyServices: AgencyService[] = [
     eyebrow: 'Autonomous AI',
     title: 'Autonomous AI & Agentic Systems',
     description:
-      'We build closed-loop, deterministic agentic workflows that execute real tools, verify their own outputs, and eliminate hallucinations in production.',
+      'We build closed-loop, deterministic agentic workflows that execute real tools, verify their own outputs, and block hallucinations with deterministic gates and claim verification.',
     deliverables: [
-      'Multi-agent orchestration with LangGraph & Model Context Protocol (MCP)',
+      'Agent workflows with MCP and LangGraph-style orchestration, deterministic gates first',
       'Deterministic pre-LLM security gates & prompt-injection defense',
       'Production RAG pipelines with pgvector & semantic retrieval',
       'Real-time streaming UI with sub-second latency feedback',
     ],
-    technologies: ['LangGraph', 'MCP', 'OpenAI', 'Gemini', 'Claude', 'pgvector', 'Next.js'],
+    technologies: ['OpenAI', 'Gemini', 'pgvector', 'Next.js', 'MCP', 'LangGraph', 'Claude'],
   },
   {
     id: 'mobile-engineering',
@@ -72,7 +72,7 @@ export const agencyServices: AgencyService[] = [
     deliverables: [
       'Offline-first synchronization with WatermelonDB & Firebase',
       'Hermes engine tuning, bundle splitting, and memory optimization',
-      'Custom native bridge modules for iOS (Swift) & Android (Kotlin)',
+      'Native-module integration for iOS (Swift) & Android (Kotlin) when React Native needs platform APIs',
       'Automated App Store & Google Play CI/CD deployment pipelines',
     ],
     technologies: ['React Native', 'Expo', 'WatermelonDB', 'Firebase', 'Hermes', 'Fastlane'],
@@ -99,7 +99,7 @@ export const agencyServices: AgencyService[] = [
       'Specialized engineering engagements to unblock stalled development, eliminate production bottlenecks, and establish zero-rollback release cadences.',
     deliverables: [
       'Comprehensive codebase & architectural security review',
-      'Frontend & backend latency profiling with Flipper, Sentry & Datadog',
+      'Frontend & backend latency profiling and observability with Flipper, Sentry, Crashlytics and Datadog-compatible monitoring',
       'Database query optimization and index restructuring',
       'CI/CD workflow automation and automated QA testing suites',
     ],
@@ -113,7 +113,7 @@ export const agencyCaseStudies: AgencyCaseStudy[] = [
     title: 'AI-Powered Wealth Management Platform',
     client: 'US WealthTech Platform · Led by Founder',
     category: 'Fintech · AI Intelligence · Mobile & Web',
-    metric: '99.9% SLA · Zero Rollbacks',
+    metric: 'Zero Rollbacks · 6+ Sprints',
     context:
       'High-net-worth investors required ultra-reliable portfolio visibility, real-time sync, and rapid AI-assisted market analysis.',
     outcome:
@@ -220,7 +220,7 @@ export const agencyProcess = [
   },
   {
     step: '03',
-    title: 'Production Handover & SLA',
+    title: 'Production Handover & Warranty',
     description:
       'We deploy to your cloud infrastructure, transfer 100% intellectual property rights, provide complete documentation, and support you with a 30-day warranty.',
   },
@@ -233,17 +233,17 @@ export interface AgencyTechItem {
 }
 
 export const agencyTechStack: AgencyTechItem[] = [
-  { name: 'LangGraph', category: 'Agentic AI', highlight: true },
-  { name: 'Model Context Protocol (MCP)', category: 'Agentic AI', highlight: true },
+  { name: 'LangGraph', category: 'Extended Stack · Agentic AI' },
+  { name: 'Model Context Protocol (MCP)', category: 'Extended Stack · Agentic AI' },
   { name: 'React Native', category: 'Mobile', highlight: true },
   { name: 'Next.js 15', category: 'Full-Stack', highlight: true },
   { name: 'TypeScript', category: 'Language' },
-  { name: 'Python & FastAPI', category: 'AI & Backend', highlight: true },
+  { name: 'Python & FastAPI', category: 'Extended Stack · AI & Backend' },
   { name: 'PostgreSQL & pgvector', category: 'Database', highlight: true },
   { name: 'Supabase', category: 'Backend' },
-  { name: 'Docker & Kubernetes', category: 'DevOps' },
+  { name: 'Docker, CI/CD & Kubernetes-Ready Deployment', category: 'Extended Stack · DevOps' },
   { name: 'AWS & Cloudflare', category: 'Cloud Infra' },
-  { name: 'Redis', category: 'Caching & Queues' },
+  { name: 'Redis / BullMQ', category: 'Extended Stack · Caching & Queues' },
   { name: 'Stripe API', category: 'Payments' },
 ]
 
@@ -276,12 +276,12 @@ export const agencyAccelerators: AgencyAccelerator[] = [
     id: 'sandboxed-verification-gates',
     eyebrow: 'AGENTIC RELIABILITY LAB',
     title: 'Sandboxed Verification & Anti-Hallucination Loops',
-    proofMetric: '96.4% Golden Accuracy · 80% Sandbox Recovery',
+    proofMetric: '96.4% on 28 Cases · 80% on 125-Case Eval · 80% Sandbox Recovery',
     description:
       'Production-hardened agent guardrails featuring pre-LLM scam/injection gates, frozen claim verification, and isolated Docker execution loops that prove fixes before deployment.',
     capabilities: [
-      'Deterministic pre-LLM gates eliminating prompt injection attacks',
-      'Frozen-state claim verifiers stripping LLM hallucinations',
+      'Deterministic pre-LLM gates blocking prompt injection attacks',
+      'Frozen-state claim verifiers blocking unsupported LLM claims',
       'Ephemeral Docker sandboxing & Model Context Protocol (MCP) tools',
     ],
     referenceUrl: 'https://ghulam-mustafa.com/projects/omnibid',
@@ -289,10 +289,10 @@ export const agencyAccelerators: AgencyAccelerator[] = [
   {
     id: 'multimodal-ops-rag',
     eyebrow: 'ENTERPRISE OPS & RAG',
-    title: 'Multimodal Ops & Compliance-Grounded RAG',
-    proofMetric: '1,454 Pathways · 28/28 Verified Tests',
+    title: 'Multimodal Ops & Compliance-Aware RAG (POC)',
+    proofMetric: '1,454 Pathways Modeled · Live Checker: 14 Regions · 28/28 Tests',
     description:
-      'Reusable blueprint combining pgvector semantic retrieval, deterministic compliance scoring (PDPA, MAS TRM, BNM RMIT), and multimodal Vision pipelines for rapid enterprise rollouts.',
+      'Reusable blueprint combining pgvector semantic retrieval, deterministic compliance-aware scoring (PDPA, MAS TRM, BNM RMIT), and multimodal Vision pipelines for rapid enterprise rollouts.',
     capabilities: [
       'Neon pgvector hybrid RAG anchored in official policy documents',
       'Multimodal vision triage with Haversine spatial deduplication',
@@ -313,13 +313,13 @@ export const agencyFaqs: AgencyFAQ[] = [
     category: 'Services',
     question: 'What engineering services does GM Labs specialize in?',
     answer:
-      'GM Labs specializes in 4 core practice areas: (1) Autonomous AI & Agentic Systems using LangGraph and Model Context Protocol (MCP), (2) Cross-platform mobile engineering with React Native and Expo, (3) High-scale Full-Stack SaaS platforms with Next.js 15, FastAPI, and PostgreSQL, and (4) Technical architecture and latency optimization audits.',
+      'GM Labs specializes in 4 core practice areas: (1) Deterministic AI & agentic systems with guardrails, evals and human approval (extended stack includes LangGraph and MCP), (2) Cross-platform mobile engineering with React Native and Expo, (3) Full-Stack SaaS platforms with Next.js 15, Node.js/NestJS and PostgreSQL (Python/FastAPI available in the extended stack), and (4) Technical architecture and latency optimization audits.',
   },
   {
     category: 'Delivery & Process',
     question: 'How is GM Labs different from traditional dev agencies or outsource shops?',
     answer:
-      'We operate as a founder-led, high-conviction engineering studio. Ghulam Mustafa personally architects, reviews, and implements your core systems alongside vetted senior engineers. You never get passed to junior developers, offshore ticket-pushers, or non-technical account managers.',
+      'GM Labs is founder-led. You work directly with Ghulam Mustafa, who personally architects, reviews, and implements your core systems; specialist help is brought in only when scope needs it, with your approval. You never get passed to junior developers or non-technical account managers.',
   },
   {
     category: 'Legal & IP',
@@ -337,7 +337,7 @@ export const agencyFaqs: AgencyFAQ[] = [
     category: 'AI & Security',
     question: 'How does GM Labs ensure client code and data are not used for public AI training?',
     answer:
-      'We uphold a strict Zero Public AI Model Training Guarantee. All agentic pipelines, RAG systems, and LLM implementations leverage enterprise zero-data-retention APIs or self-hosted private VPC instances. Your proprietary codebase and business data are never exposed to public training datasets.',
+      'Your code and data are never used to train public models. Zero-retention API options and private deployment are available where required, and we agree the data-handling setup with you before work starts.',
   },
   {
     category: 'Delivery & Process',

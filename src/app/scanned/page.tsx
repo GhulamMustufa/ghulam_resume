@@ -61,15 +61,15 @@ END:VCARD`
       desc: 'Evaluates client opportunities, filters scams via deterministic gates, and writes grounded proposals.',
       liveUrl: 'https://omnibid.ghulam-mustafa.com',
       githubUrl: 'https://github.com/GhulamMustufa/ai-freelance-pipeline',
-      badge: '96.4% Benchmark Accuracy',
+      badge: '96.4% (28 Cases) · 80% (125-Case Eval)',
     },
     {
       title: 'Borderless AI 🌍',
       category: 'Global Immigration Advisory',
-      desc: 'Evaluates profiles across 1,454+ visa routes in 70+ countries using deterministic rules & AI reasoning.',
+      desc: '1,454 visa pathways modeled across 70+ countries; live checker covers 14 regions, using deterministic rules & AI reasoning.',
       liveUrl: 'https://borderless.ghulam-mustafa.com',
       githubUrl: 'https://github.com/GhulamMustufa/ai-visa-advisor',
-      badge: '70+ Countries Covered',
+      badge: '14 Live Regions · 70+ Countries Modeled',
     },
   ]
 

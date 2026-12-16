@@ -18,7 +18,9 @@ export async function GET() {
     '- Role: Senior Software Engineer & Principal Systems Architect (Founder at GM Labs)',
     '- Email: hello@ghulam-mustafa.com',
     '- Operating Hubs: Kuala Lumpur, Malaysia & Karachi, Pakistan (Remote Worldwide)',
-    '- Production Scale: 100K+ active users (Udhaar Book), 0 rollbacks across 6+ consecutive sprints (Lumida Wealth), 50% API latency reduction & 3x traffic scaling (Dastgyr), 99.9% uptime SLA (Unilever Roll)',
+    '- Production Scale: 100K+ active users (Udhaar Book), 0 rollbacks across 6+ consecutive sprints (Lumida Wealth), 50% API latency reduction & 3x traffic scaling (Dastgyr), 99.9% uptime observed (Unilever Roll)',
+    '- Core Stack (production track record): React, Next.js, TypeScript, React Native/Expo, Node.js/NestJS, PostgreSQL, Firebase, OpenAI/Gemini integration, pgvector RAG, Docker, Prisma, Sentry/Crashlytics, Stripe, Hermes/offline-first',
+    '- Extended Stack (also build with): LangGraph, LangChain.js, Python/FastAPI, Kubernetes-ready deployment, Swift/Kotlin native-module integration, Datadog-compatible observability, Redis/BullMQ, Turborepo, Pinecone, Anthropic/Claude, Storybook, AWS, Whisper/Vision/OCR, RabbitMQ/gRPC, MCP',
     '- Engineering Thesis: Deterministic AI Systems ("Code enforces boundaries; AI only reasons")',
     '',
     '## Primary Endpoints',
@@ -58,7 +60,7 @@ export async function GET() {
     '## Commercial Studio (GM Labs)',
     `- [GM Labs Overview](https://agency.ghulam-mustafa.com): ${agencyBrand.subheadline}`,
     '- [Commercial Terms of Service](https://agency.ghulam-mustafa.com/terms): 100% IP transfer, 30-day warranty, milestone billing',
-    '- [Privacy Policy](https://agency.ghulam-mustafa.com/privacy): GDPR/CCPA compliant, Zero Public AI Training Guarantee',
+    '- [Privacy Policy](https://agency.ghulam-mustafa.com/privacy): privacy-conscious, GDPR/CCPA-aware data handling; client code/data never used to train public models',
   ]
 
   return new NextResponse(lines.join('\n'), {
