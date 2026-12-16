@@ -165,7 +165,7 @@ export const engagementModels: EngagementModel[] = [
     duration: '7 Days · USD 750–1,500',
     description:
       'One AI workflow added to your product in 7 days, fixed scope, USD 750–1,500 depending on scope — with deterministic guardrails, evals and human approval built in from day one.',
-    idealFor: 'Founders who want proof before a bigger AI build. Book a 20-min fit call or email hello@ghulam-mustafa.com.',
+    idealFor: 'Founders who want proof before a bigger AI build. Book a 15-min fit call or email hello@ghulam-mustafa.com.',
     features: [
       'One production AI workflow, scoped and agreed before we start',
       'Deterministic guardrails: AI suggests, code checks, a human approves',
@@ -364,7 +364,7 @@ export const agencyFaqs: AgencyFAQ[] = [
     category: 'Services',
     question: 'What engagement models and pricing structures do you offer?',
     answer:
-      'Start with the Safe AI Pilot: 7 days, fixed scope, USD 750–1,500 depending on scope — one AI workflow added to your product with deterministic guardrails, evals and human approval. Book a 20-min fit call or email hello@ghulam-mustafa.com. Beyond the pilot we offer: (1) Fixed-Scope Sprints with milestone-based billing for defined MVPs or feature modules, (2) Dedicated Monthly Retainers for continuous senior engineering capacity, and (3) 2-Week Architecture & AI Audits for targeted bottleneck remediation.',
+      'Start with the Safe AI Pilot: 7 days, fixed scope, USD 750–1,500 depending on scope — one AI workflow added to your product with deterministic guardrails, evals and human approval. Book a 15-min fit call or email hello@ghulam-mustafa.com. Beyond the pilot we offer: (1) Fixed-Scope Sprints with milestone-based billing for defined MVPs or feature modules, (2) Dedicated Monthly Retainers for continuous senior engineering capacity, and (3) 2-Week Architecture & AI Audits for targeted bottleneck remediation.',
   },
   {
     category: 'Delivery & Process',

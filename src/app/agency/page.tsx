@@ -540,10 +540,11 @@ export default function AgencyHomePage() {
               </div>
 
               <a
-                href="#contact"
+                href={model.title === 'Safe AI Pilot' ? 'https://cal.com/ghulam-mustafa-ecxxcu/15min' : '#contact'}
+                {...(model.title === 'Safe AI Pilot' ? { target: '_blank', rel: 'noreferrer' } : {})}
                 className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.04] py-2.5 text-xs font-semibold text-white hover:bg-blue-600 hover:border-blue-600 transition-colors"
               >
-                Inquire for {model.title}
+                {model.title === 'Safe AI Pilot' ? 'Book a 15-min fit call' : `Inquire for ${model.title}`}
                 <ArrowRight size={13} />
               </a>
             </div>
