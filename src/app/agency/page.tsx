@@ -72,7 +72,7 @@ export default function AgencyHomePage() {
       '@type': 'Person',
       '@id': 'https://ghulam-mustafa.com/#person',
       name: 'Ghulam Mustafa',
-      jobTitle: 'Founder & Principal Systems Architect',
+      jobTitle: 'Founder & Lead Engineer',
       url: 'https://ghulam-mustafa.com',
       sameAs: [
         'https://github.com/GhulamMustufa',
@@ -512,7 +512,7 @@ export default function AgencyHomePage() {
           </p>
         </div>
 
-        <div className="grid gap-4 sm:gap-6 md:grid-cols-3">
+        <div className="grid gap-4 sm:gap-6 md:grid-cols-2 xl:grid-cols-4">
           {engagementModels.map((model) => (
             <div
               key={model.title}

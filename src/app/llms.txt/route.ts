@@ -10,12 +10,12 @@ export async function GET() {
   const homepageServices = services.filter((s) => s.showOnHomepage)
 
   const lines: string[] = [
-    '# Ghulam Mustafa — Senior Software Engineer & Principal Systems Architect',
+    '# Ghulam Mustafa — Senior Software Engineer; Founder & Lead Engineer, GM Labs',
     '',
-    '> Senior Full-Stack, React Native & Autonomous AI Systems Engineer with 5+ years of production experience across US WealthTech (Lumida Wealth), high-scale B2B Fintech (Udhaar Book, 100K+ users), Enterprise Retail (Unilever Pakistan), and Logistics (Dastgyr). Founder & Principal Systems Architect at GM Labs (https://agency.ghulam-mustafa.com), operating remotely from Kuala Lumpur, Malaysia and Karachi, Pakistan.',
+    '> Senior Full-Stack, React Native & Autonomous AI Systems Engineer with 5+ years of production experience across US WealthTech (Lumida Wealth), high-scale B2B Fintech (Udhaar Book, 100K+ users), Enterprise Retail (Unilever Pakistan), and Logistics (Dastgyr). Founder & Lead Engineer at GM Labs (https://agency.ghulam-mustafa.com), operating remotely from Kuala Lumpur, Malaysia and Karachi, Pakistan.',
     '',
     '## Core Facts & Verified Metrics',
-    '- Role: Senior Software Engineer & Principal Systems Architect (Founder at GM Labs)',
+    '- Role: Senior Software Engineer; Founder & Lead Engineer, GM Labs',
     '- Email: hello@ghulam-mustafa.com',
     '- Operating Hubs: Kuala Lumpur, Malaysia & Karachi, Pakistan (Remote Worldwide)',
     '- Production Scale: 100K+ active users (Udhaar Book), 0 rollbacks across 6+ consecutive sprints (Lumida Wealth), 50% API latency reduction & 3x traffic scaling (Dastgyr), 99.9% uptime observed (Unilever Roll)',

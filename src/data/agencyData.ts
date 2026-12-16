@@ -31,7 +31,7 @@ export const agencyBrand = {
   name: 'GM Labs',
   legalName: 'GM Labs',
   founder: 'Ghulam Mustafa',
-  founderTitle: 'Founder & Principal Systems Architect',
+  founderTitle: 'Founder & Lead Engineer',
   email: 'hello@ghulam-mustafa.com',
   whatsappMY: '+60 14-813 0908',
   whatsappPK: '+92 308-701 5957',
@@ -160,6 +160,21 @@ export const agencyCaseStudies: AgencyCaseStudy[] = [
 
 export const engagementModels: EngagementModel[] = [
   {
+    title: 'Safe AI Pilot',
+    badge: 'Start Here · Fixed Scope',
+    duration: '7 Days · USD 750–1,500',
+    description:
+      'One AI workflow added to your product in 7 days, fixed scope, USD 750–1,500 depending on scope — with deterministic guardrails, evals and human approval built in from day one.',
+    idealFor: 'Founders who want proof before a bigger AI build. Book a 20-min fit call or email hello@ghulam-mustafa.com.',
+    features: [
+      'One production AI workflow, scoped and agreed before we start',
+      'Deterministic guardrails: AI suggests, code checks, a human approves',
+      'Eval set so quality is measured, not guessed',
+      'Handover notes and a clear next-step roadmap',
+      'Fixed price agreed upfront — no open-ended hourly billing',
+    ],
+  },
+  {
     title: 'MVP Acceleration Sprint',
     badge: 'Fast Go-to-Market',
     duration: '4 – 6 Weeks',
@@ -175,7 +190,7 @@ export const engagementModels: EngagementModel[] = [
     ],
   },
   {
-    title: 'Principal Architecture Retainer',
+    title: 'Lead Engineer Retainer',
     badge: 'Continuous Velocity',
     duration: 'Monthly Partnership',
     description:
@@ -349,7 +364,7 @@ export const agencyFaqs: AgencyFAQ[] = [
     category: 'Services',
     question: 'What engagement models and pricing structures do you offer?',
     answer:
-      'We offer three transparent engagement models: (1) Fixed-Scope Sprints with milestone-based billing for defined MVPs or feature modules, (2) Dedicated Monthly Retainers for continuous high-velocity engineering capacity, and (3) 2-Week Architecture & AI Audits for targeted bottleneck remediation.',
+      'Start with the Safe AI Pilot: 7 days, fixed scope, USD 750–1,500 depending on scope — one AI workflow added to your product with deterministic guardrails, evals and human approval. Book a 20-min fit call or email hello@ghulam-mustafa.com. Beyond the pilot we offer: (1) Fixed-Scope Sprints with milestone-based billing for defined MVPs or feature modules, (2) Dedicated Monthly Retainers for continuous senior engineering capacity, and (3) 2-Week Architecture & AI Audits for targeted bottleneck remediation.',
   },
   {
     category: 'Delivery & Process',

@@ -302,16 +302,16 @@ export const projects: Project[] = [
   {
     slug: 'townshippulse',
     title: 'TownshipPulse — Autonomous Ops Copilot',
-    category: 'Smart Infrastructure · AI Vision',
+    category: 'Smart Infrastructure · AI Vision · Prototype Build',
     track: 'enterprise-rd',
     showOnHomepage: false,
     repoUrl: 'https://github.com/GhulamMustufa/townshippulse',
     problem:
-      'Large-scale master-planned townships face 72-hour lags between resident defect reports, duplicate contractor dispatches, and flood-risk escalation across thousands of acres.',
+      'Large-scale master-planned townships can face long lags between resident defect reports, duplicate contractor dispatches, and flood-risk escalation across thousands of acres.',
     solution:
-      'Engineered a 4-agent autonomous pipeline ingesting WhatsApp & Web PWA reports: multimodal Vision verifies defects, 50m Haversine clustering merges duplicates, live Open-Meteo radar escalates storm risks (>30mm/h), JKR Schedule of Rates auto-computes repair budgets, and Before/After Vision audits work before escrow release.',
+      'Built a working prototype of a 4-agent autonomous pipeline ingesting WhatsApp & Web PWA reports: multimodal Vision verifies defects, 50m Haversine clustering merges duplicates, live Open-Meteo radar flags storm risks (>30mm/h), JKR Schedule of Rates estimates repair budgets, and Before/After Vision checks completed work.',
     result:
-      'Replaced 72-hour manual triage with a 4-second autonomous pipeline modeled on 9,000+ acre Malaysian township topologies at under RM 100/month infrastructure cost.',
+      'Demonstrated a 4-second autonomous triage pipeline in the prototype, modeled on 9,000+ acre Malaysian township topologies at under RM 100/month infrastructure cost.',
     metrics: ['4s Autonomous Pipeline', '50m Spatial Deduplication', 'JKR Costing Engine', 'Playwright E2E Suite'],
     stack: ['Next.js', 'TypeScript', 'OpenAI Vision', 'Gemini Flash', 'Neon PostgreSQL', 'Open-Meteo'],
     url: 'https://townshippulse.vercel.app',

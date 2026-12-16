@@ -87,7 +87,7 @@ const jsonLd = {
       '@type': 'Person',
       '@id': 'https://ghulam-mustafa.com/#person',
       name: 'Ghulam Mustafa',
-      jobTitle: 'Senior Software Engineer & Principal Systems Architect',
+      jobTitle: 'Senior Software Engineer; Founder & Lead Engineer, GM Labs',
       description:
         'Senior Software Engineer building production-grade SaaS, React Native mobile apps, distributed backends, and deterministic AI systems.',
       image: 'https://ghulam-mustafa.com/photo.jpg',
