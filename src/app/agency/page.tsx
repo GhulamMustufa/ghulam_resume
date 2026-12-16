@@ -122,7 +122,7 @@ export default function AgencyHomePage() {
   }
 
   return (
-    <div className="space-y-12 sm:space-y-20 pb-10 sm:pb-24">
+    <div className="space-y-12 sm:space-y-20 pb-8 sm:pb-12">
       {/* Schema.org Structured Data for Search Engine Crawling */}
       <script
         type="application/ld+json"

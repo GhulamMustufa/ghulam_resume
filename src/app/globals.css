@@ -64,6 +64,13 @@
   --color-select-bg: #FFFFFF;
   --color-select-border: #E3DED2;
   --color-select-text: #101418;
+  --color-panel-bg: #1B2430;
+  --color-panel-surface: #263242;
+  --color-panel-input: #141C26;
+  --color-panel-text: #F5F2EA;
+  --color-panel-muted: #C9D2DE;
+  --color-panel-placeholder: #B9C4D3;
+  --color-panel-border: #3D4D61;
 }
 [data-theme='dark'] {
   --text-display: clamp(2.4rem,5.5vw,3.9rem);
@@ -128,6 +135,13 @@
   --color-select-bg: #263242;
   --color-select-border: #3D4D61;
   --color-select-text: #F5F2EA;
+  --color-panel-bg: #263242;
+  --color-panel-surface: #2E3B4E;
+  --color-panel-input: #1B2430;
+  --color-panel-text: #F5F2EA;
+  --color-panel-muted: #C9D2DE;
+  --color-panel-placeholder: #B9C4D3;
+  --color-panel-border: #55687D;
 }
 
 h1,h2,.font-display{font-family:var(--font-display),Georgia,serif;letter-spacing:-.01em}
@@ -359,29 +373,34 @@ body {
    Light Premium — Inverted dark CTA section
    ============================================================ */
 .cta-dark-section {
-  background: #0f172a;
-  border-radius: var(--radius-base, 8px);
-  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.12), 0 1px 4px rgba(15, 23, 42, 0.08);
+  background: var(--color-panel-bg);
+  border: 1px solid var(--color-panel-border);
+  border-radius: 6px;
+  color: var(--color-panel-text);
 }
-
-.cta-dark-section .cta-title {
-  color: #ffffff;
-}
-
-.cta-dark-section .cta-body {
-  color: rgba(255, 255, 255, 0.65);
-}
-
+.cta-dark-section .cta-title { color: var(--color-panel-text); }
+.cta-dark-section .cta-body { color: var(--color-panel-muted); }
 .cta-dark-section .cta-btn {
-  background: #ffffff;
-  color: #0f172a;
-  border-radius: var(--radius-sm, 4px);
-  transition: background 0.18s ease, box-shadow 0.18s ease;
+  background: transparent;
+  color: var(--color-panel-text);
+  border: 1px solid rgba(245,242,234,.45);
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background 0.18s ease, border-color 0.18s ease;
 }
-
 .cta-dark-section .cta-btn:hover {
-  background: #f1f5f9;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: var(--color-panel-surface);
+  border-color: rgba(245,242,234,.75);
+}
+.contact-input::placeholder { color: var(--color-text-muted); opacity: 1; }
+.cta-dark-section .contact-input::placeholder { color: var(--color-panel-placeholder); opacity: 1; }
+.contact-input:focus {
+  border-color: var(--color-accent-text);
+  box-shadow: 0 0 0 3px var(--color-accent-bg);
+}
+.cta-dark-section .contact-input:focus {
+  border-color: #35D99A;
+  box-shadow: 0 0 0 3px rgba(53,217,154,.35);
 }
 
 /* UX fix pass: unified buttons, tap targets, skim-first mobile */
@@ -389,7 +408,9 @@ body {
 .btn-primary{background:var(--color-cta-bg);color:var(--color-cta-text)}
 .btn-primary:hover{background:var(--color-cta-hover)}
 .btn-secondary{background:var(--color-surface-1);border:1px solid var(--color-border-strong);color:var(--color-text-main)}
-header nav a,footer li a{display:inline-flex;align-items:center;min-height:44px}
+header nav a{display:inline-flex;align-items:center;min-height:44px}
+footer li a,footer a{display:inline-flex;align-items:center;min-height:36px}
+@media(max-width:767px){footer li a,footer a{min-height:44px}}
 img,video{max-width:100%;height:auto}
 table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 pre{overflow-x:auto;max-width:100%}
@@ -401,4 +422,3 @@ html,body{overflow-x:clip}
 .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.625rem 1rem calc(.625rem + env(safe-area-inset-bottom));background:var(--color-header-bg);border-top:1px solid var(--color-border);backdrop-filter:blur(10px)}
 @media(min-width:768px){.sticky-cta{display:none}}
 
-footer a{display:inline-flex;align-items:center;min-height:44px}

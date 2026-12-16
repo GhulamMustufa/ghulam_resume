@@ -66,13 +66,13 @@ export default function AgencyLayout({
       </main>
 
       {/* Agency Footer */}
-      <footer className="relative z-10 border-t border-[var(--color-border)] bg-[var(--color-surface-3)] pt-10 sm:pt-14 pb-8 sm:pb-12 text-[var(--color-text-muted)]">
+      <footer className="relative z-10 border-t border-[var(--color-border)] bg-[var(--color-surface-3)] pt-8 sm:pt-10 pb-6 sm:pb-8 text-[var(--color-text-muted)]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-8 sm:gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 pb-8 sm:pb-10 border-b border-[var(--color-border)]">
+          <div className="grid gap-6 sm:gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 pb-6 sm:pb-8 items-start border-b border-[var(--color-border)]">
             {/* Col 1: Brand & Positioning */}
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-2">
               <div className="flex items-center gap-2">
-                <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] font-mono font-bold text-xs">
+                <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] font-mono font-bold text-xs">
                   GM
                 </span>
                 <span className="font-mono text-base font-bold text-[var(--color-text-main)] tracking-wider">
@@ -89,10 +89,10 @@ export default function AgencyLayout({
 
             {/* Col 2: Practice Areas */}
             <div>
-              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-3">
+              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-1.5">
                 Practice Areas
               </p>
-              <ul className="space-y-2 text-xs">
+              <ul className="text-[13px]">
                 <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">Autonomous AI &amp; Agents</Link></li>
                 <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">React Native Mobile Engineering</Link></li>
                 <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">Full-Stack SaaS &amp; Cloud</Link></li>
@@ -102,10 +102,10 @@ export default function AgencyLayout({
 
             {/* Col 3: Legal & Compliance */}
             <div>
-              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-3">
+              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-1.5">
                 Commercial &amp; Legal
               </p>
-              <ul className="space-y-2 text-xs">
+              <ul className="text-[13px]">
                 <li><Link href="/agency/checklist" className="hover:text-[var(--color-accent-text)] transition-colors">Free Safe AI Launch Checklist</Link></li>
                 <li><Link href="/agency/terms" className="hover:text-[var(--color-accent-text)] transition-colors">Commercial Terms of Service</Link></li>
                 <li><Link href="/agency/privacy" className="hover:text-[var(--color-accent-text)] transition-colors">Privacy Policy (GDPR/CCPA)</Link></li>
@@ -117,10 +117,10 @@ export default function AgencyLayout({
 
             {/* Col 4: Contact & Channels */}
             <div>
-              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-3">
+              <p className="font-mono text-xs font-bold text-[var(--color-text-main)] uppercase tracking-wider mb-1.5">
                 Direct Channels
               </p>
-              <ul className="space-y-2.5 text-xs">
+              <ul className="text-[13px]">
                 <li>
                   <a href={`mailto:${agencyBrand.email}`} className="hover:text-[var(--color-accent-text)] transition-colors inline-flex items-center gap-2">
                     <Mail size={13} className="text-[var(--color-accent-text)]" />
@@ -143,7 +143,7 @@ export default function AgencyLayout({
             </div>
           </div>
 
-          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--color-text-muted)]">
+          <div className="pt-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--color-text-muted)]">
             <p>© {new Date().getFullYear()} GM Labs. All rights reserved.</p>
             <p className="font-mono text-[0.7rem] text-[var(--color-text-muted)]">
               Operational Hubs: Karachi, PK · Kuala Lumpur, MY · Remote-First
