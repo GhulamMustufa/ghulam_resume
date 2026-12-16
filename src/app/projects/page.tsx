@@ -6,14 +6,14 @@ import type { Project } from '@/types/portfolio'
 export const metadata: Metadata = {
   title: 'Engineering Case Studies & AI R&D Systems',
   description:
-    'Complete archive of production case studies, offline-first mobile apps, distributed SaaS backends, and deterministic autonomous AI systems engineered by Ghulam Mustafa.',
+    'Work by Ghulam Mustafa: Lumida Wealth, Udhaar Book (100K+ users), Dastgyr, Unilever Roll, plus Borderless AI, OmniBid and DevFix.',
   alternates: {
     canonical: '/projects',
   },
   openGraph: {
     title: 'Engineering Case Studies & AI R&D Systems | Ghulam Mustafa',
     description:
-      'Production mobile platforms, high-throughput APIs, and deterministic AI architectures serving 100K+ users.',
+      'Mobile apps, APIs and AI products — including one used by 100K+ people.',
     url: 'https://ghulam-mustafa.com/projects',
   },
 }

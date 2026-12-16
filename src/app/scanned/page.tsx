@@ -49,8 +49,8 @@ END:VCARD`
   const flagshipProjects = [
     {
       title: 'DevFix 🛠️',
-      category: 'Autonomous AI Debugging Agent',
-      desc: 'Autonomous agent that diagnoses & fixes broken dev environments with Docker sandboxed verification.',
+      category: 'AI code-fix tool',
+      desc: 'Finds why a fresh clone will not build, tries the fix in a Docker sandbox, keeps only what passes.',
       liveUrl: 'https://devfix.ghulam-mustafa.com',
       githubUrl: 'https://github.com/GhulamMustufa/devfix',
       badge: '80% Recovery Rate',
@@ -58,7 +58,7 @@ END:VCARD`
     {
       title: 'OmniBid 🧠',
       category: 'Freelance Intelligence Engine',
-      desc: 'Evaluates client opportunities, filters scams via deterministic gates, and writes grounded proposals.',
+      desc: 'Filters scam job posts with code checks, then drafts proposals that only claim what the profile proves.',
       liveUrl: 'https://omnibid.ghulam-mustafa.com',
       githubUrl: 'https://github.com/GhulamMustufa/ai-freelance-pipeline',
       badge: '96.4% (28 Cases) · 80% (125-Case Eval)',
@@ -66,7 +66,7 @@ END:VCARD`
     {
       title: 'Borderless AI 🌍',
       category: 'Global Immigration Advisory',
-      desc: '1,454 visa pathways modeled across 70+ countries; live checker covers 14 regions, using deterministic rules & AI reasoning.',
+      desc: '1,454 visa pathways modelled across 70+ countries; live checker covers 14 regions. Points by code, answers from official docs.',
       liveUrl: 'https://borderless.ghulam-mustafa.com',
       githubUrl: 'https://github.com/GhulamMustufa/ai-visa-advisor',
       badge: '14 Live Regions · 70+ Countries Modeled',
@@ -107,7 +107,7 @@ END:VCARD`
           Senior Full-Stack & AI Systems Engineer
         </p>
         <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md mx-auto mt-2 leading-relaxed">
-          5+ years building high-scale distributed systems, mission-critical mobile apps (100K+ users), and deterministic agentic AI architectures.
+          5+ years shipping mobile apps (100K+ users), backends and AI features with checks and human approval.
         </p>
 
         {/* 1-Tap Save Contact Button */}

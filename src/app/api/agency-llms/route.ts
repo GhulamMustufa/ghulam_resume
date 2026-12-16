@@ -16,7 +16,7 @@ export async function GET(request: Request) {
   const isFull = searchParams.get('full') === '1'
 
   const baseLines: string[] = [
-    `# ${agencyBrand.name} — High-Performance Software & Autonomous AI Studio`,
+    `# ${agencyBrand.name} — Agentic AI, RAG & LLM builds, AI pilots, React Native & Next.js by Ghulam Mustafa`,
     '',
     `> ${agencyBrand.subheadline}`,
     '',

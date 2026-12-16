@@ -7,7 +7,7 @@ import { agencyBrand } from '@/data/agencyData'
 export const metadata: Metadata = {
   title: 'Safe AI Launch Checklist — Free',
   description:
-    'Free Safe AI Launch Checklist from GM Labs: 15 practical checks across guardrails, evals, human approval, cost/latency and privacy before you ship AI features to real users.',
+    'Free checklist from GM Labs: 15 practical checks — code checks, evals, human approval, cost, privacy — before AI reaches real users.',
   alternates: {
     canonical: '/checklist',
   },
@@ -15,9 +15,9 @@ export const metadata: Metadata = {
 
 const groups: { title: string; items: string[] }[] = [
   {
-    title: 'Guardrails',
+    title: 'Code checks',
     items: [
-      'Deterministic code checks every AI output before it reaches a user (format, ranges, business rules) — the model never has the final word alone.',
+      'Plain code checks every AI output before a user sees it: format, ranges, business rules. The model never has the final word alone.',
       'Prompt-injection defense: user input is treated as data, never as instructions, and tool calls are allow-listed.',
       'Safe fallback: when the model is unsure or fails, the product degrades gracefully instead of guessing.',
     ],
@@ -128,7 +128,7 @@ export default function SafeAiChecklistPage() {
         </h2>
         <p className="mt-2 text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed max-w-xl mx-auto">
           The Safe AI Pilot adds one AI workflow to your product — fixed scope, USD 750–1,500,
-          guardrails, evals and human approval built in. Or email{' '}
+          checks, evals and human approval included. Or email{' '}
           <a href={`mailto:${agencyBrand.email}`} className="font-semibold text-[var(--color-accent-text)] hover:text-[var(--color-accent-text)] underline underline-offset-4">
             {agencyBrand.email}
           </a>

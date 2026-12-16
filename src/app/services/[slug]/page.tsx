@@ -221,7 +221,7 @@ export default async function ServiceHubPage({ params }: Props) {
           ))}
           <a href="https://agency.ghulam-mustafa.com/checklist" className="surface-card p-5 rounded-md block group">
             <h3 className="font-semibold mb-1 group-hover:text-[var(--color-accent-blue-text)] transition-colors" style={{ color: 'var(--color-text-main)' }}>Free: Safe AI Launch Checklist</h3>
-            <p className="text-sm" style={{ color: 'var(--color-text-muted)' }}>15 checks for guardrails, evals, human approval, cost and privacy before you ship AI.</p>
+            <p className="text-sm" style={{ color: 'var(--color-text-muted)' }}>15 checks for code checks, evals, human approval, cost and privacy before you ship AI.</p>
           </a>
         </div>
       </section>
@@ -244,7 +244,7 @@ export default async function ServiceHubPage({ params }: Props) {
       {/* CTA */}
       <section className="surface-card p-8 rounded-md mb-16 text-center">
         <h2 className="text-2xl font-bold mb-3" style={{ color: 'var(--color-text-main)' }}>Start small: Safe AI Pilot — 7 days, fixed scope, USD 750–1,500</h2>
-        <p className="mb-6" style={{ color: 'var(--color-text-secondary)' }}>One workflow, guardrails and evals included, price agreed before we start.</p>
+        <p className="mb-6" style={{ color: 'var(--color-text-secondary)' }}>One workflow, checks and evals included, price agreed before I start.</p>
         <div className="flex flex-wrap justify-center gap-3">
           <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-primary">
             Book a 15-min fit call <ArrowRight size={15} />

@@ -16,9 +16,9 @@ export function AIFocusSection() {
   return (
     <section id="ai-focus" className="section-space scroll-mt-20">
       <SectionHeading
-        eyebrow="AI Direction"
-        title="Current direction: Deterministic AI & Agentic Systems"
-        description="Production LLM workflows shipped at Lumida Wealth alongside deterministic financial guardrails, pgvector RAG pipelines, and sandboxed MCP agent architectures via GM Labs."
+        eyebrow="AI Engineering"
+        title="AI agents, RAG and LLM features — built to survive production"
+        description="Agentic workflows and RAG with guardrails, evals and human approval. Simple rule: AI suggests, code checks, a human approves. Shipped at Lumida Wealth, live in Borderless AI and OmniBid."
       />
 
       <div className="grid gap-4 md:grid-cols-3">

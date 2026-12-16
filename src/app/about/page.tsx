@@ -5,16 +5,16 @@ import { ExperienceSection } from '@/sections/ExperienceSection'
 import { EducationSection } from '@/sections/EducationSection'
 
 export const metadata: Metadata = {
-  title: 'About — Senior Software Engineer & AI Architect',
+  title: 'About — Senior Full-Stack, Mobile & AI Engineer (LLM, RAG, Agents), Founder of GM Labs',
   description:
-    'Background, engineering philosophy, and enterprise track record of Ghulam Mustafa. Over 5 years scaling React Native mobile apps and autonomous AI SaaS platforms.',
+    'Ghulam Mustafa: senior full-stack, mobile and AI engineer in Kuala Lumpur — LLM integration, agentic workflows and RAG. Lumida Wealth, Udhaar Book (100K+ users), Dastgyr, Unilever — now running GM Labs.',
   alternates: {
     canonical: '/about',
   },
   openGraph: {
-    title: 'About Ghulam Mustafa | Senior Software Engineer & AI Architect',
+    title: 'About Ghulam Mustafa | AI Engineer, Founder & Lead Engineer at GM Labs',
     description:
-      'Learn about Ghulam Mustafa: Senior Software Engineer with zero-rollback releases on high-net-worth fintech platforms and apps serving 100K+ active users.',
+      'Zero rollbacks across 6+ sprints at Lumida Wealth, apps used by 100K+ people at Udhaar Book, and AI products with checks and human approval.',
     url: 'https://ghulam-mustafa.com/about',
   },
 }
@@ -25,10 +25,10 @@ export default function AboutPage() {
       <div className="mb-12">
         <h1 className="text-4xl font-bold mb-4" style={{ color: 'var(--color-text-main)' }}>About Me</h1>
         <p className="text-lg" style={{ color: 'var(--color-text-secondary)' }}>
-          I am a Senior Software Engineer specializing in frontend and mobile development, with a strong focus on AI integration and scalable SaaS architectures. Here is a summary of my background, skills, and experience.
+          I&apos;m Ghulam, a senior full-stack, mobile and AI engineer based in Kuala Lumpur. Five-plus years shipping React, React Native and Node products, and I specialise in the AI layer on top: LLM integration, agentic workflows and RAG with guardrails and human approval. Most recently Lumida Wealth, before that three years at Udhaar Book (100K+ users).
         </p>
         <p className="text-lg mt-4" style={{ color: 'var(--color-text-secondary)' }}>
-          Most recently, I was a Senior Software Engineer at Lumida Wealth (US WealthTech), following three years at Udhaar Book building fintech products used by 100K+ people. I now build safe-AI products and take selective client pilots through GM Labs, my founder-led studio, while exploring my next senior full-time role — the right team where I can go deep on one product.
+          Now I run GM Labs, my studio, taking a small number of AI pilots — and I&apos;m exploring my next senior full-time role, the right team where I can go deep on one product. Either door, you work with me directly.
         </p>
       </div>
       

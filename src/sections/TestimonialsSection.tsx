@@ -10,9 +10,9 @@ export function TestimonialsSection() {
   return (
     <section id="testimonials" className="section-space scroll-mt-20">
       <SectionHeading
-        eyebrow="Freelance Client Feedback"
-        title="What freelance clients say after working together"
-        description="Feedback from freelance engagements (client names withheld). It highlights delivery reliability, responsiveness, and quality under real project constraints."
+        eyebrow="Freelance client feedback"
+        title="What freelance clients said"
+        description="From freelance work on Upwork and Fiverr, names withheld. Happy to share profile links on a call."
       />
 
       <div className="grid gap-4 md:grid-cols-2">

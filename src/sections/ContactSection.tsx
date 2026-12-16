@@ -50,13 +50,12 @@ export function ContactSection() {
             className="cta-title text-section-title font-bold"
             style={{ letterSpacing: '-0.02em', lineHeight: 1.1 }}
           >
-            Let&apos;s build something{' '}
-            <span style={{ fontStyle: 'italic' }}>extraordinary</span>{' '}
-            together.
+            Tell me what you&apos;re{' '}
+            <span style={{ fontStyle: 'italic' }}>building.</span>
           </h2>
 
           <p className="cta-body text-body-lg mt-4 max-w-xl">
-            Available for remote senior roles and high-impact product builds. I work best where performance, reliability, and outcomes are non-negotiable.
+            I&apos;m open to senior full-stack/mobile roles, and I take a small number of AI pilots through GM Labs. If it&apos;s not a fit, I&apos;ll say so on the first call.
           </p>
 
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3">

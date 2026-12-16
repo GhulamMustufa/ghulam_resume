@@ -8,18 +8,18 @@ import { AgencyHeader } from './components/AgencyHeader'
 export const metadata: Metadata = {
   metadataBase: new URL('https://agency.ghulam-mustafa.com'),
   title: {
-    default: 'GM Labs | High-Performance Software & Autonomous AI Systems',
+    default: 'GM Labs | React Native, Next.js & Safe AI — Ghulam Mustafa',
     template: '%s | GM Labs',
   },
   description:
-    'Boutique software engineering and autonomous AI systems studio founded by Ghulam Mustafa. Architecting high-concurrency mobile apps, resilient cloud backends, and deterministic AI pipelines.',
+    'GM Labs is Ghulam Mustafa\'s studio: React Native apps, Next.js/Node products and AI features with code checks and human approval. Safe AI Pilot in 7 days, USD 750–1,500.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'GM Labs | Engineering High-Performance Software & AI Systems',
     description:
-      'Built for startups and growth-stage teams: production mobile apps, high-throughput cloud backends, and deterministic AI systems.',
+      'Mobile apps, web products and AI features for startups and growth-stage teams. You work with the founder directly.',
     url: 'https://agency.ghulam-mustafa.com',
     siteName: 'GM Labs',
     type: 'website',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'GM Labs | High-Performance Software & Autonomous AI Systems',
+        alt: 'GM Labs — Ghulam Mustafa, Founder & Lead Engineer',
       },
     ],
   },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'GM Labs | Engineering High-Performance Software & AI Systems',
     description:
-      'Built for startups and growth-stage teams: production mobile apps, high-throughput cloud backends, and deterministic AI systems.',
+      'Mobile apps, web products and AI features for startups and growth-stage teams. You work with the founder directly.',
     images: ['/og-image.jpg'],
   },
 }
@@ -80,7 +80,7 @@ export default function AgencyLayout({
                 </span>
               </div>
               <p className="text-xs leading-relaxed text-[var(--color-text-muted)] mt-1">
-                Boutique engineering practice specializing in high-throughput cloud platforms, mission-critical mobile apps, and deterministic autonomous AI systems.
+                GM Labs is my studio. I build React Native apps, Next.js/Node products, and AI features with checks and human approval. Based in Kuala Lumpur, working remote.
               </p>
               <p className="text-xs text-[var(--color-text-muted)] font-mono">
                 Founded &amp; Led by Ghulam Mustafa
@@ -93,7 +93,7 @@ export default function AgencyLayout({
                 Practice Areas
               </p>
               <ul className="text-[13px]">
-                <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">Autonomous AI &amp; Agents</Link></li>
+                <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">AI Agents &amp; Workflows</Link></li>
                 <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">React Native Mobile Engineering</Link></li>
                 <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">Full-Stack SaaS &amp; Cloud</Link></li>
                 <li><Link href="/agency#services" className="hover:text-[var(--color-accent-text)] transition-colors">Architecture &amp; Latency Audits</Link></li>

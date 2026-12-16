@@ -23,13 +23,13 @@ export function SkillsSection() {
             className="text-mono mb-1"
             style={{ color: 'var(--color-accent-text)', fontSize: '0.65rem', letterSpacing: '0.18em' }}
           >
-            ⬡ TECH_STACK
+            ⬡ STACK
           </p>
           <h2
             className="text-section-title font-bold"
             style={{ color: 'var(--color-text-main)' }}
           >
-            Technical proficiencies
+            What I work with
           </h2>
         </div>
         <span

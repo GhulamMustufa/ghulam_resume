@@ -16,7 +16,7 @@ export function Footer() {
           className="text-mono text-center"
           style={{ color: 'var(--color-text-muted)', fontSize: '0.65rem', letterSpacing: '0.1em' }}
         >
-          © {new Date().getFullYear()} AI ENGINEER. BUILT FOR PRECISION.
+          © {new Date().getFullYear()} Ghulam Mustafa · Kuala Lumpur · GM Labs
         </p>
 
         <div className="flex items-center gap-4">
