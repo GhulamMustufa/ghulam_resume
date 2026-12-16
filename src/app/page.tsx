@@ -17,16 +17,35 @@ export const metadata = {
   },
 }
 
+// Google requires ProfilePage.mainEntity to be a Person/Organization with a
+// name. A bare @id reference is valid schema.org but Search Console's
+// validator flags it as an invalid Profile page item, so the Person is
+// typed and named inline (same @id as the canonical Person in layout.tsx).
 const profilePageSchema = {
   '@context': 'https://schema.org',
   '@type': 'ProfilePage',
   '@id': 'https://ghulam-mustafa.com/#profile',
   url: 'https://ghulam-mustafa.com',
+  dateModified: '2026-12-16',
   isPartOf: {
+    '@type': 'WebSite',
     '@id': 'https://ghulam-mustafa.com/#website',
+    name: 'Ghulam Mustafa — Portfolio',
   },
   mainEntity: {
+    '@type': 'Person',
     '@id': 'https://ghulam-mustafa.com/#person',
+    name: 'Ghulam Mustafa',
+    alternateName: 'GhulamMustufa',
+    jobTitle: 'Senior Software Engineer; Founder & Lead Engineer, GM Labs',
+    description:
+      'Senior Software Engineer building production-grade SaaS, React Native mobile apps, distributed backends, and deterministic AI systems.',
+    image: 'https://ghulam-mustafa.com/photo.jpg',
+    url: 'https://ghulam-mustafa.com',
+    sameAs: [
+      'https://github.com/GhulamMustufa',
+      'https://www.linkedin.com/in/ghulam909',
+    ],
   },
 }
 

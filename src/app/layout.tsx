@@ -65,63 +65,113 @@ export const metadata: Metadata = {
   },
 }
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'Organization',
-      '@id': 'https://agency.ghulam-mustafa.com/#organization',
-      name: 'GM Labs',
-      url: 'https://agency.ghulam-mustafa.com',
-      email: 'hello@ghulam-mustafa.com',
-      founder: { '@id': 'https://ghulam-mustafa.com/#person' },
-    },
-    {
-      '@type': 'Person',
-      '@id': 'https://ghulam-mustafa.com/#person',
-      name: 'Ghulam Mustafa',
-      jobTitle: 'Senior Software Engineer; Founder & Lead Engineer, GM Labs',
-      description:
-        'Senior Software Engineer building production-grade SaaS, React Native mobile apps, distributed backends, and deterministic AI systems.',
-      image: 'https://ghulam-mustafa.com/photo.jpg',
-      url: SITE_URL,
-      email: 'hello@ghulam-mustafa.com',
-      worksFor: { '@id': 'https://agency.ghulam-mustafa.com/#organization' },
-      sameAs: [
-        'https://github.com/GhulamMustufa',
-        'https://www.linkedin.com/in/ghulam909',
-        'https://twitter.com/GhulamMustufa',
-        'https://agency.ghulam-mustafa.com',
-      ],
-      knowsAbout: [
-        'React',
-        'React Native',
-        'Next.js',
-        'TypeScript',
-        'Node.js',
-        'NestJS',
-        'PostgreSQL',
-        'pgvector RAG',
-        'Deterministic AI Guardrails',
-        'Docker',
-        'Prisma',
-        'Sentry',
-        'Stripe',
-        'Hermes',
-        'Offline-First Mobile Architecture',
-        'SaaS Architecture',
-        'OpenAI API',
-        'Firebase',
-      ],
-    },
-    {
-      '@type': 'WebSite',
-      '@id': 'https://ghulam-mustafa.com/#website',
-      name: 'Ghulam Mustafa — Portfolio',
-      url: SITE_URL,
-      publisher: { '@id': 'https://ghulam-mustafa.com/#person' },
-    },
-  ],
+// Canonical entity graph — defined exactly once per page, host-aware.
+// Previously the agency homepage carried TWO definitions of the same
+// #organization @id (Organization here + ProfessionalService in the agency
+// page) and a partial duplicate #person, which Search Console flagged as
+// invalid Profile page structured data. The full Organization/
+// ProfessionalService definition now lives here only; references elsewhere
+// carry @type + name alongside the @id so Google's validator can resolve them.
+function buildJsonLd(isAgency: boolean) {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': ['Organization', 'ProfessionalService'],
+        '@id': 'https://agency.ghulam-mustafa.com/#organization',
+        name: 'GM Labs',
+        alternateName: 'GM Labs Technology Consulting',
+        url: 'https://agency.ghulam-mustafa.com',
+        logo: 'https://agency.ghulam-mustafa.com/logo.png',
+        image: 'https://agency.ghulam-mustafa.com/og-image.jpg',
+        description:
+          'Built for startups and growth-stage teams: production web platforms, mission-critical mobile apps, and deterministic AI systems.',
+        email: 'hello@ghulam-mustafa.com',
+        founder: {
+          '@type': 'Person',
+          '@id': 'https://ghulam-mustafa.com/#person',
+          name: 'Ghulam Mustafa',
+        },
+        areaServed: 'Worldwide',
+        serviceType: [
+          'Autonomous AI Development',
+          'Cross-Platform Mobile App Engineering',
+          'SaaS Web Application Architecture',
+          'Cloud Infrastructure & API Design',
+        ],
+        contactPoint: {
+          '@type': 'ContactPoint',
+          email: 'hello@ghulam-mustafa.com',
+          contactType: 'customer support',
+          availableLanguage: ['English', 'Urdu'],
+        },
+      },
+      {
+        '@type': 'Person',
+        '@id': 'https://ghulam-mustafa.com/#person',
+        name: 'Ghulam Mustafa',
+        alternateName: 'GhulamMustufa',
+        jobTitle: 'Senior Software Engineer; Founder & Lead Engineer, GM Labs',
+        description:
+          'Senior Software Engineer building production-grade SaaS, React Native mobile apps, distributed backends, and deterministic AI systems.',
+        image: 'https://ghulam-mustafa.com/photo.jpg',
+        url: SITE_URL,
+        email: 'hello@ghulam-mustafa.com',
+        worksFor: {
+          '@type': 'Organization',
+          '@id': 'https://agency.ghulam-mustafa.com/#organization',
+          name: 'GM Labs',
+        },
+        sameAs: [
+          'https://github.com/GhulamMustufa',
+          'https://www.linkedin.com/in/ghulam909',
+        ],
+        knowsAbout: [
+          'React',
+          'React Native',
+          'Next.js',
+          'TypeScript',
+          'Node.js',
+          'NestJS',
+          'PostgreSQL',
+          'pgvector RAG',
+          'Deterministic AI Guardrails',
+          'Docker',
+          'Prisma',
+          'Sentry',
+          'Stripe',
+          'Hermes',
+          'Offline-First Mobile Architecture',
+          'SaaS Architecture',
+          'OpenAI API',
+          'Firebase',
+        ],
+      },
+      isAgency
+        ? {
+            '@type': 'WebSite',
+            '@id': 'https://agency.ghulam-mustafa.com/#website',
+            name: 'GM Labs',
+            url: 'https://agency.ghulam-mustafa.com',
+            publisher: {
+              '@type': 'Organization',
+              '@id': 'https://agency.ghulam-mustafa.com/#organization',
+              name: 'GM Labs',
+            },
+          }
+        : {
+            '@type': 'WebSite',
+            '@id': 'https://ghulam-mustafa.com/#website',
+            name: 'Ghulam Mustafa — Portfolio',
+            url: SITE_URL,
+            publisher: {
+              '@type': 'Person',
+              '@id': 'https://ghulam-mustafa.com/#person',
+              name: 'Ghulam Mustafa',
+            },
+          },
+    ],
+  }
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
@@ -146,7 +196,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(buildJsonLd(isAgency)) }}
         />
       </head>
       <body>

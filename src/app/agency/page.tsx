@@ -62,50 +62,8 @@ export default function AgencyHomePage() {
     }
   }
 
-  // Schema.org ProfessionalService & Organization structured data
-  const orgJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    '@id': 'https://agency.ghulam-mustafa.com/#organization',
-    name: 'GM Labs',
-    alternateName: 'GM Labs Technology Consulting',
-    url: 'https://agency.ghulam-mustafa.com',
-    logo: 'https://agency.ghulam-mustafa.com/logo.png',
-    image: 'https://agency.ghulam-mustafa.com/og-image.jpg',
-    description: agencyBrand.subheadline,
-    founder: {
-      '@type': 'Person',
-      '@id': 'https://ghulam-mustafa.com/#person',
-      name: 'Ghulam Mustafa',
-      jobTitle: 'Founder & Lead Engineer',
-      url: 'https://ghulam-mustafa.com',
-      sameAs: [
-        'https://github.com/GhulamMustufa',
-        'https://www.linkedin.com/in/ghulam909',
-        'https://twitter.com/GhulamMustufa',
-      ],
-    },
-    areaServed: 'Worldwide',
-    knowsAbout: [
-      'Autonomous AI Systems',
-      'React Native Mobile Engineering',
-      'Next.js Full-Stack Architecture',
-      'High-Throughput Node.js Backends',
-      'Latency Audits & Performance Tuning',
-    ],
-    serviceType: [
-      'Autonomous AI Development',
-      'Cross-Platform Mobile App Engineering',
-      'SaaS Web Application Architecture',
-      'Cloud Infrastructure & API Design',
-    ],
-    contactPoint: {
-      '@type': 'ContactPoint',
-      email: agencyBrand.email,
-      contactType: 'customer support',
-      availableLanguage: ['English', 'Urdu'],
-    },
-  }
+  // Organization/ProfessionalService schema is defined once in the root
+  // layout entity graph (src/app/layout.tsx) — do not duplicate it here.
 
   // Schema.org FAQPage structured data for Google / Bing SEO indexing
   const faqJsonLd = {
@@ -124,10 +82,6 @@ export default function AgencyHomePage() {
   return (
     <div className="space-y-12 sm:space-y-20 pb-8 sm:pb-12">
       {/* Schema.org Structured Data for Search Engine Crawling */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
