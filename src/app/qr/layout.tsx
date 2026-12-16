@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Digital Contact Card & vCard | Ghulam Mustafa',
+  title: 'Digital Contact Card & vCard',
   description: 'Download the official vCard contact card for Ghulam Mustafa, Senior Full-Stack & AI Engineer.',
   alternates: {
     canonical: '/qr',

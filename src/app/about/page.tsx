@@ -5,7 +5,7 @@ import { ExperienceSection } from '@/sections/ExperienceSection'
 import { EducationSection } from '@/sections/EducationSection'
 
 export const metadata: Metadata = {
-  title: 'About Ghulam Mustafa | Senior Software Engineer & AI Architect',
+  title: 'About — Senior Software Engineer & AI Architect',
   description:
     'Background, engineering philosophy, and enterprise track record of Ghulam Mustafa. Over 5 years scaling React Native mobile apps and autonomous AI SaaS platforms.',
   alternates: {
@@ -26,6 +26,9 @@ export default function AboutPage() {
         <h1 className="text-4xl font-bold mb-4" style={{ color: 'var(--color-text-main)' }}>About Me</h1>
         <p className="text-lg" style={{ color: 'var(--color-text-secondary)' }}>
           I am a Senior Software Engineer specializing in frontend and mobile development, with a strong focus on AI integration and scalable SaaS architectures. Here is a summary of my background, skills, and experience.
+        </p>
+        <p className="text-lg mt-4" style={{ color: 'var(--color-text-secondary)' }}>
+          Most recently, I was a Senior Software Engineer at Lumida Wealth (US WealthTech), following three years at Udhaar Book building fintech products used by 100K+ people. I now build safe-AI products and take selective client pilots through GM Labs, my founder-led studio, while exploring my next senior full-time role — the right team where I can go deep on one product.
         </p>
       </div>
       

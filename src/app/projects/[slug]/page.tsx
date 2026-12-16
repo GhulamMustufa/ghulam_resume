@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${project.title} | Ghulam Mustafa`,
+    title: project.title,
     description: project.seoDescription || (typeof project.problem === 'string' ? project.problem : `Case study for ${project.title}`),
     alternates: {
       canonical: `/projects/${project.slug}`,

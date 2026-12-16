@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'GM Labs | Engineering High-Performance Software & AI Systems',
     description:
-      'We partner with venture-backed startups and growth enterprises to build production mobile apps, high-throughput cloud backends, and agentic AI architectures.',
+      'Built for startups and growth-stage teams: production mobile apps, high-throughput cloud backends, and deterministic AI systems.',
     url: 'https://agency.ghulam-mustafa.com',
     siteName: 'GM Labs',
     type: 'website',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'GM Labs | Engineering High-Performance Software & AI Systems',
     description:
-      'We partner with venture-backed startups and growth enterprises to build production mobile apps, high-throughput cloud backends, and agentic AI architectures.',
+      'Built for startups and growth-stage teams: production mobile apps, high-throughput cloud backends, and deterministic AI systems.',
     images: ['/og-image.jpg'],
   },
 }
@@ -106,6 +106,7 @@ export default function AgencyLayout({
                 Commercial &amp; Legal
               </p>
               <ul className="space-y-2 text-xs">
+                <li><Link href="/agency/checklist" className="hover:text-white transition-colors">Free Safe AI Launch Checklist</Link></li>
                 <li><Link href="/agency/terms" className="hover:text-white transition-colors">Commercial Terms of Service</Link></li>
                 <li><Link href="/agency/privacy" className="hover:text-white transition-colors">Privacy Policy (GDPR/CCPA)</Link></li>
                 <li><a href="https://ghulam-mustafa.com/blog" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-1">Engineering Blog <ArrowUpRight size={11} /></a></li>

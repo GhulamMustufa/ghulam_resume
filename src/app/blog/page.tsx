@@ -3,7 +3,7 @@ import { blogPosts } from '@/data/blogPosts'
 import { BlogIndexClient } from '@/components/blog/BlogIndexClient'
 
 export const metadata: Metadata = {
-  title: 'Engineering Blog & AI Architecture Notes | Ghulam Mustafa',
+  title: 'Engineering Blog & AI Architecture Notes',
   description:
     'Technical deep-dives on deterministic AI guardrails, financial ledger invariants, sandboxed coding agents, prompt-injection defense, and scaling React Native to 100K+ users.',
   alternates: {

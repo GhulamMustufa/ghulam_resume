@@ -150,13 +150,13 @@ export const projects: Project[] = [
     result: (
       <div className="flex flex-col gap-4">
         <p>Developed a 28-Job &quot;Golden Benchmark Suite&quot; to ruthlessly test the AI against real-world scams and injection attacks.</p>
-        <p>Achieved <strong>96.4% Decision Accuracy</strong> (27/28 correct), with a <strong>100% block rate</strong> against prompt injection and scam jobs. Execution time averages 7.9 seconds per job.</p>
+        <p>Achieved <strong>96.4% decision accuracy on the 28-case suite</strong> (27/28) and <strong>80% on the expanded 125-case eval</strong>, published openly, with a <strong>100% block rate</strong> against prompt injection and scam jobs in the benchmark. Execution time averages 7.9 seconds per job.</p>
       </div>
     ),
     shortProblem: "Finding freelance jobs is exhausting. Many jobs are scams, have bad budgets, and standard LLMs hallucinate missing job details.",
     shortSolution: "Built an autonomous AI pipeline with strict deterministic gates to block scams and an anti-hallucination claim verifier.",
-    shortResult: "Achieved 96.4% decision accuracy on a 28-job Golden Benchmark Suite with 100% scam rejection.",
-    metrics: ['96.4% Decision Accuracy', '100% Scam Rejection', '7.9s Average Run Time', 'Zero Hallucinations'],
+    shortResult: "96.4% on the 28-case suite; 80% on the expanded 125-case eval, published openly, with 100% scam rejection in the benchmark.",
+    metrics: ['96.4% (28 Cases)', '80% (125-Case Eval)', '100% Scam Rejection', 'Hallucinations Blocked by Claim Verification'],
     stack: ['Next.js 16', 'TypeScript', 'Prisma', 'SQLite', 'MCP'],
     url: 'https://omnibid.ghulam-mustafa.com',
     image: '/projects/omnibid.jpg',
@@ -195,14 +195,14 @@ export const projects: Project[] = [
     ),
     result: (
       <div className="flex flex-col gap-4">
-        <p>Successfully modeled 1,454 distinct visa pathways across 70+ countries into a unified mathematical scoring engine.</p>
+        <p>Modeled 1,454 distinct visa pathways across 70+ countries into a unified mathematical scoring engine; the live checker covers 14 regions.</p>
         <p>Launched a complete B2C SaaS product featuring Stripe monetization, Clerk authentication, and a scalable Next.js 14 architecture.</p>
       </div>
     ),
     shortProblem: "Immigration rules are overly complex, constantly changing, and finding qualified visa pathways often requires expensive legal consultation.",
     shortSolution: "Built a full-stack Next.js product combining deterministic mathematical scoring with a pgvector-powered RAG chatbot.",
-    shortResult: "Successfully modeled 1,454 distinct visa pathways across 70+ countries into a highly accurate rules engine.",
-    metrics: ['1,454 Visa Pathways Modeled', '70+ Countries', 'Deterministic + RAG Hybrid', 'Full SaaS Architecture'],
+    shortResult: "1,454 visa pathways modeled across 70+ countries; live checker covers 14 regions.",
+    metrics: ['1,454 Pathways Modeled', '70+ Countries Modeled', 'Live Checker: 14 Regions', 'Deterministic + RAG Hybrid'],
     stack: ['Next.js 14', 'Neon (pgvector)', 'Clerk', 'Stripe', 'OpenAI'],
     url: 'https://borderless.ghulam-mustafa.com',
     image: '/projects/borderless.jpg',
@@ -302,16 +302,16 @@ export const projects: Project[] = [
   {
     slug: 'townshippulse',
     title: 'TownshipPulse — Autonomous Ops Copilot',
-    category: 'Smart Infrastructure · AI Vision',
+    category: 'Smart Infrastructure · AI Vision · Prototype Build',
     track: 'enterprise-rd',
     showOnHomepage: false,
     repoUrl: 'https://github.com/GhulamMustufa/townshippulse',
     problem:
-      'Large-scale master-planned townships face 72-hour lags between resident defect reports, duplicate contractor dispatches, and flood-risk escalation across thousands of acres.',
+      'Large-scale master-planned townships can face long lags between resident defect reports, duplicate contractor dispatches, and flood-risk escalation across thousands of acres.',
     solution:
-      'Engineered a 4-agent autonomous pipeline ingesting WhatsApp & Web PWA reports: multimodal Vision verifies defects, 50m Haversine clustering merges duplicates, live Open-Meteo radar escalates storm risks (>30mm/h), JKR Schedule of Rates auto-computes repair budgets, and Before/After Vision audits work before escrow release.',
+      'Built a working prototype of a 4-agent autonomous pipeline ingesting WhatsApp & Web PWA reports: multimodal Vision verifies defects, 50m Haversine clustering merges duplicates, live Open-Meteo radar flags storm risks (>30mm/h), JKR Schedule of Rates estimates repair budgets, and Before/After Vision checks completed work.',
     result:
-      'Replaced 72-hour manual triage with a 4-second autonomous pipeline modeled on 9,000+ acre Malaysian township topologies at under RM 100/month infrastructure cost.',
+      'Demonstrated a 4-second autonomous triage pipeline in the prototype, modeled on 9,000+ acre Malaysian township topologies at under RM 100/month infrastructure cost.',
     metrics: ['4s Autonomous Pipeline', '50m Spatial Deduplication', 'JKR Costing Engine', 'Playwright E2E Suite'],
     stack: ['Next.js', 'TypeScript', 'OpenAI Vision', 'Gemini Flash', 'Neon PostgreSQL', 'Open-Meteo'],
     url: 'https://townshippulse.vercel.app',
@@ -415,11 +415,11 @@ export const skillGroups: SkillGroup[] = [
 /* 6 roles — Cloud Coherence and Independent Clients removed to match resume focus */
 export const experiences: Experience[] = [
   {
-    role: 'Senior Software Engineer (Contract/Consulting)',
-    company: 'Early-Stage Startups',
+    role: 'Founder & Lead Engineer',
+    company: 'GM Labs (founder-led studio)',
     period: 'Jun 2026 – Present',
-    mode: 'Contract / Consulting · Remote',
-    highlight: 'Architecting web apps, SaaS products, and AI integrations for growth businesses',
+    mode: 'Founder-led · Remote',
+    highlight: 'Building safe-AI products and selective client pilots for startups and founders',
     outcomes: [
       'Developing scalable web and mobile solutions using React, Next.js, Node.js, NestJS, TypeScript, and AWS.',
       'Integrating LLMs, RAG workflows, and custom AI APIs into existing product ecosystems.',
@@ -742,11 +742,11 @@ export const services: Service[] = [
     slug: 'llm-engineer',
     title: 'LLM Integration Engineer',
     description: 'Specialized in connecting Large Language Models to proprietary business logic.',
-    tags: ['LLMs', 'Function Calling', 'OpenAI API', 'GPT-4', 'Anthropic', 'Prompt Engineering', 'LangChain', 'Fine-tuning', 'Vector DBs', 'RAG'],
+    tags: ['LLMs', 'Function Calling', 'OpenAI API', 'GPT-4', 'Anthropic', 'Prompt Engineering', 'LangChain', 'Fine-Tuning Evaluation', 'Vector DBs', 'RAG'],
     icon: Sparkles,
     showOnHomepage: false,
     metricDrivenHeader: 'Bridging Large Language Models with business workflows.',
-    capabilities: ['Function Calling (Tool Use)', 'Context Window Optimization', 'Cost Management', 'Model Fine-tuning', 'Evaluation Pipelines'],
+    capabilities: ['Function Calling (Tool Use)', 'Context Window Optimization', 'Cost Management', 'Fine-Tuning Evaluation (RAG First)', 'Evaluation Pipelines'],
     caseStudySlugs: ['lumida-wealth'],
     faqs: [
       { question: 'Which LLMs do you work with?', answer: 'I primarily integrate OpenAI (GPT-4o), Anthropic (Claude 3.5 Sonnet), and Google (Gemini 1.5 Pro) depending on the specific cost and reasoning requirements of the task.' },

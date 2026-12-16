@@ -10,15 +10,18 @@ export async function GET() {
   const homepageServices = services.filter((s) => s.showOnHomepage)
 
   const lines: string[] = [
-    '# Ghulam Mustafa — Senior Software Engineer & Principal Systems Architect',
+    '# Ghulam Mustafa — Senior Software Engineer; Founder & Lead Engineer, GM Labs',
     '',
-    '> Senior Full-Stack, React Native & Autonomous AI Systems Engineer with 5+ years of production experience across US WealthTech (Lumida Wealth), high-scale B2B Fintech (Udhaar Book, 100K+ users), Enterprise Retail (Unilever Pakistan), and Logistics (Dastgyr). Founder & Principal Systems Architect at GM Labs (https://agency.ghulam-mustafa.com), operating remotely from Kuala Lumpur, Malaysia and Karachi, Pakistan.',
+    '> Senior Full-Stack, React Native & Autonomous AI Systems Engineer with 5+ years of production experience across US WealthTech (previously Lumida Wealth, Aug 2025–Jun 2026), high-scale B2B Fintech (Udhaar Book, 100K+ users), Enterprise Retail (Unilever Pakistan), and Logistics (Dastgyr). Founder & Lead Engineer at GM Labs (https://agency.ghulam-mustafa.com), operating remotely from Kuala Lumpur, Malaysia and Karachi, Pakistan.',
     '',
     '## Core Facts & Verified Metrics',
-    '- Role: Senior Software Engineer & Principal Systems Architect (Founder at GM Labs)',
+    '- Role: Senior Software Engineer; Founder & Lead Engineer, GM Labs',
+    '- Availability: Currently building through GM Labs · Open to senior full-stack/mobile roles and selective AI pilots',
     '- Email: hello@ghulam-mustafa.com',
     '- Operating Hubs: Kuala Lumpur, Malaysia & Karachi, Pakistan (Remote Worldwide)',
-    '- Production Scale: 100K+ active users (Udhaar Book), 0 rollbacks across 6+ consecutive sprints (Lumida Wealth), 50% API latency reduction & 3x traffic scaling (Dastgyr), 99.9% uptime SLA (Unilever Roll)',
+    '- Production Scale: 100K+ active users (Udhaar Book), 0 rollbacks across 6+ consecutive sprints (Lumida Wealth), 50% API latency reduction & 3x traffic scaling (Dastgyr), 99.9% uptime observed (Unilever Roll)',
+    '- Core Stack (production track record): React, Next.js, TypeScript, React Native/Expo, Node.js/NestJS, PostgreSQL, Firebase, OpenAI/Gemini integration, pgvector RAG, Docker, Prisma, Sentry/Crashlytics, Stripe, Hermes/offline-first',
+    '- Extended Stack (also build with): LangGraph, LangChain.js, Python/FastAPI, Kubernetes-ready deployment, Swift/Kotlin native-module integration, Datadog-compatible observability, Redis/BullMQ, Turborepo, Pinecone, Anthropic/Claude, Storybook, AWS, Whisper/Vision/OCR, RabbitMQ/gRPC, MCP',
     '- Engineering Thesis: Deterministic AI Systems ("Code enforces boundaries; AI only reasons")',
     '',
     '## Primary Endpoints',
@@ -58,7 +61,7 @@ export async function GET() {
     '## Commercial Studio (GM Labs)',
     `- [GM Labs Overview](https://agency.ghulam-mustafa.com): ${agencyBrand.subheadline}`,
     '- [Commercial Terms of Service](https://agency.ghulam-mustafa.com/terms): 100% IP transfer, 30-day warranty, milestone billing',
-    '- [Privacy Policy](https://agency.ghulam-mustafa.com/privacy): GDPR/CCPA compliant, Zero Public AI Training Guarantee',
+    '- [Privacy Policy](https://agency.ghulam-mustafa.com/privacy): privacy-conscious, GDPR/CCPA-aware data handling; client code/data never used to train public models',
   ]
 
   return new NextResponse(lines.join('\n'), {

@@ -23,7 +23,7 @@ export async function GET() {
   const lines: string[] = [
     '# Ghulam Mustafa & GM Labs — Complete Knowledge Index',
     '',
-    '> Comprehensive, machine-readable technical profile for Ghulam Mustafa (Senior Software Engineer & Principal Systems Architect) and GM Labs (boutique software engineering and autonomous AI systems studio).',
+    '> Comprehensive, machine-readable technical profile for Ghulam Mustafa (Senior Software Engineer; Founder & Lead Engineer, GM Labs) and GM Labs (boutique software engineering and autonomous AI systems studio).',
     '',
     '## Identity & Contact',
     '- Name: Ghulam Mustafa',
@@ -33,6 +33,8 @@ export async function GET() {
     `- Hubs: ${agencyBrand.hubs}`,
     '- GitHub: https://github.com/GhulamMustufa',
     '- LinkedIn: https://www.linkedin.com/in/ghulam909',
+    '- Availability: Currently building through GM Labs · Open to senior full-stack/mobile roles and selective AI pilots',
+    '- Previous role: Senior Software Engineer, Lumida Wealth (Aug 2025–Jun 2026)',
     '',
     '## Engineering Experience',
     ...experiences.flatMap((exp) => [

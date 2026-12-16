@@ -34,7 +34,7 @@ export function HeroSection() {
               style={{ background: 'var(--color-accent-green-text)' }}
               aria-hidden="true"
             />
-            ● AVAILABLE FOR SENIOR ENGINEERING ROLES
+            ● Currently building through GM Labs · Open to senior full-stack/mobile roles and selective AI pilots
           </span>
         </motion.div>
 
@@ -66,23 +66,52 @@ export function HeroSection() {
             {/* CTAs */}
             <motion.div variants={fadeInUp} className="mt-8 flex flex-wrap items-center gap-3">
               <a
+                href="/resume.pdf"
+                download="Ghulam_Mustafa_Resume.pdf"
+                onClick={() => track('For Employers - Download CV')}
+                className="accent-button inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold"
+              >
+                For employers — CV
+                <Download size={15} />
+              </a>
+              <a
+                href="https://agency.ghulam-mustafa.com"
+                onClick={() => track('For Founders - GM Labs')}
+                className="subtle-button inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold"
+              >
+                For founders — GM Labs
+                <ArrowRight size={15} />
+              </a>
+              <a
                 href="#projects"
                 onClick={() => track('Click View Projects')}
-                className="accent-button inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold"
+                className="subtle-button inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold"
               >
                 View Projects
                 <ArrowRight size={15} />
               </a>
-              <a
-                href="/resume.pdf"
-                download="Ghulam_Mustafa_Resume.pdf"
-                onClick={() => track('Download CV')}
-                className="subtle-button inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold"
-              >
-                Download CV
-                <Download size={15} />
-              </a>
             </motion.div>
+            <motion.p variants={fadeInUp} className="mt-4 text-sm" style={{ color: 'var(--color-text-muted)' }}>
+              Founders: start with the{' '}
+              <a
+                href="https://agency.ghulam-mustafa.com"
+                onClick={() => track('Pilot Strip - GM Labs')}
+                className="font-semibold underline underline-offset-4"
+                style={{ color: 'var(--color-accent-blue-text)' }}
+              >
+                Safe AI Pilot — 7 days, fixed scope, USD 750–1,500
+              </a>{' '}
+              via GM Labs, or grab the{' '}
+              <a
+                href="https://agency.ghulam-mustafa.com/checklist"
+                onClick={() => track('Pilot Strip - Checklist')}
+                className="font-semibold underline underline-offset-4"
+                style={{ color: 'var(--color-accent-blue-text)' }}
+              >
+                free Safe AI Launch Checklist
+              </a>
+              .
+            </motion.p>
           </div>
 
           {/* Photo */}

@@ -9,7 +9,7 @@ type Props = {
 export async function generateMetadata({ params }: Props) {
   const { domain } = await params;
   return {
-    title: `Technical Audit: ${domain} | Ghulam Mustafa`,
+    title: `Technical Audit: ${domain}`,
     description: `A custom Google PageSpeed performance audit for ${domain}.`,
     robots: {
       index: false,
