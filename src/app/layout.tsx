@@ -85,7 +85,7 @@ function buildJsonLd(isAgency: boolean) {
         logo: 'https://agency.ghulam-mustafa.com/logo.png',
         image: 'https://agency.ghulam-mustafa.com/og-image.jpg',
         description:
-          'Built for startups and growth-stage teams: production web platforms, mission-critical mobile apps, and deterministic AI systems.',
+          'Mobile apps, web products and AI features for startups and growth-stage teams. You work with the founder directly.',
         email: 'hello@ghulam-mustafa.com',
         founder: {
           '@type': 'Person',
@@ -94,7 +94,7 @@ function buildJsonLd(isAgency: boolean) {
         },
         areaServed: 'Worldwide',
         serviceType: [
-          'Autonomous AI Development',
+          'AI Agent Development',
           'Cross-Platform Mobile App Engineering',
           'SaaS Web Application Architecture',
           'Cloud Infrastructure & API Design',
@@ -113,7 +113,7 @@ function buildJsonLd(isAgency: boolean) {
         alternateName: 'GhulamMustufa',
         jobTitle: 'Senior Software Engineer; Founder & Lead Engineer, GM Labs',
         description:
-          'Senior Software Engineer building production-grade SaaS, React Native mobile apps, distributed backends, and deterministic AI systems.',
+          'Senior full-stack and mobile engineer. React, React Native, Node.js and AI features with code checks and human approval. Previously Lumida Wealth; founder of GM Labs.',
         image: 'https://ghulam-mustafa.com/photo.jpg',
         url: SITE_URL,
         email: 'hello@ghulam-mustafa.com',
@@ -135,7 +135,7 @@ function buildJsonLd(isAgency: boolean) {
           'NestJS',
           'PostgreSQL',
           'pgvector RAG',
-          'Deterministic AI Guardrails',
+          'AI Evals and Human Approval',
           'Docker',
           'Prisma',
           'Sentry',

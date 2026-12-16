@@ -43,7 +43,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
   const tabs: { key: FilterKey; label: string }[] = [
     { key: 'all', label: `All Systems (${counts.all})` },
     { key: 'client', label: `Enterprise & Client (${counts.client})` },
-    { key: 'ai-systems', label: `Autonomous AI (${counts['ai-systems']})` },
+    { key: 'ai-systems', label: `AI products (${counts['ai-systems']})` },
     { key: 'enterprise-rd', label: `Ops & GovTech R&D (${counts['enterprise-rd']})` },
   ]
 
@@ -74,7 +74,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
           Production Case Studies &amp; AI R&amp;D Systems
         </h1>
         <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-          Complete archive of enterprise mobile platforms, distributed SaaS backends, and deterministic AI architectures engineered for scale, security, and verifiable reliability.
+          Everything here shipped or runs live. Client work first, then my own AI products — numbers included where I have them.
         </p>
 
         {/* Filter Chips */}

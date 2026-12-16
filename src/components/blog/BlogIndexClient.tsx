@@ -11,7 +11,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
   const [pillar, setPillar] = useState<FilterOption>('All')
   const [query, setQuery] = useState('')
 
-  const pillars: FilterOption[] = ['All', 'Autonomous AI', 'Fintech & Security', 'Mobile & Cloud']
+  const pillars: FilterOption[] = ['All', 'AI Systems', 'Fintech & Security', 'Mobile & Cloud']
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -50,7 +50,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
           Architecture Notes &amp; Production Benchmarks
         </h1>
         <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-          First-hand engineering breakdowns on deterministic AI guardrails, financial ledger invariants, sandboxed code verification, and scaling React Native to 100K+ users.
+          Notes from building the stuff: keeping AI out of the ledger, checking agent output, and scaling React Native to 100K+ users.
         </p>
 
         {/* Controls */}
@@ -213,7 +213,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
             Want one safe AI workflow shipped in 7 days?
           </h3>
           <p className="mt-1 text-sm" style={{ color: 'var(--color-text-muted)' }}>
-            GM Labs Safe AI Pilot: fixed scope, USD 750–1,500, guardrails, evals and human approval built in. Book a 15-min fit call.
+            GM Labs Safe AI Pilot: fixed scope, USD 750–1,500, checks, evals and human approval included. Book a 15-min fit call.
           </p>
         </div>
 

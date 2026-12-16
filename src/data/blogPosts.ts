@@ -7,7 +7,7 @@ export const blogPosts: BlogPost[] = [
     subtitle:
       'Keep AI strictly in the draft layer while TypeScript and PostgreSQL enforce double-entry accounting rules (Debits == Credits).',
     description:
-      'A practical guide for AI accounting software: let AI suggest entries from messy documents, while deterministic code checks every balance and audit rule.',
+      'A practical guide for AI accounting software: let AI suggest entries from messy documents, while plain code checks every balance and audit rule.',
     pillar: 'Fintech & Security',
     publishedAt: '2026-12-07',
     updatedAt: '2026-12-16',
@@ -138,7 +138,7 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
       },
       {
         question: 'What should the AI be allowed to write directly?',
-        answer: 'Only draft proposals in a staging table: vendor, date, category, and amounts as structured data. Posted ledger rows should be written by deterministic backend code after validation, so a model mistake becomes a rejected draft instead of corrupted books.',
+        answer: 'Only draft proposals in a staging table: vendor, date, category, and amounts as structured data. Posted ledger rows should be written by ordinary backend code after validation, so a model mistake becomes a rejected draft instead of corrupted books.',
       },
       {
         question: 'How does this apply outside accounting?',
@@ -153,7 +153,7 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
       'Route routine AI work automatically while pausing blurry, uncertain, or unusual items for fast 1-click human approval.',
     description:
       'How to add human-in-the-loop review queues to AI business tools: combining certainty thresholds with clear rule checks and avoiding reviewer fatigue.',
-    pillar: 'Autonomous AI',
+    pillar: 'AI Systems',
     publishedAt: '2026-12-07',
     updatedAt: '2026-12-16',
     readingTime: '5 min read',
@@ -274,7 +274,7 @@ export function routeItem(item: {
       'Lessons from an 80% recovery rate on a 10-case broken-repo benchmark using isolated Docker checks—and where build checks fall short.',
     description:
       'Why AI coding tools still fail on broken local builds, how sandboxed Docker verification proves fixes safely, and the real limits of build-only checks.',
-    pillar: 'Autonomous AI',
+    pillar: 'AI Systems',
     publishedAt: '2026-12-07',
     updatedAt: '2026-12-16',
     readingTime: '6 min read',
@@ -387,7 +387,7 @@ return { fixed: false, reason: 'retry budget exhausted' }`,
     slug: 'pre-llm-deterministic-gates-stop-prompt-injection',
     title: 'Stopping Prompt Injection & Hallucinations With Pre-LLM Gates',
     subtitle:
-      'How deterministic TypeScript rules filter bad inputs before AI runs—and why rule filters still need backup layers.',
+      'How plain TypeScript rules filter bad inputs before AI runs—and why rule filters still need backup layers.',
     description:
       'A practical security guide for AI pipelines: block known bad inputs in TypeScript before calling the AI, force honest MAYBE states, and verify output claims.',
     pillar: 'Fintech & Security',
@@ -453,7 +453,7 @@ return { fixed: false, reason: 'retry budget exhausted' }`,
         heading: 'Limitations of Rule-Based Prompt-Injection Filters',
         paragraphs: [
           'Rule-based filters are fast and predictable, but they are not silver bullets. Attackers can disguise malicious instructions using encoded text, foreign languages, indirect metaphors, or brand-new phrasing that a static keyword list has never seen.',
-          'Treat deterministic gates as your outer fence, not your whole security model: always restrict what tools the AI is allowed to call, keep sensitive secrets out of the prompt, and verify outputs before acting on them.',
+          'Treat these code gates as your outer fence, not your whole security model: always restrict what tools the AI is allowed to call, keep sensitive secrets out of the prompt, and verify outputs before acting on them.',
         ],
       },
       {
@@ -510,7 +510,7 @@ export function preLlmGate(input: string): { ok: boolean; reason?: string } {
       'Why an AI pipeline scored 96.4% on 28 tests, dropped to 80.0% on 125 cases, and how to test prompts reliably.',
     description:
       'How to build Golden Benchmark Suites for AI workflows—and the real statistical limits of tiny test sets using actual v1 (28-case) vs. v2.0 (125-case) eval data.',
-    pillar: 'Autonomous AI',
+    pillar: 'AI Systems',
     publishedAt: '2026-12-07',
     updatedAt: '2026-12-16',
     readingTime: '6 min read',

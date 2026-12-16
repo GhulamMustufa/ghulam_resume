@@ -9,7 +9,7 @@ import { legacyServiceRedirects } from '@/data/legacyServiceRedirects'
 
 const pilotProcess = [
   { step: 'Fit call + fixed scope', detail: 'A 15-min call to agree one workflow, success criteria and a fixed price before any code is written.' },
-  { step: 'Build with guardrails & evals', detail: 'Deterministic checks around the AI: AI suggests, code checks, a human approves. Evals run in CI.' },
+  { step: 'Build with checks & evals', detail: 'AI suggests, code checks, a human approves. Evals run in CI.' },
   { step: 'Handover + measure', detail: 'Production deploy, documentation, and measured results against the agreed criteria.' },
 ]
 
@@ -24,12 +24,12 @@ export const serviceHubs: Service[] = [
     slug: 'react-native-development',
     title: 'React Native Development — Senior Engineer for iOS & Android',
     description:
-      'Hire a senior React Native developer (Expo, Hermes, offline-first) who shipped mobile apps for 100K+ users at Udhaar Book and 0-rollback releases at Lumida Wealth. Freelance, expert and consultant engagements.',
+      'Senior React Native developer (Expo, Hermes, offline-first). Udhaar Book at 100K+ users, zero rollbacks at Lumida Wealth. Freelance and consultant engagements.',
     tags: ['React Native', 'Expo', 'Hermes', 'Offline-First', 'iOS', 'Android', 'TypeScript', 'Firebase'],
     icon: Smartphone,
     metricDrivenHeader: 'Shipped mobile apps for 100K+ users',
     intro:
-      'I am Ghulam Mustafa, a senior React Native engineer with 5+ years shipping production iOS and Android apps from one TypeScript codebase. My mobile work includes Udhaar Book (100K+ users, offline-first sync for low-connectivity markets) and Lumida Wealth (US WealthTech, 0 rollbacks across 6+ sprints). If you need a freelance React Native developer, a performance expert, or a consultant to lead your mobile architecture, this page covers how I work and what it costs to start.',
+      'I am Ghulam Mustafa, a senior React Native engineer with 5+ years shipping production iOS and Android apps from one TypeScript codebase. Most of my mobile work was for users on cheap phones and weak networks, so offline sync and startup time are where I start. Udhaar Book runs at 100K+ users that way; Lumida Wealth shipped 6+ sprints with zero rollbacks. If you need a freelance React Native developer or a performance fix, here is how I work and what it costs to start.',
     proof: [
       { value: '100K+ users', label: 'Udhaar Book mobile app' },
       { value: '0 rollbacks', label: '6+ consecutive sprints, Lumida Wealth' },
@@ -65,7 +65,7 @@ export const serviceHubs: Service[] = [
     icon: Globe,
     metricDrivenHeader: 'Fast, SEO-ready Next.js SaaS frontends',
     intro:
-      'I build Next.js and React frontends for SaaS products where speed and search visibility decide revenue: App Router architecture, Server Components, streaming, and metadata done properly. My production background spans US WealthTech (Lumida Wealth), B2B fintech at 100K+ users (Udhaar Book), enterprise retail (Unilever) and logistics (Dastgyr). Hire me as a freelance Next.js developer, a React frontend engineer, or a performance consultant for an existing app.',
+      'I build Next.js and React frontends for SaaS products. My bias: server-render the pages Google and buyers see, keep the app itself fast, and do metadata properly the first time. Background: Lumida Wealth, Udhaar Book at 100K+ users, Unilever, Dastgyr. Hire me as a freelance Next.js developer, a React frontend engineer, or a performance consultant for an existing app.',
     proof: [
       { value: '0 rollbacks', label: '6+ sprints, Lumida Wealth web platform' },
       { value: '100K+ users', label: 'Products served across fintech & retail' },
@@ -100,7 +100,7 @@ export const serviceHubs: Service[] = [
     icon: Server,
     metricDrivenHeader: '50% faster APIs at 10K+ daily orders',
     intro:
-      'I design and build Node.js backends that stay boring under load: typed APIs, PostgreSQL schemas that protect invariants, queues for slow work, and observability from day one. At Dastgyr I cut API latency 50% while handling 10K+ daily orders; at Udhaar Book the backend served 100K+ users. Hire me as a freelance NestJS developer, a Node.js API developer, or a PostgreSQL architect for a focused backend engagement.',
+      'I build Node.js backends that stay boring under load — that is a compliment. Typed APIs, PostgreSQL schemas that protect your data, queues for slow work, logs from day one. At Dastgyr I cut API latency 50% while handling 10K+ daily orders; at Udhaar Book the backend served 100K+ users. Hire me as a freelance NestJS developer, a Node.js API developer, or a PostgreSQL architect for a focused backend engagement.',
     proof: [
       { value: '50% faster APIs', label: 'Dastgyr logistics platform' },
       { value: '10K+ daily orders', label: 'Production throughput handled' },
@@ -135,7 +135,7 @@ export const serviceHubs: Service[] = [
     icon: Layers,
     metricDrivenHeader: 'Idea to production SaaS, one senior engineer',
     intro:
-      'I take SaaS products from idea to production as a single senior full-stack engineer: Next.js frontend, Node/NestJS API, PostgreSQL, auth, Stripe billing and deployment — no handoffs, no agency telephone game. My own product Borderless AI is live in production, and I have shipped inside fintech, retail and logistics teams for 5+ years. If you are a founder who needs a startup MVP developer or a B2B SaaS developer for hire, start with a fixed-scope first slice.',
+      'One senior engineer, idea to production: Next.js frontend, Node/NestJS API, PostgreSQL, auth, Stripe, deployment. No handoffs, no agency telephone game. My honest advice is usually to cut the first version in half. My own product Borderless AI is live in production, and I have shipped inside fintech, retail and logistics teams for 5+ years. If you are a founder who needs a startup MVP developer or a B2B SaaS developer for hire, start with a fixed-scope first slice.',
     proof: [
       { value: 'Live SaaS', label: 'Borderless AI in production' },
       { value: '100K+ users', label: 'Largest product served' },
@@ -165,12 +165,12 @@ export const serviceHubs: Service[] = [
     slug: 'ai-llm-rag-development',
     title: 'AI / LLM / RAG Development — Safe AI Features for Products',
     description:
-      'Freelance AI engineer for LLM integration, RAG with pgvector, OpenAI/Gemini APIs and custom chatbots — with deterministic guardrails, evals and human approval. Safe AI Pilot in 7 days, USD 750–1,500.',
+      'Freelance AI engineer for LLM integration, RAG with pgvector, OpenAI/Gemini APIs and chatbots — with code checks, evals and human approval. Safe AI Pilot in 7 days, USD 750–1,500.',
     tags: ['LLM Integration', 'RAG', 'pgvector', 'OpenAI', 'Gemini', 'AI Chatbot', 'Evals', 'Guardrails'],
     icon: Workflow,
     metricDrivenHeader: 'AI suggests, code checks, human approves',
     intro:
-      'I add AI features to real products without the hallucination roulette: retrieval over your data (RAG with pgvector), deterministic gates before and after the model, eval suites in CI, and human approval where stakes are high. Borderless AI (live RAG SaaS) and OmniBid (eval-gated claim checking: 96.4% on 28 cases, 80% on a harder 125-case suite) are my public proof. Hire me as a freelance AI engineer, OpenAI API developer, RAG developer or LLM integration consultant — usually starting with the 7-day Safe AI Pilot.',
+      'I add AI features to real products without the hallucination roulette: search over your data (RAG with pgvector), code checks before and after the model, evals in CI, human approval where stakes are high. The model is the easy part; the checks are the product. Borderless AI (live RAG SaaS) and OmniBid (eval-gated claim checking: 96.4% on 28 cases, 80% on a harder 125-case suite) are my public proof. Hire me as a freelance AI engineer, OpenAI API developer, RAG developer or LLM integration consultant — usually starting with the 7-day Safe AI Pilot.',
     proof: [
       { value: 'Live RAG SaaS', label: 'Borderless AI, 14-region checker' },
       { value: '125-case evals', label: 'OmniBid benchmark suite in CI' },
@@ -179,7 +179,7 @@ export const serviceHubs: Service[] = [
     capabilities: [
       'RAG pipelines: chunking, embeddings, pgvector search, citations',
       'OpenAI/Gemini integration with structured outputs and tool calling',
-      'Deterministic guardrails: pre-LLM gates, schema validation, claim checks',
+      'Code checks: filters before the model, schema validation, claim checks',
       'Eval suites and regression benchmarks wired into CI',
       'Custom AI chatbots and support copilots over your documents',
       'Human-in-the-loop review queues with confidence thresholds',
@@ -190,30 +190,30 @@ export const serviceHubs: Service[] = [
     relatedBlogSlugs: ['golden-benchmark-suites-for-production-ai-agents', 'pre-llm-deterministic-gates-stop-prompt-injection'],
     process: pilotProcess,
     faqs: [
-      { question: 'How do you stop the AI from hallucinating?', answer: 'Layers: retrieval with citations, deterministic pre/post gates, structured-output validation, eval suites that fail CI on regression, and human approval for high-stakes actions. No single trick — a system.' },
-      { question: 'What is the Safe AI Pilot?', answer: 'One AI workflow added to your product in 7 days, fixed scope, USD 750–1,500 depending on scope, with guardrails, evals and human approval built in from day one. Book a 15-min fit call to scope it.' },
+      { question: 'How do you stop the AI from hallucinating?', answer: 'Layers, not a trick: retrieval with citations, code checks before and after the model, structured-output validation, evals that fail CI on regression, and human approval for high-stakes actions.' },
+      { question: 'What is the Safe AI Pilot?', answer: 'One AI workflow in your product in 7 days, fixed scope, USD 750–1,500 depending on scope, with code checks, evals and human approval included. Book a 15-min fit call to scope it.' },
       { question: 'Which models and vector stores do you use?', answer: 'OpenAI and Gemini in production today; pgvector on PostgreSQL by default so your data stays in one system. I also build with Anthropic/Claude, LangChain.js and Pinecone when a project calls for them.' },
       { question: 'Can you build a chatbot over our documents?', answer: 'Yes — ingestion, chunking, retrieval with source citations, and a review queue for low-confidence answers, so support teams trust what it says.' },
-      { question: 'Do you fine-tune models?', answer: 'Rarely the right first step. Retrieval, prompts, guardrails and evals solve most product problems faster and cheaper; fine-tuning is available as an extended-stack option when data and volume justify it.' },
+      { question: 'Do you fine-tune models?', answer: 'Rarely the right first step. Retrieval, prompts, checks and evals solve most product problems faster and cheaper; fine-tuning is an also-build-with option when data and volume justify it.' },
     ],
   },
   {
     slug: 'ai-automation-agents',
     title: 'AI Automation & Agents — Workflows With Human Approval',
     description:
-      'AI automation developer for agentic workflows: document processing, support triage, lead enrichment and internal copilots — deterministic gates, evals and human-in-the-loop approval built in.',
+      'AI automation developer for agent workflows: document processing, support triage, lead enrichment — code checks, evals and human approval built in.',
     tags: ['AI Agents', 'Workflow Automation', 'Human-in-the-Loop', 'LLM Workflows', 'MCP', 'Evals'],
     icon: Cpu,
     metricDrivenHeader: 'Agents that ask before they act',
     intro:
-      'I build AI automation that operations teams can trust: agents that read, draft and prepare — then stop for human approval before anything irreversible happens. My public work includes DevFix (AI code-fix agent with verification gates) and agentic CRM/banking-statement processing with queues and audit trails. If you need a freelance AI agent developer or workflow automation engineer, we start with one workflow, measured, in a 7-day pilot.',
+      'I build AI automation that operations teams can trust: agents that read, draft and prepare — then stop for human approval before anything irreversible happens. My public work includes DevFix (AI code-fix tool that proves its fixes) and banking-statement processing with queues and audit trails. If a workflow cannot be checked, I will tell you not to automate it yet. If you need a freelance AI agent developer or workflow automation engineer, we start with one workflow, measured, in a 7-day pilot.',
     proof: [
       { value: 'Eval-gated', label: 'Verification before action (DevFix)' },
       { value: 'Human approval', label: 'Confidence queues, audit trails' },
       { value: '7-day pilot', label: 'One workflow, fixed scope' },
     ],
     capabilities: [
-      'Agentic workflows: plan → tool calls → verification → approval',
+      'Agent workflows: plan, tool calls, verification, approval',
       'Document processing: extraction, classification, statement parsing',
       'Support/ops triage agents with confidence-based routing',
       'Lead enrichment and CRM automation with audit logs',
@@ -227,7 +227,7 @@ export const serviceHubs: Service[] = [
     process: pilotProcess,
     faqs: [
       { question: 'What kinds of workflows can AI automation handle?', answer: 'Document intake, support triage, data enrichment, report drafting, code repair — anything with a clear input, a checkable output, and a human who can approve exceptions.' },
-      { question: 'How do you keep agents from doing damage?', answer: 'Deterministic gates, least-privilege tools, confidence thresholds, human approval for irreversible actions, and full audit logs. The agent proposes; your rules dispose.' },
+      { question: 'How do you keep agents from doing damage?', answer: 'Code checks, least-privilege tools, confidence thresholds, human approval for anything irreversible, and full audit logs. The agent proposes; your rules decide.' },
       { question: 'How long does a first automation take?', answer: 'One workflow in the 7-day Safe AI Pilot (USD 750–1,500 fixed scope), measured against agreed accuracy and time-saved criteria before expanding.' },
       { question: 'Can agents connect to our existing tools?', answer: 'Yes — APIs, webhooks, databases and MCP servers. I integrate with your stack rather than asking you to replace it.' },
     ],
@@ -241,7 +241,7 @@ export const serviceHubs: Service[] = [
     icon: Database,
     metricDrivenHeader: 'Money systems with invariants, not vibes',
     intro:
-      'I architect fintech and multi-tenant SaaS where correctness is the feature: double-entry ledgers with balance invariants, tenant isolation, idempotent payments and audit trails — with AI kept outside the money path. Proof: Udhaar Book (100K+ users, B2B fintech), Lumida Wealth (US WealthTech, 0 rollbacks across 6+ sprints), Dastgyr (10K+ daily orders, 50% faster APIs). Hire me for fintech app development, multi-tenant architecture, or Stripe integration done properly.',
+      'In fintech, correctness is the feature. Double-entry ledgers, tenant isolation, payments that are safe to retry, audit trails — and AI kept outside the money path, always. Proof: Udhaar Book (100K+ users, B2B fintech), Lumida Wealth (US WealthTech, 0 rollbacks across 6+ sprints), Dastgyr (10K+ daily orders, 50% faster APIs). Hire me for fintech app development, multi-tenant architecture, or Stripe integration done properly.',
     proof: [
       { value: '100K+ users', label: 'Udhaar Book B2B fintech' },
       { value: '0 rollbacks', label: 'Lumida Wealth releases' },
@@ -254,14 +254,14 @@ export const serviceHubs: Service[] = [
       'KYC/AML-aware flows and privacy-conscious data handling (GDPR/CCPA-aware)',
       'Reconciliation jobs and financial audit trails',
       'React Native fintech apps with offline-first sync',
-      'Deterministic gates so AI never directly mutates money',
+      'Code gates so AI never directly mutates money',
       'Load and latency work for transaction-heavy APIs',
     ],
     caseStudySlugs: ['udhaar-book', 'lumida-wealth', 'dastgyr'],
     relatedBlogSlugs: ['why-ai-must-never-mutate-a-financial-ledger'],
     process: standardProcess,
     faqs: [
-      { question: 'Can AI be used safely in a fintech product?', answer: 'Yes, outside the ledger: AI reads, explains and drafts; deterministic code validates and posts. My blog post on ledger invariants explains the boundary I implement.' },
+      { question: 'Can AI be used safely in a fintech product?', answer: 'Yes, outside the ledger: AI reads, explains and drafts; plain code validates and posts. I wrote up that boundary on the blog.' },
       { question: 'How do you handle multi-tenancy?', answer: 'Tenant-scoped data access enforced in code and schema, role-based permissions, per-tenant limits and audit logs — tested with cross-tenant access cases, not assumed.' },
       { question: 'Stripe integration pitfalls you avoid?', answer: 'Non-idempotent webhooks, trusting client-side amounts, missing reconciliation, and trial/dunning edge cases. I build webhook handlers that are safe to replay.' },
       { question: 'Do you work with existing fintech codebases?', answer: 'Yes — audit first (invariants, tenant isolation, payment flows), fix the riskiest gaps, then ship features in weekly increments.' },
@@ -276,7 +276,7 @@ export const serviceHubs: Service[] = [
     icon: Code,
     metricDrivenHeader: 'Senior engineer, founder-led, direct access',
     intro:
-      'I am Ghulam Mustafa, a senior full-stack and mobile engineer with 5+ years across US WealthTech (Lumida Wealth), B2B fintech at 100K+ users (Udhaar Book), enterprise retail (Unilever) and logistics (Dastgyr). I now build safe-AI products through GM Labs, my founder-led studio, while exploring my next senior full-time role — and I take selective client pilots. Whether you are hiring a remote senior engineer, a freelance software architect, or a fractional technical lead, you work directly with me.',
+      'I am Ghulam Mustafa, senior full-stack and mobile engineer, 5+ years: Lumida Wealth, Udhaar Book at 100K+ users, Unilever, Dastgyr. I now run GM Labs and take selective AI pilots while exploring my next senior full-time role. Whether you are hiring a remote senior engineer, a freelance software architect, or a fractional technical lead, you work directly with me.',
     proof: [
       { value: '5+ years', label: 'Production web, mobile & AI' },
       { value: '100K+ users', label: 'Largest product served' },
@@ -318,9 +318,9 @@ const variantBody: Record<string, string> = {
   'full-stack-saas-mvp-development':
     'This is covered by the full-stack SaaS practice above: one senior engineer across frontend, API, database, billing and deployment, starting with the smallest sellable slice at a fixed price.',
   'ai-llm-rag-development':
-    'This is covered by the safe-AI practice above: RAG with citations, deterministic guardrails, eval suites in CI and human approval — usually starting with the 7-day Safe AI Pilot (USD 750–1,500).',
+    'This is covered by the safe-AI practice above: RAG with citations, code checks, evals in CI and human approval — usually starting with the 7-day Safe AI Pilot (USD 750–1,500).',
   'ai-automation-agents':
-    'This is covered by the AI automation practice above: agents that prepare and propose, deterministic gates that check, and humans who approve — measured on one workflow first.',
+    'This is covered by the AI automation practice above: agents that prepare and propose, code checks that verify, and humans who approve — measured on one workflow first.',
   'fintech-saas-architecture':
     'This is covered by the fintech architecture practice above: ledger invariants, tenant isolation, idempotent Stripe flows and audit trails, proven at 100K+ users with 0-rollback releases.',
   'hire-senior-software-engineer':

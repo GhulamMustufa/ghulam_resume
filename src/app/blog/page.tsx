@@ -3,14 +3,14 @@ import { blogPosts } from '@/data/blogPosts'
 import { BlogIndexClient } from '@/components/blog/BlogIndexClient'
 
 export const metadata: Metadata = {
-  title: 'Engineering Blog & AI Architecture Notes',
+  title: 'Blog — AI Checks, Ledgers, React Native at Scale',
   description:
-    'Technical deep-dives on deterministic AI guardrails, financial ledger invariants, sandboxed coding agents, prompt-injection defense, and scaling React Native to 100K+ users.',
+    'Notes from production: keeping AI out of financial ledgers, checking agent output, prompt-injection defence, and React Native at 100K+ users.',
   alternates: {
     canonical: '/blog',
   },
   openGraph: {
-    title: 'Engineering Blog & AI Architecture Notes | Ghulam Mustafa',
+    title: 'Blog | Ghulam Mustafa',
     description:
       'Production architecture patterns, benchmarks, and postmortems from Ghulam Mustafa & GM Labs.',
     url: 'https://ghulam-mustafa.com/blog',

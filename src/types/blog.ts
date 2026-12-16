@@ -1,4 +1,4 @@
-export type BlogPillar = 'Autonomous AI' | 'Fintech & Security' | 'Mobile & Cloud'
+export type BlogPillar = 'AI Systems' | 'Fintech & Security' | 'Mobile & Cloud'
 
 export interface BlogSection {
   id: string

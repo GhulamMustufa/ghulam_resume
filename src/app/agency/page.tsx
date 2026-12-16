@@ -39,10 +39,10 @@ const serviceIcons = {
 export default function AgencyHomePage() {
   const [copiedEmail, setCopiedEmail] = useState(false)
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0)
-  const [selectedProjectType, setSelectedProjectType] = useState('Autonomous AI & Agents')
+  const [selectedProjectType, setSelectedProjectType] = useState('AI Agents & Workflows')
 
   const projectTypes = [
-    'Autonomous AI & Agents',
+    'AI Agents & Workflows',
     'React Native Mobile App',
     'Full-Stack Cloud SaaS',
     'Latency & Architecture Audit',
@@ -106,7 +106,7 @@ export default function AgencyHomePage() {
 
           {/* Subheadline */}
           <p className="mt-4 sm:mt-6 text-sm sm:text-base lg:text-lg text-[var(--color-text-secondary)] leading-relaxed max-w-2xl">
-            One AI workflow in your product. Fixed scope, <strong className="text-[var(--color-text-main)]">USD 750–1,500</strong>, guardrails + evals + human approval. Founder-led.
+            One AI workflow in your product. Fixed scope, <strong className="text-[var(--color-text-main)]">USD 750–1,500</strong>, code checks + evals + human approval. Built by me, not handed off.
           </p>
           <div className="mt-8 w-full max-w-2xl"><GateRail /></div>
 
@@ -193,11 +193,11 @@ export default function AgencyHomePage() {
               PROVEN PRODUCTION TRACK RECORD
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
-              Enterprise Systems Led by Our Founder
+              Work I have already shipped
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md">
-            Anonymized benchmarks from mission-critical platforms architected by Ghulam Mustafa prior to and alongside GM Labs.{' '}
+            Real products, real numbers — from my time at Lumida Wealth, Udhaar Book, Dastgyr and Unilever.{' '}
             <a href="https://ghulam-mustafa.com/projects" target="_blank" rel="noopener noreferrer" className="font-semibold text-[var(--color-accent-text)] hover:text-[var(--color-accent-text)] underline underline-offset-4">
               Full project case studies
             </a>
@@ -246,7 +246,7 @@ export default function AgencyHomePage() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md">
-            Start on Day 1 with verified guardrails, ledger invariants, and RAG architectures—cutting AI delivery cycles in half.
+            Start from patterns I have already built and tested, instead of a blank page.
           </p>
         </div>
 
@@ -312,7 +312,7 @@ export default function AgencyHomePage() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
           <div>
             <p className="text-xs sm:text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">
-              OUR CAPABILITIES
+              WHAT I BUILD
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold text-[var(--color-text-main)] tracking-tight">
               Core Practice Areas
@@ -394,7 +394,7 @@ export default function AgencyHomePage() {
                 With 5+ years shipping high-scale software across fintech, B2B marketplaces, and wealth management platforms, Ghulam leads every GM Labs client engagement from initial system architecture to production launch. No junior handoffs, no bureaucratic overhead.
               </p>
 
-              {/* Open-Source Autonomous Proof Points */}
+              {/* Open-source proof points */}
               <div className="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 text-left">
                 <a
                   href="https://devfix.ghulam-mustafa.com"
@@ -451,7 +451,7 @@ export default function AgencyHomePage() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md">
-            Clear scopes, fixed milestones, and dedicated sprint capacity tailored to your growth stage.
+            Fixed scope first. Bigger work only after the first piece proves itself.
           </p>
         </div>
 
@@ -505,7 +505,7 @@ export default function AgencyHomePage() {
       </section>
 
       {/* ─────────────────────────────────────────
-          6. HOW WE WORK (PROCESS)
+          6. HOW IT WORKS
       ───────────────────────────────────────── */}
       <section id="process" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
         <div className="mb-6 sm:mb-8 pb-3 border-b border-[var(--color-border)]">
@@ -549,7 +549,7 @@ export default function AgencyHomePage() {
               {[
                 'You have a live product or real users and want one AI workflow added safely',
                 'You want proof in 7 days before committing to a bigger AI build',
-                'You care about guardrails, evals and human approval — not demo magic',
+                'You want checks, evals and human approval — not demo magic',
                 'You want to work directly with the founder-engineer, no handoffs',
               ].map((item) => (
                 <div key={item} className="flex items-start gap-2 text-xs sm:text-sm text-[var(--color-text-secondary)]">
@@ -582,7 +582,7 @@ export default function AgencyHomePage() {
             <p className="text-xs font-mono font-bold text-[var(--color-accent-text)] uppercase tracking-widest mb-1">FREE LEAD MAGNET</p>
             <h3 className="text-lg sm:text-xl font-bold text-[var(--color-text-main)] tracking-tight">Safe AI Launch Checklist</h3>
             <p className="text-xs sm:text-sm text-[var(--color-text-muted)] mt-1 max-w-xl">
-              15 practical checks — guardrails, evals, human approval, cost/latency and privacy — before you ship AI to real users. Free, no email required.
+              15 practical checks — code checks, evals, human approval, cost/latency and privacy — before you ship AI to real users. Free, no email required.
             </p>
           </div>
           <a
@@ -658,10 +658,10 @@ export default function AgencyHomePage() {
               LET&apos;S COLLABORATE
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[var(--color-text-main)] tracking-tight">
-              Ready to Engineer Your Next Competitive Advantage?
+              Tell me what you are building.
             </h2>
             <p className="text-xs sm:text-sm md:text-base text-[var(--color-text-secondary)] leading-relaxed">
-              Whether you need to ship a new product from scratch, integrate deterministic AI workflows, or scale an existing codebase, let&apos;s talk technical requirements.
+              A new product, an AI feature, or a codebase that has got slow — send the details and I will reply with next steps and a price range.
             </p>
             <p className="text-sm sm:text-base font-semibold text-[var(--color-text-main)]">
               Start small: Safe AI Pilot — 7 days, fixed scope, USD 750–1,500.
@@ -670,7 +670,7 @@ export default function AgencyHomePage() {
             {/* Interactive Scope Pre-Selection */}
             <div className="pt-3 pb-1">
               <p className="text-xs font-mono uppercase tracking-wider text-[var(--color-text-muted)] mb-2.5">
-                Select your primary technical requirement:
+                What do you need?
               </p>
               <div className="flex flex-wrap items-center justify-center gap-2">
                 {projectTypes.map((type) => (

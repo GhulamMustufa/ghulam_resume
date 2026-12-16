@@ -39,7 +39,7 @@ const profilePageSchema = {
     alternateName: 'GhulamMustufa',
     jobTitle: 'Senior Software Engineer; Founder & Lead Engineer, GM Labs',
     description:
-      'Senior Software Engineer building production-grade SaaS, React Native mobile apps, distributed backends, and deterministic AI systems.',
+      'Senior full-stack and mobile engineer. React, React Native, Node.js and AI features with code checks and human approval. Previously Lumida Wealth; founder of GM Labs.',
     image: 'https://ghulam-mustafa.com/photo.jpg',
     url: 'https://ghulam-mustafa.com',
     sameAs: [

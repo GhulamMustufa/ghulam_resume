@@ -22,7 +22,7 @@ export async function GET() {
   const lines: string[] = [
     '# Ghulam Mustafa & GM Labs — Complete Knowledge Index',
     '',
-    '> Comprehensive, machine-readable technical profile for Ghulam Mustafa (Senior Software Engineer; Founder & Lead Engineer, GM Labs) and GM Labs (boutique software engineering and autonomous AI systems studio).',
+    '> Profile for Ghulam Mustafa (senior full-stack and mobile engineer; Founder & Lead Engineer, GM Labs) and GM Labs, his studio for AI pilots and product builds.',
     '',
     '## Identity & Contact',
     '- Name: Ghulam Mustafa',
@@ -78,7 +78,7 @@ export async function GET() {
         `- **${acc.title}** (${acc.proofMetric}): ${acc.description} — Reference: ${acc.referenceUrl}`,
     ),
     '',
-    '## Specialized Service Landing Pages',
+    '## Service Pages',
     ...allServices.map(
       (s) => `- [${s.title}](https://ghulam-mustafa.com/services/${s.slug}): ${s.description}`,
     ),
