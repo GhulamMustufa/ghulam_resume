@@ -44,7 +44,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
           className="text-mono mb-2"
           style={{ color: 'var(--color-accent-text)', fontSize: '0.7rem', letterSpacing: '0.16em' }}
         >
-          ⬡ ENGINEERING_DEEP_DIVES · {posts.length}_ARTICLES
+          Engineering notes · {posts.length} articles · Updated 16 Dec 2026
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight" style={{ color: 'var(--color-text-main)' }}>
           Architecture Notes &amp; Production Benchmarks
@@ -63,7 +63,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
                   key={item}
                   type="button"
                   onClick={() => setPillar(item)}
-                  className="text-mono rounded-md px-3 py-1.5 text-xs font-medium transition-all"
+                  className="text-mono inline-flex min-h-[44px] items-center rounded-md px-3 py-1.5 text-xs font-medium transition-all"
                   style={
                     active
                       ? {
@@ -117,11 +117,11 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
           </p>
         </div>
       ) : (
-        <div className="grid gap-4 sm:grid-cols-2">
-          {filtered.map((post) => (
+        <div>
+          {filtered.map((post, idx) => (
             <article
               key={post.slug}
-              className="surface-card group relative flex flex-col justify-between p-5 sm:p-6"
+              className="group relative border-b py-6 first:border-t"
             >
               <Link
                 href={`/blog/${post.slug}`}
@@ -142,7 +142,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
                       letterSpacing: '0.12em',
                     }}
                   >
-                    {post.pillar.toUpperCase()}
+                    {idx === 0 && pillar === 'All' && !query ? 'FEATURED · ' : ''}{post.pillar.toUpperCase()}
                   </span>
                   <div className="flex items-center gap-2 text-xs" style={{ color: 'var(--color-text-muted)' }}>
                     <span className="inline-flex items-center gap-1">
@@ -154,7 +154,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
                 </div>
 
                 <h2
-                  className="text-base sm:text-lg font-semibold leading-snug mb-2"
+                  className={idx === 0 && pillar === 'All' && !query ? 'font-display text-2xl sm:text-4xl font-semibold leading-tight mb-2' : 'font-display text-xl sm:text-2xl font-semibold leading-snug mb-2'}
                   style={{ color: 'var(--color-text-main)', letterSpacing: '-0.01em' }}
                 >
                   {post.title}
@@ -163,16 +163,9 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
                   {post.subtitle}
                 </p>
 
-                <div
-                  className="mb-4 rounded-lg px-3 py-2 text-xs font-mono"
-                  style={{
-                    background: 'var(--color-bg-subtle)',
-                    border: '1px solid var(--color-border-default)',
-                    color: 'var(--color-text-muted)',
-                  }}
-                >
-                  <strong style={{ color: 'var(--color-accent-green-text)' }}>Invariant:</strong> {post.invariant}
-                </div>
+                <p className="mb-4 text-sm" style={{ color: 'var(--color-text-secondary)' }}>
+                  <strong style={{ color: 'var(--color-accent-green-text)' }}>Core rule:</strong> {post.invariant}
+                </p>
               </div>
 
               <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-[var(--color-border-default)]">
@@ -192,7 +185,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
                   ))}
                 </div>
                 <span className="text-xs font-mono" style={{ color: 'var(--color-text-muted)' }}>
-                  {post.publishedAt}
+                  {post.publishedAt} · Updated {post.updatedAt}
                 </span>
               </div>
             </article>
@@ -217,10 +210,10 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
             ENGINEERING IN PRODUCTION · GM LABS
           </p>
           <h3 className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>
-            Need these architectures shipped in a 2-week sprint?
+            Want one safe AI workflow shipped in 7 days?
           </h3>
           <p className="mt-1 text-sm" style={{ color: 'var(--color-text-muted)' }}>
-            Partner directly with Ghulam Mustafa &amp; GM Labs for deterministic AI pipelines, React Native optimization, and SaaS architecture.
+            GM Labs Safe AI Pilot: fixed scope, USD 750–1,500, guardrails, evals and human approval built in. Book a 15-min fit call.
           </p>
         </div>
 
