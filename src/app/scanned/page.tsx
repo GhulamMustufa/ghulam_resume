@@ -79,7 +79,7 @@ END:VCARD`
       <motion.div 
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
-        className="w-full surface-card rounded-3xl p-6 sm:p-8 text-center border border-[var(--color-border-strong)] shadow-xl relative overflow-hidden mb-6"
+        className="w-full surface-card rounded-md p-6 sm:p-8 text-center border border-[var(--color-border-strong)] shadow-xl relative overflow-hidden mb-6"
       >
         <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[var(--color-accent-blue-text)] via-[var(--color-accent-green-text)] to-[var(--color-accent-blue-text)]" />
         
@@ -114,7 +114,7 @@ END:VCARD`
         <div className="mt-6">
           <button
             onClick={handleDownloadVCard}
-            className="accent-button w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold rounded-xl shadow-lg hover:scale-[1.02] transition-transform"
+            className="accent-button w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold rounded-md shadow-lg hover:scale-[1.02] transition-transform"
           >
             <Download size={18} />
             Save Contact Card (.vcf)
@@ -138,10 +138,10 @@ END:VCARD`
           href={myPhoneRaw}
           target="_blank"
           rel="noopener noreferrer"
-          className="surface-card flex items-center justify-between p-3.5 rounded-2xl border border-[var(--color-border-subtle)] hover:border-[var(--color-accent-green-border)] transition-colors group"
+          className="surface-card flex items-center justify-between p-3.5 rounded-md border border-[var(--color-border-subtle)] hover:border-[var(--color-accent-green-border)] transition-colors group"
         >
           <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
+            <div className="h-10 w-10 rounded-md bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
               <MessageCircle size={20} />
             </div>
             <div>
@@ -157,10 +157,10 @@ END:VCARD`
           href={pkPhoneRaw}
           target="_blank"
           rel="noopener noreferrer"
-          className="surface-card flex items-center justify-between p-3.5 rounded-2xl border border-[var(--color-border-subtle)] hover:border-[var(--color-accent-green-border)] transition-colors group"
+          className="surface-card flex items-center justify-between p-3.5 rounded-md border border-[var(--color-border-subtle)] hover:border-[var(--color-accent-green-border)] transition-colors group"
         >
           <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
+            <div className="h-10 w-10 rounded-md bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
               <MessageCircle size={20} />
             </div>
             <div>
@@ -176,10 +176,10 @@ END:VCARD`
           href="https://www.linkedin.com/in/ghulam909"
           target="_blank"
           rel="noopener noreferrer"
-          className="surface-card flex items-center justify-between p-3.5 rounded-2xl border border-[var(--color-border-subtle)] hover:border-[#0A66C2]/40 transition-colors group"
+          className="surface-card flex items-center justify-between p-3.5 rounded-md border border-[var(--color-border-subtle)] hover:border-[#0A66C2]/40 transition-colors group"
         >
           <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-xl bg-[#0A66C2]/10 text-[#0A66C2] flex items-center justify-center shrink-0">
+            <div className="h-10 w-10 rounded-md bg-[#0A66C2]/10 text-[#0A66C2] flex items-center justify-center shrink-0">
               <LinkedInIcon className="w-5 h-5 fill-current" />
             </div>
             <div>
@@ -193,10 +193,10 @@ END:VCARD`
         {/* Email */}
         <a
           href={`mailto:${email}`}
-          className="surface-card flex items-center justify-between p-3.5 rounded-2xl border border-[var(--color-border-subtle)] hover:border-[var(--color-border-strong)] transition-colors group"
+          className="surface-card flex items-center justify-between p-3.5 rounded-md border border-[var(--color-border-subtle)] hover:border-[var(--color-border-strong)] transition-colors group"
         >
           <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-xl bg-[var(--color-bg-subtle)] text-[var(--color-text-muted)] flex items-center justify-center shrink-0">
+            <div className="h-10 w-10 rounded-md bg-[var(--color-bg-subtle)] text-[var(--color-text-muted)] flex items-center justify-center shrink-0">
               <Mail size={20} />
             </div>
             <div>
@@ -212,10 +212,10 @@ END:VCARD`
           href="https://github.com/GhulamMustufa"
           target="_blank"
           rel="noopener noreferrer"
-          className="surface-card flex items-center justify-between p-3.5 rounded-2xl border border-[var(--color-border-subtle)] hover:border-[var(--color-border-strong)] transition-colors group"
+          className="surface-card flex items-center justify-between p-3.5 rounded-md border border-[var(--color-border-subtle)] hover:border-[var(--color-border-strong)] transition-colors group"
         >
           <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-xl bg-[var(--color-bg-subtle)] text-[var(--color-text-main)] flex items-center justify-center shrink-0">
+            <div className="h-10 w-10 rounded-md bg-[var(--color-bg-subtle)] text-[var(--color-text-main)] flex items-center justify-center shrink-0">
               <GitHubIcon className="w-5 h-5 fill-current" />
             </div>
             <div>
@@ -242,7 +242,7 @@ END:VCARD`
         </div>
 
         {flagshipProjects.map((p) => (
-          <div key={p.title} className="surface-card rounded-2xl p-4 sm:p-5 border border-[var(--color-border-subtle)]">
+          <div key={p.title} className="surface-card rounded-md p-4 sm:p-5 border border-[var(--color-border-subtle)]">
             <div className="flex items-start justify-between gap-2 mb-1.5">
               <h3 className="text-base font-bold text-[var(--color-text-main)]">{p.title}</h3>
               <span className="text-[0.65rem] font-mono px-2 py-0.5 rounded-full bg-[var(--color-accent-green-bg)] text-[var(--color-accent-green-text)] border border-[var(--color-accent-green-border)] font-semibold shrink-0">

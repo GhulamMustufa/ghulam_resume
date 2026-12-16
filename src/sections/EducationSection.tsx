@@ -20,7 +20,7 @@ export function EducationSection() {
             key={item.institute}
             {...fadeInUp}
             transition={{ ...fadeInUp.transition, delay: index * 0.08 }}
-            className="surface-card rounded-2xl p-5"
+            className="surface-card rounded-md p-5"
           >
             <h3 className="text-base font-semibold text-[var(--color-text-main)]">{item.institute}</h3>
             <p className="mt-2 text-sm text-[var(--color-accent-blue-text)]">{item.degree}</p>

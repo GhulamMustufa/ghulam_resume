@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { track } from '@vercel/analytics/react'
 import { ArrowRight, Download, Terminal } from 'lucide-react'
+import { GateRail } from '@/components/GateRail'
 import { heroStats } from '@/data/portfolioData'
 import { fadeInUp, staggerContainer } from '@/lib/motion'
 
@@ -34,7 +35,7 @@ export function HeroSection() {
               style={{ background: 'var(--color-accent-green-text)' }}
               aria-hidden="true"
             />
-            ● Currently building through GM Labs · Open to senior full-stack/mobile roles and selective AI pilots
+            Currently building through GM Labs · Open to senior full-stack/mobile roles and selective AI pilots
           </span>
         </motion.div>
 
@@ -63,6 +64,7 @@ export function HeroSection() {
               Architecting production-grade applications across the full stack. I specialize in shipping high-performance React Native mobile apps, scalable Node.js backends, and integrating LLMs into real-world SaaS products.
             </motion.p>
 
+            <div className="mt-8 max-w-2xl"><GateRail /></div>
             {/* CTAs */}
             <motion.div variants={fadeInUp} className="mt-8 flex flex-wrap items-center gap-3">
               <a
@@ -142,12 +144,12 @@ export function HeroSection() {
         {/* Stat Bento cards */}
         <motion.div
           variants={fadeInUp}
-          className="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4"
+          className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-x-10" style={{ borderTop: '2px solid var(--color-text-main)' }}
         >
           {heroStats.map((stat) => (
             <div
               key={stat.label}
-              className="surface-card-inset p-4 transition-colors"
+              className="ledger-row"
             >
               <p
                 className="text-lg font-bold tabular-nums"
@@ -174,9 +176,9 @@ export function HeroSection() {
           <Terminal size={11} className="shrink-0" style={{ color: 'var(--color-text-muted)' }} />
           <span
             className="text-mono leading-relaxed"
-            style={{ color: 'var(--color-text-muted)', fontSize: '0.65rem' }}
+            style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}
           >
-            SYSTEM_STACK_v4.0 · 5+ yrs production · React · React Native · Node.js · AI
+            Core stack · 5+ yrs production · React · React Native · Node.js · AI
           </span>
         </motion.div>
       </motion.div>

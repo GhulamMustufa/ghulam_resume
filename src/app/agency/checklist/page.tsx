@@ -61,30 +61,30 @@ export default function SafeAiChecklistPage() {
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
       <Link
         href="/agency"
-        className="inline-flex items-center gap-2 text-xs font-mono text-slate-400 hover:text-white transition-colors mb-6"
+        className="inline-flex items-center gap-2 text-xs font-mono text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] transition-colors mb-6"
       >
         <ArrowLeft size={14} />
         Back to GM Labs
       </Link>
 
-      <div className="border-b border-white/[0.08] pb-6 mb-8 sm:mb-10">
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-3">
+      <div className="border-b border-[var(--color-border)] pb-6 mb-8 sm:mb-10">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)] mb-3">
           <ShieldCheck size={13} />
           FREE CHECKLIST · NO EMAIL REQUIRED
         </span>
-        <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+        <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--color-text-main)]">
           Safe AI Launch Checklist
         </h1>
-        <p className="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
+        <p className="mt-3 text-sm sm:text-base text-[var(--color-text-secondary)] leading-relaxed max-w-2xl">
           15 practical checks before you ship an AI feature to real users. The principle behind
-          every item: <strong className="text-white">AI suggests, code checks, a human approves.</strong>{' '}
+          every item: <strong className="text-[var(--color-text-main)]">AI suggests, code checks, a human approves.</strong>{' '}
           This is the same checklist GM Labs uses to scope the 7-day Safe AI Pilot.
         </p>
         <div className="mt-5 flex flex-col sm:flex-row gap-3">
           <a
             href="/safe-ai-launch-checklist.md"
             download
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all"
+            className="inline-flex items-center justify-center gap-2 rounded-md bg-[var(--color-cta-bg)] px-6 py-3.5 text-xs sm:text-sm font-semibold text-[var(--color-text-main)] hover:bg-[var(--color-cta-bg)] transition-all"
           >
             <Download size={15} />
             Download checklist (.md)
@@ -93,7 +93,7 @@ export default function SafeAiChecklistPage() {
             href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-6 py-3.5 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-white/[0.08] hover:border-white/20 transition-all"
+            className="inline-flex items-center justify-center gap-2 rounded-md border border-[var(--color-border)] bg-white/[0.04] px-6 py-3.5 text-xs sm:text-sm font-semibold text-[var(--color-text-secondary)] hover:bg-white/[0.08] hover:border-[var(--color-border)] transition-all"
           >
             Book a 15-min fit call
             <ArrowRight size={15} />
@@ -104,16 +104,16 @@ export default function SafeAiChecklistPage() {
       <div className="space-y-8">
         {groups.map((group, gi) => (
           <section key={group.title}>
-            <h2 className="text-lg sm:text-xl font-bold text-white tracking-tight mb-3">
+            <h2 className="text-lg sm:text-xl font-bold text-[var(--color-text-main)] tracking-tight mb-3">
               {gi + 1}. {group.title}
             </h2>
             <div className="space-y-2.5">
               {group.items.map((item) => (
                 <div
                   key={item}
-                  className="flex items-start gap-2.5 rounded-xl border border-white/[0.06] bg-white/[0.02] p-3.5 sm:p-4 text-xs sm:text-sm text-slate-300 leading-relaxed"
+                  className="flex items-start gap-2.5 rounded-md border border-[var(--color-border)] bg-white/[0.02] p-3.5 sm:p-4 text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed"
                 >
-                  <CheckCircle2 size={15} className="text-emerald-400 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={15} className="text-[var(--color-accent-text)] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </div>
               ))}
@@ -122,14 +122,14 @@ export default function SafeAiChecklistPage() {
         ))}
       </div>
 
-      <div className="mt-10 rounded-2xl sm:rounded-3xl border border-blue-500/20 bg-gradient-to-b from-blue-950/20 via-white/[0.02] to-transparent p-6 sm:p-8 text-center">
-        <h2 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+      <div className="mt-10 rounded-md sm:rounded-md border border-[var(--color-accent-border)] bg-[var(--color-surface-1)] via-white/[0.02] to-transparent p-6 sm:p-8 text-center">
+        <h2 className="text-xl sm:text-2xl font-extrabold text-[var(--color-text-main)] tracking-tight">
           Want this done for you in 7 days?
         </h2>
-        <p className="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl mx-auto">
+        <p className="mt-2 text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed max-w-xl mx-auto">
           The Safe AI Pilot adds one AI workflow to your product — fixed scope, USD 750–1,500,
           guardrails, evals and human approval built in. Or email{' '}
-          <a href={`mailto:${agencyBrand.email}`} className="font-semibold text-blue-400 hover:text-blue-300 underline underline-offset-4">
+          <a href={`mailto:${agencyBrand.email}`} className="font-semibold text-[var(--color-accent-text)] hover:text-[var(--color-accent-text)] underline underline-offset-4">
             {agencyBrand.email}
           </a>
           .
@@ -139,14 +139,14 @@ export default function SafeAiChecklistPage() {
             href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all"
+            className="inline-flex items-center justify-center gap-2 rounded-md bg-[var(--color-cta-bg)] px-6 py-3.5 text-xs sm:text-sm font-semibold text-[var(--color-text-main)] hover:bg-[var(--color-cta-bg)] transition-all"
           >
             Book a 15-min fit call
             <ArrowRight size={15} />
           </a>
           <Link
             href="/agency"
-            className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-6 py-3.5 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-white/[0.08] hover:border-white/20 transition-all"
+            className="inline-flex items-center justify-center gap-2 rounded-md border border-[var(--color-border)] bg-white/[0.04] px-6 py-3.5 text-xs sm:text-sm font-semibold text-[var(--color-text-secondary)] hover:bg-white/[0.08] hover:border-[var(--color-border)] transition-all"
           >
             Back to GM Labs
           </Link>

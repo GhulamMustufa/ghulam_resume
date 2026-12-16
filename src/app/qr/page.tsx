@@ -47,7 +47,7 @@ END:VCARD`
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="w-full max-w-md bg-[var(--color-surface-1)] border border-[var(--color-border-default)] rounded-3xl p-8 sm:p-12 shadow-2xl flex flex-col items-center text-center"
+        className="w-full max-w-md bg-[var(--color-surface-1)] border border-[var(--color-border-default)] rounded-md p-8 sm:p-12 shadow-2xl flex flex-col items-center text-center"
       >
         <div className="w-16 h-16 rounded-full bg-[var(--color-cta-bg)]/10 flex items-center justify-center mb-6">
           <UserPlus className="text-[var(--color-cta-bg)]" size={28} />
@@ -57,7 +57,7 @@ END:VCARD`
         <p className="text-[var(--color-text-secondary)] font-medium mb-8">Senior Full-Stack & AI Engineer</p>
 
         {/* QR Code Container */}
-        <div className="bg-white p-4 rounded-2xl shadow-inner border border-gray-100 mb-8">
+        <div className="bg-white p-4 rounded-md shadow-inner border border-gray-100 mb-8">
           <QRCode
             value={vCardData}
             size={220}
@@ -74,7 +74,7 @@ END:VCARD`
         <div className="flex flex-col w-full gap-3">
           <button
             onClick={handleDownloadVCard}
-            className="w-full accent-button flex items-center justify-center gap-2 px-6 py-3 font-semibold transition-opacity rounded-xl"
+            className="w-full accent-button flex items-center justify-center gap-2 px-6 py-3 font-semibold transition-opacity rounded-md"
           >
             <Download size={18} />
             Download vCard
@@ -82,7 +82,7 @@ END:VCARD`
           
           <Link
             href="/"
-            className="w-full flex items-center justify-center gap-2 px-6 py-3 font-semibold transition-colors rounded-xl bg-[var(--color-surface-2)] text-[var(--color-text-main)] hover:bg-[var(--color-border-default)] border border-[var(--color-border-subtle)]"
+            className="w-full flex items-center justify-center gap-2 px-6 py-3 font-semibold transition-colors rounded-md bg-[var(--color-surface-2)] text-[var(--color-text-main)] hover:bg-[var(--color-border-default)] border border-[var(--color-border-subtle)]"
           >
             <ArrowLeft size={18} />
             Back to Portfolio

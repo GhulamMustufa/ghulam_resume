@@ -1,4 +1,4 @@
-import { Smartphone, Globe, Server, Sparkles, Layers, Cpu, Database, Code } from 'lucide-react'
+import { Smartphone, Globe, Server, Workflow, Layers, Cpu, Database, Code } from 'lucide-react'
 import { Service } from '@/types/portfolio'
 import { legacyServiceRedirects } from '@/data/legacyServiceRedirects'
 
@@ -167,7 +167,7 @@ export const serviceHubs: Service[] = [
     description:
       'Freelance AI engineer for LLM integration, RAG with pgvector, OpenAI/Gemini APIs and custom chatbots — with deterministic guardrails, evals and human approval. Safe AI Pilot in 7 days, USD 750–1,500.',
     tags: ['LLM Integration', 'RAG', 'pgvector', 'OpenAI', 'Gemini', 'AI Chatbot', 'Evals', 'Guardrails'],
-    icon: Sparkles,
+    icon: Workflow,
     metricDrivenHeader: 'AI suggests, code checks, human approves',
     intro:
       'I add AI features to real products without the hallucination roulette: retrieval over your data (RAG with pgvector), deterministic gates before and after the model, eval suites in CI, and human approval where stakes are high. Borderless AI (live RAG SaaS) and OmniBid (eval-gated claim checking: 96.4% on 28 cases, 80% on a harder 125-case suite) are my public proof. Hire me as a freelance AI engineer, OpenAI API developer, RAG developer or LLM integration consultant — usually starting with the 7-day Safe AI Pilot.',

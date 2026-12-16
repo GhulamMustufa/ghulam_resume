@@ -30,7 +30,7 @@ export default function ServicesIndexPage() {
       </p>
       <div className="grid sm:grid-cols-2 gap-6 mb-16">
         {serviceHubs.map((hub) => (
-          <Link key={hub.slug} href={`/services/${hub.slug}`} className="surface-card p-6 rounded-2xl block group">
+          <Link key={hub.slug} href={`/services/${hub.slug}`} className="surface-card p-6 rounded-md block group">
             <div className="flex items-center gap-3 mb-3">
               <hub.icon className="text-[var(--color-accent-blue-text)]" size={24} />
               <h2 className="font-semibold text-lg group-hover:text-[var(--color-accent-blue-text)] transition-colors" style={{ color: 'var(--color-text-main)' }}>
@@ -46,7 +46,7 @@ export default function ServicesIndexPage() {
           </Link>
         ))}
       </div>
-      <section className="surface-card p-8 rounded-2xl text-center">
+      <section className="surface-card p-8 rounded-md text-center">
         <h2 className="text-2xl font-bold mb-3" style={{ color: 'var(--color-text-main)' }}>
           Not sure which fits? Book a 15-min fit call.
         </h2>
@@ -54,10 +54,10 @@ export default function ServicesIndexPage() {
           Or grab the free Safe AI Launch Checklist first.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
-          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+          <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
             Book a 15-min fit call <ArrowRight size={15} />
           </a>
-          <a href="https://agency.ghulam-mustafa.com/checklist" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
+          <a href="https://agency.ghulam-mustafa.com/checklist" className="inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
             Free Safe AI Checklist
           </a>
         </div>

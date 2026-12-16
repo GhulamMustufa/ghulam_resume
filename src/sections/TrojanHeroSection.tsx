@@ -59,7 +59,7 @@ export function TrojanHeroSection({ urlCompany, data }: { urlCompany: string, da
             {/* Main headline */}
             <motion.div variants={fadeInUp} className="flex items-center gap-4 mb-4">
                {/* eslint-disable-next-line @next/next/no-img-element */}
-               <img src={`https://www.google.com/s2/favicons?domain=${domain}&sz=128`} alt={`${companyName} Logo`} className="w-16 h-16 rounded-xl shadow-lg border border-gray-700/50 bg-white object-contain p-2" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+               <img src={`https://www.google.com/s2/favicons?domain=${domain}&sz=128`} alt={`${companyName} Logo`} className="w-16 h-16 rounded-md shadow-lg border border-gray-700/50 bg-white object-contain p-2" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
                <h1 className="text-display font-bold" style={{ color: 'var(--color-text-main)', letterSpacing: '-0.03em' }}>
                  Ghulam Mustafa <span className="text-gray-500">×</span> {companyName}
                </h1>
@@ -82,7 +82,7 @@ export function TrojanHeroSection({ urlCompany, data }: { urlCompany: string, da
             </motion.p>
             
             {data && (
-                <motion.div variants={fadeInUp} className="flex flex-col gap-4 mb-8 p-5 rounded-xl border" style={{ backgroundColor: 'var(--color-bg-secondary)', borderColor: 'var(--color-border-default)' }}>
+                <motion.div variants={fadeInUp} className="flex flex-col gap-4 mb-8 p-5 rounded-md border" style={{ backgroundColor: 'var(--color-bg-secondary)', borderColor: 'var(--color-border-default)' }}>
                     <div className="flex items-start gap-3">
                         <CheckCircle2 className="w-6 h-6 text-green-500 shrink-0 mt-0.5" />
                         <span className="font-medium" style={{ color: 'var(--color-text-main)' }}>{data.b1}</span>

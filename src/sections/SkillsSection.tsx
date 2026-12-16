@@ -36,7 +36,7 @@ export function SkillsSection() {
           className="text-mono hidden sm:inline"
           style={{ color: 'var(--color-text-muted)', fontSize: '0.65rem', letterSpacing: '0.14em' }}
         >
-          SYSTEM_STACK_v4.0
+          Core stack
         </span>
       </div>
 

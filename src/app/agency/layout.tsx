@@ -47,7 +47,7 @@ export default function AgencyLayout({
   children: React.ReactNode
 }) {
   return (
-    <div className="min-h-screen bg-[#070A10] text-[#E2E8F0] selection:bg-blue-600 selection:text-white font-sans antialiased">
+    <div className="min-h-screen bg-[var(--color-page-bg)] text-[var(--color-text-main)]  font-sans antialiased">
       {/* Subtle Ambient Glow */}
       <div 
         className="pointer-events-none fixed inset-0 z-0 opacity-40"
@@ -66,23 +66,23 @@ export default function AgencyLayout({
       </main>
 
       {/* Agency Footer */}
-      <footer className="relative z-10 border-t border-white/[0.08] bg-[#04060A] pt-10 sm:pt-14 pb-8 sm:pb-12 text-slate-400">
+      <footer className="relative z-10 border-t border-[var(--color-border)] bg-[var(--color-surface-3)] pt-10 sm:pt-14 pb-8 sm:pb-12 text-[var(--color-text-muted)]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-8 sm:gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 pb-8 sm:pb-10 border-b border-white/[0.06]">
+          <div className="grid gap-8 sm:gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 pb-8 sm:pb-10 border-b border-[var(--color-border)]">
             {/* Col 1: Brand & Positioning */}
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-2">
-                <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-blue-600/10 border border-blue-500/20 text-blue-400 font-mono font-bold text-xs">
+                <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] font-mono font-bold text-xs">
                   GM
                 </span>
                 <span className="font-mono text-base font-bold text-white tracking-wider">
                   GM LABS
                 </span>
               </div>
-              <p className="text-xs leading-relaxed text-slate-400 mt-1">
+              <p className="text-xs leading-relaxed text-[var(--color-text-muted)] mt-1">
                 Boutique engineering practice specializing in high-throughput cloud platforms, mission-critical mobile apps, and deterministic autonomous AI systems.
               </p>
-              <p className="text-xs text-slate-500 font-mono">
+              <p className="text-xs text-[var(--color-text-muted)] font-mono">
                 Founded &amp; Led by Ghulam Mustafa
               </p>
             </div>
@@ -123,19 +123,19 @@ export default function AgencyLayout({
               <ul className="space-y-2.5 text-xs">
                 <li>
                   <a href={`mailto:${agencyBrand.email}`} className="hover:text-white transition-colors inline-flex items-center gap-2">
-                    <Mail size={13} className="text-blue-400" />
+                    <Mail size={13} className="text-[var(--color-accent-text)]" />
                     <span>{agencyBrand.email}</span>
                   </a>
                 </li>
                 <li>
                   <a href="https://wa.me/60148130908" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-2">
-                    <MessageCircle size={13} className="text-emerald-400" />
+                    <MessageCircle size={13} className="text-[var(--color-accent-text)]" />
                     <span>WhatsApp (MY): +60 14-813 0908</span>
                   </a>
                 </li>
                 <li>
                   <a href="https://wa.me/923087015957" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors inline-flex items-center gap-2">
-                    <MessageCircle size={13} className="text-emerald-400" />
+                    <MessageCircle size={13} className="text-[var(--color-accent-text)]" />
                     <span>WhatsApp (PK): +92 308-701 5957</span>
                   </a>
                 </li>
@@ -143,9 +143,9 @@ export default function AgencyLayout({
             </div>
           </div>
 
-          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--color-text-muted)]">
             <p>© {new Date().getFullYear()} GM Labs. All rights reserved.</p>
-            <p className="font-mono text-[0.7rem] text-slate-500">
+            <p className="font-mono text-[0.7rem] text-[var(--color-text-muted)]">
               Operational Hubs: Karachi, PK · Kuala Lumpur, MY · Remote-First
             </p>
           </div>

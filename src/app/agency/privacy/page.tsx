@@ -19,26 +19,26 @@ export default function AgencyPrivacyPage() {
       {/* Back button */}
       <Link
         href="/"
-        className="inline-flex items-center gap-2 text-xs font-mono text-slate-400 hover:text-white transition-colors mb-6"
+        className="inline-flex items-center gap-2 text-xs font-mono text-[var(--color-text-muted)] hover:text-white transition-colors mb-6"
       >
         <ArrowLeft size={14} />
         Back to GM Labs
       </Link>
 
-      <div className="border-b border-white/[0.08] pb-6 mb-8 sm:mb-10">
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-3">
+      <div className="border-b border-[var(--color-border)] pb-6 mb-8 sm:mb-10">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] border border-[var(--color-accent-border)] mb-3">
           <Lock size={13} />
           DATA PROTECTION &amp; PRIVACY
         </span>
         <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
           Privacy Policy
         </h1>
-        <p className="mt-2 text-xs sm:text-sm text-slate-400">
+        <p className="mt-2 text-xs sm:text-sm text-[var(--color-text-muted)]">
           Last updated: October 2026 · Operating Entity: {agencyBrand.legalName}
         </p>
       </div>
 
-      <div className="space-y-8 sm:space-y-10 text-xs sm:text-sm text-slate-300 leading-relaxed font-sans">
+      <div className="space-y-8 sm:space-y-10 text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed font-sans">
         {/* Section 1 */}
         <section className="space-y-3">
           <h2 className="text-lg font-bold text-white tracking-tight">1. Introduction &amp; Scope</h2>
@@ -56,7 +56,7 @@ export default function AgencyPrivacyPage() {
           <p>
             We strictly limit data collection to what is necessary to evaluate, scope, execute, and deliver client software projects:
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>
               <strong>Direct Inquiries &amp; Contact Details:</strong> When you submit a project inquiry, schedule an architecture audit, or reach out via email/WhatsApp, we collect your name, business email address, phone number, company name, and technical project description.
             </li>
@@ -72,11 +72,11 @@ export default function AgencyPrivacyPage() {
         {/* Section 3 */}
         <section className="space-y-3">
           <h2 className="text-lg font-bold text-white tracking-tight">3. Protection of Client Code &amp; AI Training Policy</h2>
-          <div className="p-4 rounded-xl border border-blue-500/20 bg-blue-500/[0.04]">
+          <div className="p-4 rounded-md border border-[var(--color-accent-border)] bg-[var(--color-cta-bg)]/[0.04]">
             <p className="font-semibold text-white mb-1">
               No Public AI Training Policy:
             </p>
-            <p className="text-xs text-slate-300">
+            <p className="text-xs text-[var(--color-text-muted)]">
               Your proprietary source code, internal schemas, API payloads, and project documentation are <strong>never used to train public machine learning models</strong>. Zero-retention API options and private deployment are available where required, and the data-handling setup is agreed with you before work starts.
             </p>
           </div>
@@ -86,7 +86,7 @@ export default function AgencyPrivacyPage() {
         <section className="space-y-3">
           <h2 className="text-lg font-bold text-white tracking-tight">4. How We Use Your Information</h2>
           <p>We process collected data exclusively for the following legitimate business purposes:</p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>To review project inquiries and prepare technical architecture proposals or Statements of Work (SOW).</li>
             <li>To execute engineering deliverables, run tests, and deploy software services under active contracts.</li>
             <li>To generate milestone invoices, verify payments via commercial processors (e.g., Stripe, direct wire), and maintain required accounting records.</li>
@@ -100,7 +100,7 @@ export default function AgencyPrivacyPage() {
           <p>
             We do not sell, rent, or trade your personal or business data. We may share necessary information with trusted enterprise service providers under strict confidentiality agreements:
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li><strong>Payment Gateways:</strong> Stripe and banking institutions to facilitate compliant global credit card or wire transactions.</li>
             <li><strong>Infrastructure &amp; Hosting:</strong> Vercel and AWS for application hosting, performance monitoring, and DNS management.</li>
             <li><strong>Version Control:</strong> GitHub for collaborative code repository management under private, secure permissions.</li>
@@ -124,14 +124,14 @@ export default function AgencyPrivacyPage() {
           <p>
             Depending on your jurisdiction, you possess the following rights regarding your personal information:
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-slate-300">
+          <ul className="list-disc pl-5 space-y-2 text-[var(--color-text-muted)]">
             <li>The right to request access to the personal data we hold about you.</li>
             <li>The right to request rectification or deletion of inaccurate or unnecessary data.</li>
             <li>The right to object to or restrict processing of your personal information.</li>
             <li>The right to request data portability in a machine-readable format.</li>
           </ul>
           <p>
-            To exercise any of these rights, contact our Data Protection representative directly at <a href={`mailto:${agencyBrand.email}`} className="text-blue-400 hover:underline">{agencyBrand.email}</a>.
+            To exercise any of these rights, contact our Data Protection representative directly at <a href={`mailto:${agencyBrand.email}`} className="text-[var(--color-accent-text)] hover:underline">{agencyBrand.email}</a>.
           </p>
         </section>
 
@@ -141,7 +141,7 @@ export default function AgencyPrivacyPage() {
           <p>
             If you have questions or concerns regarding this Privacy Policy or our security practices, please reach out to:
           </p>
-          <div className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-4 font-mono text-xs text-slate-300 space-y-1.5">
+          <div className="rounded-md border border-[var(--color-border)] bg-white/[0.02] p-4 font-mono text-xs text-[var(--color-text-muted)] space-y-1.5">
             <p><strong className="text-white">Operating Entity:</strong> {agencyBrand.legalName}</p>
             <p><strong className="text-white">Operational Hubs:</strong> Karachi, Pakistan &amp; Kuala Lumpur, Malaysia (Remote-First Digital Practice)</p>
             <p><strong className="text-white">Data Protection Officer:</strong> Ghulam Mustafa</p>

@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowLeft, ArrowUpRight, Layers, Sparkles } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, Layers, Workflow } from 'lucide-react'
 import clsx from 'clsx'
 import { useTheme } from '@/components/ThemeProvider'
 import type { Project } from '@/types/portfolio'
@@ -253,7 +253,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
 
       {/* Studio Bridge CTA */}
       <div
-        className="mt-12 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        className="mt-12 rounded-md p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
         style={{
           background: 'var(--color-bg-subtle)',
           border: '1px solid var(--color-border-default)',
@@ -264,7 +264,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
             className="text-mono mb-1 flex items-center gap-1.5 text-xs font-semibold"
             style={{ color: 'var(--color-accent-blue-text)' }}
           >
-            <Sparkles size={13} />
+            <Workflow size={13} />
             GM LABS · COMMERCIAL ENGINEERING STUDIO
           </p>
           <h3 className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>

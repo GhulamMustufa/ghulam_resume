@@ -1,22 +1,15 @@
 import type { Metadata } from 'next'
 import { headers } from 'next/headers'
-import { Geist, Geist_Mono } from 'next/font/google'
+import { Fraunces, Public_Sans, IBM_Plex_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/react'
 import './globals.css'
 import { PortfolioShell } from '@/components/layout/PortfolioShell'
 import { DynamicScrollToTop } from '@/components/ui/DynamicScrollToTop'
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
-  subsets: ['latin'],
-  display: 'swap',
-})
+const displayFont = Fraunces({ subsets: ['latin'], variable: '--font-display', display: 'swap' })
+const bodyFont = Public_Sans({ subsets: ['latin'], variable: '--font-body', display: 'swap' })
 
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
-  subsets: ['latin'],
-  display: 'swap',
-})
+const monoFont = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400','500','600'], variable: '--font-mono', display: 'swap' })
 
 const SITE_URL = 'https://ghulam-mustafa.com'
 
@@ -140,15 +133,15 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable}`}
-      style={{ fontFamily: 'var(--font-geist-sans, var(--font-sans, ui-sans-serif, system-ui))' }}
+      className={`${displayFont.variable} ${bodyFont.variable} ${monoFont.variable}`}
+      style={{ fontFamily: 'var(--font-body, ui-sans-serif, system-ui)' }}
       suppressHydrationWarning
     >
       <head>
         {/* Prevent theme flash before React hydrates */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{const t=localStorage.getItem('portfolio-theme');const valid=['dark-ide','light-premium','dark-midnight','dark-graphite','dark-oled','dark-violet','light-minimal','light-warm','light-mono'];if(valid.includes(t))document.documentElement.setAttribute('data-theme',t);else document.documentElement.setAttribute('data-theme','dark-ide')}catch(e){document.documentElement.setAttribute('data-theme','dark-ide')}`,
+            __html: `try{const t=localStorage.getItem('portfolio-theme');const valid=['dark-ide','light','dark-midnight','dark-graphite','dark-oled','dark-violet','light-minimal','light-warm','light-mono'];if(valid.includes(t))document.documentElement.setAttribute('data-theme',t);else document.documentElement.setAttribute('data-theme','dark-ide')}catch(e){document.documentElement.setAttribute('data-theme','dark-ide')}`,
           }}
         />
         <script

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, ChevronRight, Clock, Sparkles, Terminal } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, ChevronRight, Clock, Workflow, Terminal } from 'lucide-react'
 import { blogPosts, getBlogPostBySlug } from '@/data/blogPosts'
 import { projects } from '@/data/portfolioData'
 import { serviceHubs } from '@/data/seoServices'
@@ -275,7 +275,7 @@ export default async function BlogArticlePage({ params }: Props) {
       {/* Executive TL;DR + Core Invariant (AEO Citation Block) */}
       <section
         aria-labelledby="executive-tldr-heading"
-        className="mb-10 rounded-2xl p-5 sm:p-6"
+        className="mb-10 rounded-md p-5 sm:p-6"
         style={{
           background: 'var(--color-bg-subtle)',
           border: '1px solid var(--color-border-strong)',
@@ -289,7 +289,7 @@ export default async function BlogArticlePage({ params }: Props) {
           >
             Executive TL;DR
           </h2>
-          <span className="text-mono text-[0.68rem]" style={{ color: 'var(--color-text-muted)' }}>
+          <span className="text-mono text-xs" style={{ color: 'var(--color-text-muted)' }}>
             KEY TAKEAWAYS
           </span>
         </div>
@@ -329,7 +329,7 @@ export default async function BlogArticlePage({ params }: Props) {
             {post.architectureFlow.steps.map((s) => (
               <div
                 key={s.label}
-                className="rounded-xl p-4"
+                className="rounded-md p-4"
                 style={{
                   background: 'var(--color-bg-subtle)',
                   border: '1px solid var(--color-border-default)',
@@ -374,7 +374,7 @@ export default async function BlogArticlePage({ params }: Props) {
 
             {section.codeSnippet && (
               <div
-                className="overflow-hidden rounded-xl"
+                className="overflow-hidden rounded-md"
                 style={{
                   border: '1px solid var(--color-border-default)',
                   background: 'var(--color-surface-1)',
@@ -409,7 +409,7 @@ export default async function BlogArticlePage({ params }: Props) {
               {post.comparisonTable.caption}
             </h2>
             <div
-              className="overflow-x-auto rounded-xl"
+              className="overflow-x-auto rounded-md"
               style={{ border: '1px solid var(--color-border-default)' }}
             >
               <table className="w-full text-left text-xs sm:text-sm border-collapse">
@@ -458,7 +458,7 @@ export default async function BlogArticlePage({ params }: Props) {
               {post.faqs.map((faq) => (
                 <div
                   key={faq.question}
-                  className="rounded-xl p-4 sm:p-5"
+                  className="rounded-md p-4 sm:p-5"
                   style={{
                     background: 'var(--color-bg-subtle)',
                     border: '1px solid var(--color-border-default)',
@@ -554,7 +554,7 @@ export default async function BlogArticlePage({ params }: Props) {
       {/* GM Labs Commercial CTA */}
       <section
         aria-labelledby="gm-labs-cta-heading"
-        className="mt-10 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        className="mt-10 rounded-md p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
         style={{
           background: 'var(--color-bg-subtle)',
           border: '1px solid var(--color-accent-blue-border)',
@@ -565,7 +565,7 @@ export default async function BlogArticlePage({ params }: Props) {
             className="text-mono mb-1 flex items-center gap-1.5 text-xs font-semibold"
             style={{ color: 'var(--color-accent-blue-text)' }}
           >
-            <Sparkles size={13} aria-hidden="true" />
+            <Workflow size={13} aria-hidden="true" />
             GM LABS · ARCHITECTURE &amp; SPRINTS
           </p>
           <h2 id="gm-labs-cta-heading" className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>

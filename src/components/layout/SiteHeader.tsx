@@ -110,7 +110,7 @@ export function SiteHeader() {
           {/* Theme Switcher */}
           {mounted && (
             <button
-              onClick={() => setTheme(theme === 'dark-ide' ? 'light-premium' : 'dark-ide')}
+              onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
               className="flex h-7 w-7 items-center justify-center transition"
               style={{
                 border: '1px solid var(--color-border-default)',
@@ -120,7 +120,7 @@ export function SiteHeader() {
               }}
               aria-label="Toggle theme"
             >
-              {theme === 'dark-ide' ? <Sun size={14} /> : <Moon size={14} />}
+              {theme === 'dark' ? <Sun size={14} /> : <Moon size={14} />}
             </button>
           )}
 
