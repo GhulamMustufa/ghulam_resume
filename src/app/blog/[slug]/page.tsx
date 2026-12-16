@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, ChevronRight, Clock, Workflow, Terminal } from 'lucide-react'
 import { blogPosts, getBlogPostBySlug } from '@/data/blogPosts'
@@ -219,7 +220,7 @@ export default async function BlogArticlePage({ params }: Props) {
           All Engineering Articles
         </Link>
         <time dateTime={post.publishedAt} className="text-mono text-xs" style={{ color: 'var(--color-text-muted)' }}>
-          {post.publishedAt} · {post.readingTime}
+          Published {post.publishedAt} · Updated {post.updatedAt} · {post.readingTime}
         </time>
       </div>
 
@@ -271,6 +272,24 @@ export default async function BlogArticlePage({ params }: Props) {
           ))}
         </div>
       </header>
+
+      {/* Short answer (AEO) + contents */}
+      <p className="mb-6 text-base sm:text-lg leading-relaxed" style={{ color: 'var(--color-text-main)' }}>
+        <strong>Short answer:</strong> {post.tldr[0]}
+      </p>
+      <nav aria-label="Contents" className="mb-10 border-y py-4" style={{ borderColor: 'var(--color-border-default)' }}>
+        <p className="text-mono mb-2 text-xs uppercase tracking-wider" style={{ color: 'var(--color-text-muted)' }}>Contents</p>
+        <ol className="space-y-1.5">
+          {post.sections.map((section, i) => (
+            <li key={section.id} className="text-sm">
+              <a href={`#${section.id}`} className="hover:underline" style={{ color: 'var(--color-text-secondary)' }}>
+                <span className="font-mono mr-2" style={{ color: 'var(--color-accent-green-text)' }}>{String(i + 1).padStart(2, '0')}</span>
+                {section.heading}
+              </a>
+            </li>
+          ))}
+        </ol>
+      </nav>
 
       {/* Executive TL;DR + Core Invariant (AEO Citation Block) */}
       <section
@@ -566,25 +585,37 @@ export default async function BlogArticlePage({ params }: Props) {
             style={{ color: 'var(--color-accent-blue-text)' }}
           >
             <Workflow size={13} aria-hidden="true" />
-            GM LABS · ARCHITECTURE &amp; SPRINTS
+            GM LABS · SAFE AI PILOT
           </p>
           <h2 id="gm-labs-cta-heading" className="text-lg font-bold" style={{ color: 'var(--color-text-main)' }}>
-            Deploying this architecture in production?
+            Want this built in your product?
           </h2>
           <p className="mt-1 text-sm" style={{ color: 'var(--color-text-secondary)' }}>
-            Work directly with <strong>Ghulam Mustafa</strong> via <strong>GM Labs</strong> on fixed-scope 2-week architecture sprints or monthly retainers. 100% IP transfer &amp; 30-day warranty.
+            Work directly with <strong>Ghulam Mustafa</strong> at <strong>GM Labs</strong>: one safe AI workflow in 7 days, fixed scope, USD 750–1,500, with guardrails, evals and human approval built in.
           </p>
         </div>
 
         <a
-          href="https://agency.ghulam-mustafa.com/#contact"
+          href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
           target="_blank"
           rel="noopener noreferrer"
           className="accent-button shrink-0 inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold"
         >
-          Start a Sprint
+          Book 15-min call
           <ArrowUpRight size={14} aria-hidden="true" />
         </a>
+      </section>
+
+      {/* Author */}
+      <section aria-label="About the author" className="mt-10 flex gap-4 border-y py-6" style={{ borderColor: 'var(--color-border-default)' }}>
+        <Image src="/photo.jpg" alt="Ghulam Mustafa" width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-md object-cover" />
+        <div>
+          <p className="font-display text-lg font-semibold" style={{ color: 'var(--color-text-main)' }}>Ghulam Mustafa</p>
+          <p className="text-sm" style={{ color: 'var(--color-accent-green-text)' }}>Founder &amp; Lead Engineer, GM Labs · Kuala Lumpur</p>
+          <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
+            Senior full-stack and mobile engineer (React, Next.js, React Native, Node.js) building deterministic, safe AI systems: AI suggests, code checks, human approves. Previously Lumida Wealth and Udhaar Book (100K+ users).
+          </p>
+        </div>
       </section>
 
       {/* Further Reading (Curated Cross-Links) */}

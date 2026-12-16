@@ -10,7 +10,7 @@ export const blogPosts: BlogPost[] = [
       'A practical guide for AI accounting software: let AI suggest entries from messy documents, while deterministic code checks every balance and audit rule.',
     pillar: 'Fintech & Security',
     publishedAt: '2026-12-07',
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-16',
     readingTime: '6 min read',
     tags: ['Fintech', 'Deterministic AI', 'Double-Entry Ledger', 'Multi-Tenant SaaS', 'TypeScript'],
     relatedProjectSlug: 'agentic-business-os',
@@ -109,6 +109,21 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
           'Also note that Agentic Business OS is an architectural reference system rather than a bank-certified production deployment. When mistakes do happen in real systems, never delete posted rows: create a linked reversal entry so auditors can always trace what changed and who approved it.',
         ],
       },
+      {
+        id: 'implementation-checklist',
+        heading: 'Implementation Checklist: The Gate in Practice',
+        paragraphs: [
+          'If you are adding AI to an existing accounting product, build the gate before the model integration. The order matters: a draft table, a validator, and a reversal path are boring infrastructure, but they are what make the AI feature safe to demo to a finance team. A useful test is asking what happens on the worst input, not the average one: a duplicated bank line, a locked month, a negative amount, and an entry that balances but belongs to another tenant should each fail loudly and leave the ledger untouched.',
+          'What I would do differently in a second version: log every rejected draft with its rejection reason from day one. Rejection logs are free eval data. They show which documents confuse the model, which vendors need aliases, and where the human queue is spending its time, without any extra labelling work.',
+        ],
+        bullets: [
+          'Draft table separate from posted entries; AI tools can only insert drafts.',
+          'Validator checks balance, period lock, tenant, duplicates, and amount signs before posting.',
+          'Human approval required above a value threshold or below a confidence threshold.',
+          'Corrections are reversal entries linked to the original, never edits or deletes.',
+          'Rejected drafts logged with reasons and reviewed weekly as eval cases.',
+        ],
+      },
     ],
     faqs: [
       {
@@ -121,6 +136,14 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         answer:
           'Standard JavaScript decimal math can produce tiny rounding errors (for example, 0.1 + 0.2 !== 0.3), and standard numbers lose precision above 53 bits. Storing cents as bigint integers keeps every balance exact.',
       },
+      {
+        question: 'What should the AI be allowed to write directly?',
+        answer: 'Only draft proposals in a staging table: vendor, date, category, and amounts as structured data. Posted ledger rows should be written by deterministic backend code after validation, so a model mistake becomes a rejected draft instead of corrupted books.',
+      },
+      {
+        question: 'How does this apply outside accounting?',
+        answer: 'Anywhere a wrong write is expensive to undo: payments, inventory, medical or legal records. The pattern is the same: AI suggests, code checks the invariants, a human approves the exceptions, and history is append-only.',
+      },
     ],
   },
   {
@@ -132,7 +155,7 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
       'How to add human-in-the-loop review queues to AI business tools: combining certainty thresholds with clear rule checks and avoiding reviewer fatigue.',
     pillar: 'Autonomous AI',
     publishedAt: '2026-12-07',
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-16',
     readingTime: '5 min read',
     tags: ['Human-in-the-Loop', 'AI Workflows', 'Confidence Calibration', 'Enterprise SaaS'],
     relatedProjectSlug: 'agentic-business-os',
@@ -154,6 +177,16 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         { label: '2. Route Decision', detail: 'High certainty + 0 flags → Stage | Low certainty or flag → Review Inbox' },
         { label: '3. Side-by-Side View', detail: 'Reviewer sees the original PDF/receipt next to the AI draft' },
         { label: '4. Audit Record', detail: '1-click approve or edit logs who confirmed the final change' },
+      ],
+    },
+    comparisonTable: {
+      caption: 'Routing Rules: Auto-Stage vs. Human Review',
+      headers: ['Signal', 'Auto-Stage', 'Send to Review Queue'],
+      rows: [
+        ['Calibrated confidence', 'At or above threshold (e.g. 95%)', 'Below threshold'],
+        ['Rule checks', 'Totals match, period open, no duplicates', 'Any mismatch, locked period, or duplicate'],
+        ['Document quality', 'Clean scan, all fields present', 'Blurry, cropped, or missing fields'],
+        ['Value at risk', 'Below approval limit', 'Above limit, regardless of confidence'],
       ],
     },
     sections: [
@@ -186,6 +219,32 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
           'To prevent rubber-stamping, keep the inbox focused on real anomalies and show the exact reason it paused (such as "Missing RM 12.40 fee" or "Ambiguous vendor match") right beside the original uploaded document.',
         ],
       },
+      {
+        id: 'calibrating-the-threshold',
+        heading: 'Calibrating the Threshold With Real Data',
+        paragraphs: [
+          'A 95% threshold is a starting point, not a law. The right number comes from your own labelled cases: run the pipeline over past documents where you know the correct answer, then look at accuracy inside each confidence band. If items scored 90-95% are actually right 99% of the time, your queue is wasting reviewer attention. If items scored above 95% are right only 92% of the time, the score is miscalibrated and the threshold is decoration.',
+          'Track two operational numbers weekly: queue rate (what share of items pause) and overturn rate (what share of paused items the human changes). A healthy queue pauses a minority of items and gets overturned often enough to prove it is catching real problems. A queue that pauses everything, or that humans approve unchanged 99% of the time, is a rubber stamp with extra steps.',
+        ],
+        codeSnippet: {
+          lang: 'typescript',
+          title: 'Multi-Signal Routing Decision',
+          code: `type Route = 'auto-stage' | 'human-review'
+
+export function routeItem(item: {
+  calibratedConfidence: number
+  totalsMatch: boolean
+  periodOpen: boolean
+  amountCents: number
+  approvalLimitCents: number
+}): Route {
+  if (!item.totalsMatch || !item.periodOpen) return 'human-review'
+  if (item.amountCents > item.approvalLimitCents) return 'human-review'
+  if (item.calibratedConfidence < 0.95) return 'human-review'
+  return 'auto-stage'
+}`,
+        },
+      },
     ],
     faqs: [
       {
@@ -198,6 +257,14 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         answer:
           'No. Save both the original AI draft and the final human-approved version in your history log so you can measure real AI accuracy over time and maintain a clear audit trail.',
       },
+      {
+        question: 'How do I know if my confidence threshold is set correctly?',
+        answer: 'Measure accuracy per confidence band on labelled cases, plus queue rate and overturn rate in production. If high-confidence items are often wrong, recalibrate; if the queue is huge and rarely overturned, loosen the rules.',
+      },
+      {
+        question: 'What should the reviewer see on the approval screen?',
+        answer: 'The original document beside the AI draft, the exact reason it paused, and one-click approve or edit. Showing the pause reason is what stops reviewers from rubber-stamping.',
+      },
     ],
   },
   {
@@ -209,7 +276,7 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
       'Why AI coding tools still fail on broken local builds, how sandboxed Docker verification proves fixes safely, and the real limits of build-only checks.',
     pillar: 'Autonomous AI',
     publishedAt: '2026-12-07',
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-16',
     readingTime: '6 min read',
     tags: ['AI Agents', 'Docker Sandbox', 'Developer Tooling', 'Verification Loops', 'TypeScript'],
     relatedProjectSlug: 'devfix',
@@ -272,6 +339,28 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
           'Also, a 10-case benchmark is a useful proof of concept, not a guarantee across massive enterprise monorepos with private internal registries or custom hardware dependencies.',
         ],
       },
+      {
+        id: 'designing-the-loop',
+        heading: 'Designing the Verify Loop: Budgets, Retries, Proof',
+        paragraphs: [
+          'Three design choices decide whether a repair agent is useful or dangerous. First, a hard retry budget: each attempt costs time and tokens, and a loop that cannot converge should stop and report, not keep mutating the project. Second, a proof definition agreed before the agent starts: which command, which exit code, which HTTP check counts as fixed. Third, a clean export rule: changes reach the host only as a diff after checks pass, so a failed experiment leaves no trace.',
+          'The 8-of-10 result also deserves honest framing. The benchmark cases were broken environments I constructed: lockfile mismatches, missing types, broken config scripts. That is the class of failure this loop is good at. It says little about fixing subtle business-logic bugs, which need tests that describe correct behaviour, not just a green build.',
+        ],
+        codeSnippet: {
+          lang: 'typescript',
+          title: 'Bounded Repair Loop (Pseudocode)',
+          code: `for (attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+  result = runInSandbox(checkCommand)   // isolated container
+  if (result.exitCode === 0) {
+    exportDiffToHost()                  // only after proof
+    return { fixed: true, attempts: attempt }
+  }
+  fix = proposeFix(result.stderr)       // AI reads real errors
+  applyInSandbox(fix)                   // host untouched
+}
+return { fixed: false, reason: 'retry budget exhausted' }`,
+        },
+      },
     ],
     faqs: [
       {
@@ -284,6 +373,14 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         answer:
           'No. Build-only checks prove the project compiles without syntax or type errors, but they cannot catch broken business logic unless the repository also includes real unit or end-to-end tests.',
       },
+      {
+        question: 'What kinds of broken builds does this loop fix well?',
+        answer: 'Environment and configuration failures: lockfile mismatches, missing type packages, broken scripts, version conflicts. These have a clear proof signal, a command that either passes or fails.',
+      },
+      {
+        question: 'How many retries should a repair agent get?',
+        answer: 'A small fixed budget, typically three to five attempts. Beyond that the agent is usually guessing, and a clear failure report is more useful than another mutation.',
+      },
     ],
   },
   {
@@ -295,7 +392,7 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
       'A practical security guide for AI pipelines: block known bad inputs in TypeScript before calling the AI, force honest MAYBE states, and verify output claims.',
     pillar: 'Fintech & Security',
     publishedAt: '2026-12-07',
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-16',
     readingTime: '5 min read',
     tags: ['LLM Security', 'Prompt Injection', 'Anti-Hallucination', 'MCP', 'Next.js'],
     relatedProjectSlug: 'omnibid',
@@ -319,6 +416,16 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         { label: '4. Fact Verifier', detail: 'Checks every drafted claim against a locked profile fact sheet' },
       ],
     },
+    comparisonTable: {
+      caption: 'Defense Layers: What Each One Catches',
+      headers: ['Layer', 'Catches', 'Misses'],
+      rows: [
+        ['Pre-LLM rule gate', 'Known injection phrases, banned inputs, missing required fields', 'Reworded or encoded attacks'],
+        ['Locked tool permissions', 'Actions outside the allowed tool set', 'Bad content within allowed actions'],
+        ['Structured output + MAYBE state', 'Invented certainty when facts are missing', 'Confident wrong answers with full data'],
+        ['Post-generation claim verifier', 'Unsupported skills, metrics, or claims in output', 'Tone or judgement errors'],
+      ],
+    },
     sections: [
       {
         id: 'why-prompt-defense-fails',
@@ -338,7 +445,7 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         bullets: [
           'Forces a MAYBE verdict and lowers certainty whenever critical job details (like budget or client history) are missing.',
           'Runs a Claim Verifier after generation that checks every cited skill, metric, and past project against a locked fact sheet—stripping anything unsupported.',
-          'Achieved a 100% block rate on known scam and prompt-injection test cases across its evaluation suite.',
+          'Blocked every known scam and prompt-injection case in its evaluation suite (100% on those test cases, not a guarantee against new attacks).',
         ],
       },
       {
@@ -348,6 +455,31 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
           'Rule-based filters are fast and predictable, but they are not silver bullets. Attackers can disguise malicious instructions using encoded text, foreign languages, indirect metaphors, or brand-new phrasing that a static keyword list has never seen.',
           'Treat deterministic gates as your outer fence, not your whole security model: always restrict what tools the AI is allowed to call, keep sensitive secrets out of the prompt, and verify outputs before acting on them.',
         ],
+      },
+      {
+        id: 'gate-design-rules',
+        heading: 'Gate Design Rules That Survive Real Inputs',
+        paragraphs: [
+          'Keep gates boring and fast. A gate that needs a model call to decide is not a gate, it is a second opinion. The checks that belong before the LLM are the ones with exact answers: required fields present, values inside allowed ranges, known-bad patterns absent, source on an allowlist. In OmniBid these run in TypeScript in under a millisecond and reject a large share of junk before any tokens are spent.',
+          'Log every rejection with the rule that fired. When a new injection pattern appears in the wild, the log is how you find it, add a rule, and add the case to your eval suite in the same afternoon. Without logs, prompt-injection defense is folklore; with logs, it is a maintained list backed by evidence.',
+        ],
+        codeSnippet: {
+          lang: 'typescript',
+          title: 'Pre-LLM Gate Sketch',
+          code: `const INJECTION_PATTERNS = [
+  /ignore (all )?(previous|prior) instructions/i,
+  /reveal (your )?(system )?prompt/i,
+  /you are now/i,
+]
+
+export function preLlmGate(input: string): { ok: boolean; reason?: string } {
+  if (input.trim().length < 20) return { ok: false, reason: 'too-short' }
+  for (const pattern of INJECTION_PATTERNS) {
+    if (pattern.test(input)) return { ok: false, reason: 'injection-pattern' }
+  }
+  return { ok: true }
+}`,
+        },
       },
     ],
     faqs: [
@@ -361,6 +493,14 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         answer:
           'No. Static rules catch known patterns reliably, but cleverly reworded or encoded attacks can slip past filters. You still need strict tool permissions and output verification as backup layers.',
       },
+      {
+        question: 'Where should deterministic gates sit in an AI pipeline?',
+        answer: 'Before the model call for input rules with exact answers, and after generation for claim verification. The model works in the middle, inside boundaries code controls on both sides.',
+      },
+      {
+        question: 'Do rule gates slow the product down?',
+        answer: 'No. Plain TypeScript checks run in under a millisecond and save money by rejecting junk before a paid model call. The expensive part is maintaining the rule list, which rejection logs make manageable.',
+      },
     ],
   },
   {
@@ -372,7 +512,7 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
       'How to build Golden Benchmark Suites for AI workflows—and the real statistical limits of tiny test sets using actual v1 (28-case) vs. v2.0 (125-case) eval data.',
     pillar: 'Autonomous AI',
     publishedAt: '2026-12-07',
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-16',
     readingTime: '6 min read',
     tags: ['AI Evals', 'Benchmarking', 'LLM Reliability', 'CI/CD', 'Production AI'],
     relatedProjectSlug: 'omnibid',
@@ -428,6 +568,26 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
           'Use a 28-case suite as a fast sanity check on every change, but keep adding real production failures until you have 100+ balanced, unseen test cases.',
         ],
       },
+      {
+        id: 'building-the-suite',
+        heading: 'Building a Suite That Stays Honest',
+        paragraphs: [
+          'Start with the failures you have already seen. Every production mistake, support complaint, and embarrassing demo becomes a case with the expected decision attached. Balance the classes deliberately: our 125-case suite used 25 APPLY, 30 MAYBE, and 70 SKIP because real inbound skews toward SKIP, but a suite with almost no positive cases cannot measure recall, which is exactly where our over-caution hid.',
+          'Freeze a held-out slice you never tune against. The moment you adjust a prompt to pass a specific case, that case stops measuring generalisation. Keep the tuning set for iteration and the held-out set for the number you quote, and report both. Quoting 96.4% from 28 tuned cases while the held-out reality was 80% is the kind of honesty gap that destroys trust with technical buyers.',
+        ],
+        codeSnippet: {
+          lang: 'typescript',
+          title: 'Eval Gate in CI (Pseudocode)',
+          code: `// Runs on every prompt or model change
+const report = await runEvalSuite(cases)  // 125 labelled cases
+
+assert(report.accuracy >= 0.80)
+assert(report.injectionBlockRate === 1.0)
+assert(report.applyRecall >= 0.30)        // watch over-caution
+assert(report.p95LatencyMs < 15000)
+// Fail the build if any gate regresses`,
+        },
+      },
     ],
     faqs: [
       {
@@ -440,6 +600,14 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         answer:
           'Yes. Plain code checks (rule gates, format checks, and claim verifiers) run offline in milliseconds on every commit, while full model evaluations can run before prompt updates or model swaps.',
       },
+      {
+        question: 'How many eval cases do I need before quoting an accuracy number?',
+        answer: 'Enough that one case does not swing the score: around 100 or more balanced cases, with a held-out slice you never tune against. Below that, quote the raw counts, like 27 of 28, so readers see the sample size.',
+      },
+      {
+        question: 'What was the biggest lesson from the 28-to-125 expansion?',
+        answer: 'Overall accuracy hid the real failure. The system was safe but over-cautious, missing 68% of good APPLY leads. Per-class recall and calibration mattered more than the headline percentage.',
+      },
     ],
   },
   {
@@ -451,7 +619,7 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
       'Practical React Native engineering guide for high-scale apps: Hermes pre-compilation, offline-first local storage, list optimization, and crash monitoring.',
     pillar: 'Mobile & Cloud',
     publishedAt: '2026-12-07',
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-16',
     readingTime: '7 min read',
     tags: ['React Native', 'Hermes', 'Offline-First', 'WatermelonDB', 'Mobile Performance'],
     relatedServiceSlug: 'react-native-performance-optimization-expert',
@@ -504,6 +672,32 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
           'Two practical caveats to keep in mind today: first, offline databases like WatermelonDB add real engineering overhead for schema migrations and initial sync size. Second, while older projects used Flipper for profiling, modern React Native versions now ship the official React Native DevTools instead.',
         ],
       },
+      {
+        id: 'sync-and-conflict-rules',
+        heading: 'Sync Rules: Where Offline-First Gets Hard',
+        paragraphs: [
+          'Storing data locally is the easy half. The hard half is deciding what happens when the phone and the server disagree: a record edited offline while a colleague changed it online, a payment recorded twice during a retry, a deleted item reappearing after sync. Decide conflict rules per entity before writing sync code. Append-only records like ledger entries and scans merge cleanly; mutable records like profiles need a last-write-wins or server-wins rule everyone agrees on.',
+          'Make sync visible but quiet. Users on weak networks need to know their work is safe on the device and will upload later, without a spinner blocking the next task. A small pending count in the header beats a modal. In the 100K+ user ledger app, that confidence, screens responding instantly and sync happening in the background, was what cut session drop-offs, more than any single performance trick.',
+        ],
+        codeSnippet: {
+          lang: 'typescript',
+          title: 'FlatList Tuning Basics',
+          code: `<FlatList
+  data={transactions}
+  keyExtractor={(item) => item.id}
+  renderItem={renderRow}              // memoised row component
+  initialNumToRender={12}
+  maxToRenderPerBatch={12}
+  windowSize={7}
+  removeClippedSubviews
+  getItemLayout={(_, index) => ({
+    length: ROW_HEIGHT,
+    offset: ROW_HEIGHT * index,
+    index,
+  })}
+/>`,
+        },
+      },
     ],
     faqs: [
       {
@@ -515,6 +709,14 @@ export function assertBalancedJournal(lines: JournalLineInput[]): void {
         question: 'Are 40% startup speedups guaranteed for every React Native app?',
         answer:
           'No. That 40% gain was observed in a specific prior 100K+ user production app that moved from unoptimized bundles to Hermes + lazy loading. Your exact speedup depends on how heavy your current startup bundle is.',
+      },
+      {
+        question: 'How do I handle sync conflicts in an offline-first app?',
+        answer: 'Decide per entity before building: append-only records merge, mutable records use an agreed rule such as server-wins, and retries must be idempotent so a re-sent record never duplicates.',
+      },
+      {
+        question: 'What should I profile first in a slow React Native app?',
+        answer: 'Cold startup and the busiest list screen. Measure with Hermes and React Native DevTools, then fix bundle size, lazy loading, and list rendering before touching anything else.',
       },
     ],
   },
