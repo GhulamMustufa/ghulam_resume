@@ -223,21 +223,21 @@ export const engagementModels: EngagementModel[] = [
 export const agencyProcess = [
   {
     step: '01',
-    title: 'Technical Discovery',
+    title: 'Fit Call + Fixed Scope',
     description:
-      'We analyze your product goals, technical constraints, user requirements, and system architecture to define a fixed scope and milestone timeline.',
+      'A 15-min fit call to pick one AI workflow worth shipping. We agree the fixed scope, price (USD 750–1,500) and success criteria before any code is written.',
   },
   {
     step: '02',
-    title: 'Sprint Architecture & Build',
+    title: 'Build With Guardrails & Evals',
     description:
-      'We engineer with high velocity in 2-week sprint cycles, providing live staging previews, async updates, and continuous integration testing.',
+      '7 days of founder-led building: deterministic guardrails first — AI suggests, code checks, a human approves — with an eval set proving quality before launch.',
   },
   {
     step: '03',
-    title: 'Production Handover & Warranty',
+    title: 'Handover + Measure',
     description:
-      'We deploy to your cloud infrastructure, transfer 100% intellectual property rights, provide complete documentation, and support you with a 30-day warranty.',
+      'Deployed to your infrastructure with documentation and 100% IP transfer. We measure cost, latency and quality against the agreed criteria, then decide the next step together.',
   },
 ]
 

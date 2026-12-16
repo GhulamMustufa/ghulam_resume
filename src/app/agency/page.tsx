@@ -136,38 +136,53 @@ export default function AgencyHomePage() {
           {/* Availability Badge */}
           <div className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 sm:px-3.5 text-[0.7rem] sm:text-xs font-mono font-medium text-emerald-400">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
-            <span>ACCEPTING SELECT Q4 ARCHITECTURE &amp; AI PROJECTS</span>
+            <span>SAFE AI PILOT · 7 DAYS · FIXED SCOPE · USD 750–1,500</span>
           </div>
 
           {/* Main Headline */}
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.15] sm:leading-[1.1]">
-            Engineering High-Performance Software &amp;{' '}
+            Ship one safe AI workflow in{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-300 to-indigo-400">
-              Autonomous AI Systems.
+              7 days.
             </span>
           </h1>
 
           {/* Subheadline */}
           <p className="mt-4 sm:mt-6 text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed max-w-2xl">
-            {agencyBrand.subheadline}
+            The Safe AI Pilot: one AI workflow added to your product, fixed scope,{' '}
+            <strong className="text-white">USD 750–1,500</strong> — with deterministic guardrails, evals and
+            human approval built in from day one. Founder-led by Ghulam Mustafa. {agencyBrand.subheadline}
           </p>
 
           {/* CTAs */}
           <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 w-full sm:w-auto">
             <a
-              href="#contact"
+              href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
+              target="_blank"
+              rel="noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all active:scale-[0.99] sm:hover:scale-[1.02]"
             >
-              Start a Project Discovery
+              Book a 15-min fit call
               <ArrowRight size={15} />
             </a>
             <a
-              href="#case-studies"
+              href={`mailto:${agencyBrand.email}?subject=${encodeURIComponent('Safe AI Pilot — 7-day fixed scope')}`}
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-6 py-3.5 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-white/[0.08] hover:border-white/20 transition-all text-center"
             >
-              Explore Client Results
+              <Mail size={15} />
+              {agencyBrand.email}
             </a>
           </div>
+          <p className="mt-4 text-xs sm:text-sm text-slate-400">
+            Not ready to talk?{' '}
+            <a href="/agency/checklist" className="font-semibold text-blue-400 hover:text-blue-300 underline underline-offset-4">
+              Get the free Safe AI Launch Checklist
+            </a>{' '}
+            ·{' '}
+            <a href="#case-studies" className="font-semibold text-slate-300 hover:text-white underline underline-offset-4">
+              See client results
+            </a>
+          </p>
         </div>
 
         {/* Stats Grid */}
@@ -230,7 +245,10 @@ export default function AgencyHomePage() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-slate-400 max-w-md">
-            Anonymized benchmarks from mission-critical platforms architected by Ghulam Mustafa prior to and alongside GM Labs.
+            Anonymized benchmarks from mission-critical platforms architected by Ghulam Mustafa prior to and alongside GM Labs.{' '}
+            <a href="https://ghulam-mustafa.com/projects" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-400 hover:text-blue-300 underline underline-offset-4">
+              Full project case studies
+            </a>
           </p>
         </div>
 
@@ -561,7 +579,7 @@ export default function AgencyHomePage() {
             METHODOLOGY
           </p>
           <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-            Our 3-Phase Delivery Framework
+            Safe AI Pilot: How It Works in 3 Steps
           </h2>
         </div>
 
@@ -575,6 +593,71 @@ export default function AgencyHomePage() {
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">{p.description}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ─────────────────────────────────────────
+          6B. WHO IT'S FOR / NOT FOR + LEAD MAGNET
+      ───────────────────────────────────────── */}
+      <section id="who-its-for" className="scroll-mt-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div className="mb-6 sm:mb-8 pb-3 border-b border-white/[0.08]">
+          <p className="text-[0.68rem] sm:text-xs font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">
+            HONEST FIT CHECK
+          </p>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            Who the Safe AI Pilot Is For
+          </h2>
+        </div>
+        <div className="grid gap-4 sm:gap-6 md:grid-cols-2">
+          <div className="rounded-2xl sm:rounded-3xl border border-emerald-500/20 bg-emerald-950/10 p-5 sm:p-7">
+            <h3 className="text-base sm:text-lg font-bold text-white mb-4">This is for you if…</h3>
+            <div className="space-y-2.5">
+              {[
+                'You have a live product or real users and want one AI workflow added safely',
+                'You want proof in 7 days before committing to a bigger AI build',
+                'You care about guardrails, evals and human approval — not demo magic',
+                'You want to work directly with the founder-engineer, no handoffs',
+              ].map((item) => (
+                <div key={item} className="flex items-start gap-2 text-xs sm:text-sm text-slate-300">
+                  <CheckCircle2 size={14} className="text-emerald-400 shrink-0 mt-0.5" />
+                  <span>{item}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-white/[0.02] p-5 sm:p-7">
+            <h3 className="text-base sm:text-lg font-bold text-white mb-4">This is not for you if…</h3>
+            <div className="space-y-2.5">
+              {[
+                'You only have an idea — no product, users or data yet',
+                'There is no budget for a paid pilot (USD 750–1,500 fixed scope)',
+                'You want a full engineering team or a whole product built overnight',
+                'You want AI with no human review on high-stakes decisions',
+              ].map((item) => (
+                <div key={item} className="flex items-start gap-2 text-xs sm:text-sm text-slate-400">
+                  <span className="text-rose-400 shrink-0 mt-0.5 font-bold" aria-hidden="true">✕</span>
+                  <span>{item}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-4 sm:mt-6 rounded-2xl sm:rounded-3xl border border-blue-500/20 bg-gradient-to-b from-blue-950/20 via-white/[0.02] to-transparent p-5 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p className="text-[0.68rem] font-mono font-bold text-blue-400 uppercase tracking-widest mb-1">FREE LEAD MAGNET</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">Safe AI Launch Checklist</h3>
+            <p className="text-xs sm:text-sm text-slate-400 mt-1 max-w-xl">
+              15 practical checks — guardrails, evals, human approval, cost/latency and privacy — before you ship AI to real users. Free, no email required.
+            </p>
+          </div>
+          <a
+            href="/agency/checklist"
+            className="shrink-0 inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all"
+          >
+            Get the free checklist
+            <ArrowRight size={15} />
+          </a>
         </div>
       </section>
 
@@ -648,6 +731,9 @@ export default function AgencyHomePage() {
             <p className="text-xs sm:text-sm md:text-base text-slate-300 leading-relaxed">
               Whether you need to ship a new product from scratch, integrate deterministic AI workflows, or scale an existing codebase, let&apos;s talk technical requirements.
             </p>
+            <p className="text-sm sm:text-base font-semibold text-white">
+              Start small: Safe AI Pilot — 7 days, fixed scope, USD 750–1,500.
+            </p>
 
             {/* Interactive Scope Pre-Selection */}
             <div className="pt-3 pb-1">
@@ -673,6 +759,15 @@ export default function AgencyHomePage() {
             </div>
 
             <div className="pt-4 sm:pt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-4">
+              <a
+                href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
+                target="_blank"
+                rel="noreferrer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 px-5 py-3 sm:px-6 sm:py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 hover:bg-emerald-500 transition-all active:scale-[0.99] sm:hover:scale-[1.02]"
+              >
+                Book a 15-min fit call
+                <ArrowRight size={15} />
+              </a>
               <a
                 href={`mailto:${agencyBrand.email}?subject=${encodeURIComponent(`Project Inquiry: ${selectedProjectType} via GM Labs`)}`}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 sm:px-6 sm:py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all active:scale-[0.99] sm:hover:scale-[1.02]"

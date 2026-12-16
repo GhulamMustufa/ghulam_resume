@@ -91,6 +91,27 @@ export function HeroSection() {
                 <ArrowRight size={15} />
               </a>
             </motion.div>
+            <motion.p variants={fadeInUp} className="mt-4 text-sm" style={{ color: 'var(--color-text-muted)' }}>
+              Founders: start with the{' '}
+              <a
+                href="https://agency.ghulam-mustafa.com"
+                onClick={() => track('Pilot Strip - GM Labs')}
+                className="font-semibold underline underline-offset-4"
+                style={{ color: 'var(--color-accent-blue-text)' }}
+              >
+                Safe AI Pilot — 7 days, fixed scope, USD 750–1,500
+              </a>{' '}
+              via GM Labs, or grab the{' '}
+              <a
+                href="https://agency.ghulam-mustafa.com/checklist"
+                onClick={() => track('Pilot Strip - Checklist')}
+                className="font-semibold underline underline-offset-4"
+                style={{ color: 'var(--color-accent-blue-text)' }}
+              >
+                free Safe AI Launch Checklist
+              </a>
+              .
+            </motion.p>
           </div>
 
           {/* Photo */}

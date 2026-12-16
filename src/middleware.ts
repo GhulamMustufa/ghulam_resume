@@ -72,5 +72,5 @@ export function middleware(request: NextRequest) {
 
 // Run middleware on all paths except static assets
 export const config = {
-  matcher: ['/((?!api|_next/static|_next/image|favicon.ico|assets|.*\\.png|.*\\.jpg).*)'],
+  matcher: ['/((?!api|_next/static|_next/image|favicon.ico|assets|.*\\.(?:png|jpg|jpeg|svg|ico|md|txt|pdf|mp4|vtt)).*)'],
 }
