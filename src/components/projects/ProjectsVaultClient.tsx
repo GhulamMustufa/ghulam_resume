@@ -29,6 +29,7 @@ type SerializedProject = {
 
 export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
   const [filter, setFilter] = useState<FilterKey>('all')
+  const [showAll, setShowAll] = useState(false)
   const { theme } = useTheme()
   const isDark = theme.includes('dark')
 
@@ -46,7 +47,8 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
     { key: 'enterprise-rd', label: `Ops & GovTech R&D (${counts['enterprise-rd']})` },
   ]
 
-  const visible = filter === 'all' ? items : items.filter((p) => p.track === filter)
+  const filtered = filter === 'all' ? items : items.filter((p) => p.track === filter)
+  const visible = showAll ? filtered : filtered.slice(0, 6)
 
   return (
     <div className="pt-8 pb-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -64,7 +66,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
       <header className="mb-8">
         <p
           className="text-mono mb-2"
-          style={{ color: 'var(--color-accent-text)', fontSize: '0.7rem', letterSpacing: '0.16em' }}
+          style={{ color: 'var(--color-accent-text)', fontSize: '0.75rem', letterSpacing: '0.16em' }}
         >
           ⬡ ENGINEERING_VAULT · {items.length}_SYSTEMS
         </p>
@@ -83,8 +85,8 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
               <button
                 key={tab.key}
                 type="button"
-                onClick={() => setFilter(tab.key)}
-                className="text-mono rounded-md px-3 py-1.5 text-xs font-medium transition-all"
+                onClick={() => { setFilter(tab.key); setShowAll(false) }}
+                className="text-mono inline-flex min-h-11 items-center whitespace-nowrap rounded-md px-3 text-xs font-medium transition-all"
                 style={
                   active
                     ? {
@@ -106,11 +108,11 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
         </div>
       </header>
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="divide-y" style={{ borderTop: '2px solid var(--color-text-main)', borderBottom: '1px solid var(--color-border-default)' }}>
         {visible.map((project) => (
           <article
             key={project.slug}
-            className="surface-card group relative flex flex-col justify-between p-5"
+            className="group relative py-7 sm:py-8" style={{ borderColor: 'var(--color-border-default)' }}
           >
             <Link
               href={`/projects/${project.slug}`}
@@ -128,7 +130,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
                       border: '1px solid var(--color-accent-blue-border)',
                       borderRadius: '3px',
                       color: 'var(--color-accent-blue-text)',
-                      fontSize: '0.6rem',
+                      fontSize: '0.75rem',
                       letterSpacing: '0.12em',
                     }}
                   >
@@ -141,7 +143,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
                       border: '1px solid var(--color-border-default)',
                       borderRadius: '3px',
                       color: 'var(--color-text-muted)',
-                      fontSize: '0.58rem',
+                      fontSize: '0.75rem',
                       letterSpacing: '0.08em',
                     }}
                   >
@@ -158,7 +160,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
               </div>
 
               <h2
-                className="mb-3 text-base sm:text-lg font-semibold"
+                className="font-display mb-3 text-2xl sm:text-3xl leading-tight"
                 style={{ color: 'var(--color-text-main)', letterSpacing: '-0.01em' }}
               >
                 {project.title}
@@ -196,7 +198,7 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
                       className="text-mono mb-1 font-semibold"
                       style={{
                         color: 'var(--color-text-muted)',
-                        fontSize: '0.62rem',
+                        fontSize: '0.75rem',
                         letterSpacing: '0.12em',
                       }}
                     >
@@ -210,46 +212,26 @@ export function ProjectsVaultClient({ items }: { items: SerializedProject[] }) {
 
             <div className="mt-4">
               {project.metrics.length > 0 && (
-                <div className="flex flex-wrap gap-1.5">
-                  {project.metrics.map((metric) => (
-                    <span
-                      key={metric}
-                      className="inline-block px-2 py-0.5 text-xs font-medium"
-                      style={{
-                        background: 'var(--color-accent-green-bg)',
-                        border: '1px solid var(--color-accent-green-border)',
-                        borderRadius: '4px',
-                        color: 'var(--color-accent-green-text)',
-                      }}
-                    >
-                      {metric}
-                    </span>
-                  ))}
-                </div>
+                <p className="font-mono text-sm font-bold leading-relaxed" style={{ color: 'var(--color-accent-green-text)' }}>
+                  {project.metrics.join(' · ')}
+                </p>
               )}
 
-              <div className="mt-3 flex flex-wrap gap-1.5">
-                {project.stack.map((tech) => (
-                  <span
-                    key={tech}
-                    className="inline-block px-2 py-0.5 text-xs"
-                    style={{
-                      background: 'var(--color-bg-subtle)',
-                      border: '1px solid var(--color-border-default)',
-                      borderRadius: '4px',
-                      color: 'var(--color-text-muted)',
-                      fontFamily: 'ui-monospace, monospace',
-                      fontSize: '0.68rem',
-                    }}
-                  >
-                    {tech}
-                  </span>
-                ))}
-              </div>
+              <p className="mt-2 font-mono text-xs leading-relaxed" style={{ color: 'var(--color-text-muted)' }}>
+                {project.stack.join(' · ')}
+              </p>
             </div>
           </article>
         ))}
       </div>
+
+      {filtered.length > 6 && (
+        <div className="mt-8 text-center">
+          <button type="button" onClick={() => setShowAll((v) => !v)} className="inline-flex min-h-11 items-center whitespace-nowrap rounded-md px-5 text-sm font-semibold" style={{ border: '1px solid var(--color-border-default)', color: 'var(--color-text-main)' }}>
+            {showAll ? 'Show fewer' : `See all ${filtered.length} case studies`}
+          </button>
+        </div>
+      )}
 
       {/* Studio Bridge CTA */}
       <div

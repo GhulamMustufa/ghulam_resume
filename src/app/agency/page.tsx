@@ -135,7 +135,7 @@ export default function AgencyHomePage() {
       <section className="pt-8 sm:pt-14 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
         <div className="flex flex-col items-start max-w-4xl">
           {/* Availability Badge */}
-          <div className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-md border border-[var(--color-accent-border)] bg-[var(--color-accent-bg)] px-3 py-1.5 text-xs whitespace-nowrap font-mono font-medium text-[var(--color-accent-text)]">
+          <div className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-md border border-[var(--color-accent-border)] bg-[var(--color-accent-bg)] max-w-full px-3 py-1.5 text-xs sm:whitespace-nowrap font-mono font-medium text-[var(--color-accent-text)]">
             <span className="h-2 w-2 rounded-full bg-[var(--color-cta-bg)] animate-pulse shrink-0" />
             <span>SAFE AI PILOT · 7 DAYS · FIXED SCOPE · USD 750–1,500</span>
           </div>
@@ -202,30 +202,25 @@ export default function AgencyHomePage() {
           ))}
         </div>
 
-        {/* Battle-Tested Enterprise Tech Stack Strip */}
-        <div className="mt-8 pt-6 border-t border-[var(--color-border)]">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3.5">
-            <p className="text-xs font-mono font-semibold uppercase tracking-widest text-[var(--color-accent-text)]">
-              CORE PRODUCTION STACK · EXTENDED STACK ALSO AVAILABLE
-            </p>
-            <p className="text-xs font-mono text-[var(--color-text-muted)]">
-              Founder-Led · Highlighted = Production Track Record
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            {agencyTechStack.map((tech) => (
-              <span
-                key={tech.name}
-                className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-mono transition-colors ${
-                  tech.highlight
-                    ? 'border border-[var(--color-accent-border)] bg-[var(--color-cta-bg)]/10 text-[var(--color-accent-text)] font-medium'
-                    : 'border border-[var(--color-border)] bg-white/[0.02] text-[var(--color-text-secondary)] hover:border-[var(--color-border)]'
-                }`}
-              >
-                {tech.highlight && <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-cta-bg)] shrink-0" />}
-                <span>{tech.name}</span>
-                <span className="text-[0.65rem] text-[var(--color-text-muted)] font-sans">· {tech.category}</span>
-              </span>
+        {/* Tech stack: grouped plain list, no chip wall */}
+        <div className="mt-10 pt-6 border-t-2 border-[var(--color-text-main)]">
+          <div className="grid gap-8 md:grid-cols-2">
+            {[
+              { label: 'Core production stack', note: 'Production track record', items: agencyTechStack.filter((t) => !t.category.startsWith('Extended Stack')), muted: false },
+              { label: 'Also build with', note: 'Extended stack, available for engagements', items: agencyTechStack.filter((t) => t.category.startsWith('Extended Stack')), muted: true },
+            ].map((group) => (
+              <div key={group.label}>
+                <h3 className="font-display text-lg text-[var(--color-text-main)]">{group.label}</h3>
+                <p className="mt-0.5 text-xs text-[var(--color-text-muted)]">{group.note}</p>
+                <ul className="mt-3 divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
+                  {group.items.map((tech) => (
+                    <li key={tech.name} className="flex items-baseline justify-between gap-4 py-2.5">
+                      <span className={`text-sm ${group.muted ? 'text-[var(--color-text-secondary)]' : 'font-medium text-[var(--color-text-main)]'}`}>{tech.name}</span>
+                      <span className="shrink-0 text-right font-mono text-xs text-[var(--color-text-muted)]">{tech.category.replace('Extended Stack · ', '')}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
         </div>
@@ -252,48 +247,28 @@ export default function AgencyHomePage() {
           </p>
         </div>
 
-        <div className="grid gap-4 sm:gap-6 md:grid-cols-2">
+        <div className="divide-y divide-[var(--color-border)] border-y-2 border-[var(--color-text-main)]">
           {agencyCaseStudies.map((cs) => (
-            <article
-              key={cs.id}
-              className="rounded-md sm:rounded-md border border-[var(--color-border)] bg-white/[0.02] p-5 sm:p-7 md:p-8 flex flex-col justify-between hover:border-[var(--color-accent-border)] transition-colors"
-            >
-              <div>
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 sm:mb-4">
-                  <span className="text-xs font-mono font-semibold px-2.5 py-1 rounded-md bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)]">
-                    {cs.category}
-                  </span>
-                  <span className="text-xs font-mono font-bold text-[var(--color-accent-text)]">
-                    {cs.metric}
-                  </span>
-                </div>
-
-                <h3 className="text-lg sm:text-xl font-bold text-[var(--color-text-main)] tracking-tight mb-1.5">
-                  {cs.title}
-                </h3>
-                <p className="text-xs text-[var(--color-text-muted)] font-medium mb-3 sm:mb-4">{cs.client}</p>
-
-                <div className="space-y-3 text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed mb-5">
+            <article key={cs.id} className="grid gap-4 py-7 sm:py-8 md:grid-cols-[1fr_220px] md:gap-10">
+              <div className="min-w-0">
+                <p className="font-mono text-xs uppercase tracking-widest text-[var(--color-accent-text)]">{cs.category}</p>
+                <h3 className="font-display mt-2 text-2xl leading-tight text-[var(--color-text-main)] sm:text-3xl">{cs.title}</h3>
+                <p className="mt-1 text-sm text-[var(--color-text-muted)]">{cs.client}</p>
+                <div className="mt-4 grid gap-4 text-sm leading-relaxed sm:grid-cols-2">
                   <div>
-                    <span className="text-[var(--color-text-muted)] font-mono text-xs uppercase block">Challenge</span>
-                    <p className="mt-0.5 text-[var(--color-text-muted)]">{cs.context}</p>
+                    <p className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-muted)]">Challenge</p>
+                    <p className="mt-1 text-[var(--color-text-secondary)]">{cs.context}</p>
                   </div>
                   <div>
-                    <span className="text-[var(--color-text-muted)] font-mono text-xs uppercase block">Outcome &amp; Engineering</span>
-                    <p className="mt-0.5 text-[var(--color-text-secondary)]">{cs.outcome}</p>
+                    <p className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-muted)]">Outcome &amp; engineering</p>
+                    <p className="mt-1 text-[var(--color-text-secondary)]">{cs.outcome}</p>
                   </div>
                 </div>
+                <p className="mt-4 font-mono text-xs leading-relaxed text-[var(--color-text-muted)]">{cs.technologies.join(' · ')}</p>
               </div>
-
-              <div className="flex flex-wrap gap-1.5 pt-3.5 border-t border-[var(--color-border)]">
-                {cs.technologies.map((tech) => (
-                  <span
-                    key={tech}
-                    className="rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] px-2 py-0.5 text-xs font-mono text-[var(--color-text-muted)]"
-                  >
-                    {tech}
-                  </span>
-                ))}
+              <div className="md:border-l md:border-[var(--color-border)] md:pl-8">
+                <p className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-muted)]">Result</p>
+                <p className="mt-2 font-mono text-xl font-bold leading-snug text-[var(--color-accent-text)]">{cs.metric}</p>
               </div>
             </article>
           ))}
@@ -426,16 +401,9 @@ export default function AgencyHomePage() {
                   </div>
                 </div>
 
-                <div className="flex flex-wrap gap-1.5 pt-3.5 border-t border-[var(--color-border)]">
-                  {service.technologies.map((t) => (
-                    <span
-                      key={t}
-                      className="rounded-md border border-[var(--color-border)] bg-[var(--color-surface-1)] px-2 py-0.5 text-xs font-mono text-[var(--color-text-muted)]"
-                    >
-                      {t}
-                    </span>
-                  ))}
-                </div>
+                <p className="pt-3.5 border-t border-[var(--color-border)] font-mono text-xs leading-relaxed text-[var(--color-text-muted)]">
+                  {service.technologies.join(' · ')}
+                </p>
               </div>
             )
           })}
@@ -690,13 +658,11 @@ export default function AgencyHomePage() {
                 <button
                   type="button"
                   onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
-                  className="w-full text-left p-5 sm:p-6 flex items-start justify-between gap-4 focus:outline-none"
+                  className="w-full min-h-11 text-left p-5 sm:p-6 flex items-start justify-between gap-4"
                   aria-expanded={isOpen}
                 >
                   <div className="space-y-1.5 pr-2">
-                    <span className="inline-block text-[0.65rem] font-mono font-semibold px-2 py-0.5 rounded bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)]">
-                      {faq.category}
-                    </span>
+                    <span className="block font-mono text-xs font-semibold uppercase tracking-wider text-[var(--color-accent-text)]">{faq.category}</span>
                     <h3 className="text-sm sm:text-base font-bold text-[var(--color-text-main)] tracking-tight leading-snug">
                       {faq.question}
                     </h3>
