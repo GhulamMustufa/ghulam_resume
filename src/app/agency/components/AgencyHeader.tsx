@@ -41,9 +41,8 @@ export function AgencyHeader() {
           className="flex items-center gap-2.5 group"
           onClick={() => setMobileMenuOpen(false)}
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-md bg-[var(--color-cta-bg)]/10 border border-[var(--color-accent-border)] text-[var(--color-accent-text)] font-mono font-bold text-xs group-hover:border-[var(--color-accent-border)] transition-colors">
-            GM
-          </span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.svg" alt="GM Labs logo" className="h-9 w-9 rounded-md border border-[var(--color-accent-border)] object-cover" />
           <div className="flex flex-col">
             <span className="font-mono text-base font-bold tracking-wider text-[var(--color-text-main)]">
               GM LABS
