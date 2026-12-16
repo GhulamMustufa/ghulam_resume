@@ -59,6 +59,10 @@ export default async function ProjectPage({ params }: Props) {
     satolearn: 'full-stack-saas-mvp-development',
   }
   const relatedHub = serviceHubs.find((h) => h.slug === (hubByProject[project.slug] ?? 'hire-senior-software-engineer'))
+  const headerDescription =
+    project.shortSolution ||
+    project.shortResult ||
+    (typeof project.problem === 'string' ? project.problem : undefined)
 
   const appSchema = {
     '@context': 'https://schema.org',
@@ -80,25 +84,25 @@ export default async function ProjectPage({ params }: Props) {
   }
 
   return (
-    <div className="pt-8 pb-16 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="pt-2 pb-12 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }}
       />
-      <div className="mb-8">
-        <Link 
-          href="/" 
-          className="btn-secondary"
+      <div className="mb-3">
+        <Link
+          href="/#projects"
+          className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-medium"
           style={{ color: 'var(--color-text-muted)' }}
         >
-          <ArrowLeft size={16} />
-          Back to Home
+          <ArrowLeft size={15} />
+          All projects
         </Link>
       </div>
 
-      <header className="mb-6 sm:mb-12">
+      <header className="mb-5">
         <span
-          className="text-mono inline-block px-2 py-1 mb-4"
+          className="text-mono inline-block px-2 py-1 mb-3"
           style={{
             background: 'var(--color-accent-blue-bg)',
             border: '1px solid var(--color-accent-blue-border)',
@@ -110,24 +114,46 @@ export default async function ProjectPage({ params }: Props) {
         >
           {project.category.toUpperCase()}
         </span>
-        <h1 className="text-3xl sm:text-4xl font-bold mb-4" style={{ color: 'var(--color-text-main)' }}>
+        <h1 className="font-display text-3xl sm:text-4xl font-bold mb-2" style={{ color: 'var(--color-text-main)', lineHeight: 1.1 }}>
           {project.title}
         </h1>
-        {project.url && (
-          <a
-            href={project.url}
-            target="_blank"
-            rel="noreferrer"
-            className="btn-secondary"
-            style={{ color: 'var(--color-text-muted)' }}
-          >
-            Visit Project <ExternalLink size={16} />
-          </a>
+        {headerDescription && (
+          <p className="max-w-2xl text-base leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
+            {headerDescription}
+          </p>
+        )}
+        {(project.metrics.length > 0 || project.stack.length > 0) && (
+          <p className="mt-3 text-sm leading-relaxed" style={{ color: 'var(--color-text-muted)' }}>
+            {project.metrics.length > 0 && (
+              <span className="font-semibold" style={{ color: 'var(--color-accent-green-text)' }}>
+                {project.metrics.join(' · ')}
+              </span>
+            )}
+            {project.metrics.length > 0 && project.stack.length > 0 && <span aria-hidden="true"> — </span>}
+            {project.stack.length > 0 && <span>{project.stack.join(' · ')}</span>}
+          </p>
+        )}
+        {(project.url || project.repoUrl) && (
+          <div className="mt-4 flex flex-wrap gap-3">
+            {project.url && (
+              <a href={project.url} target="_blank" rel="noreferrer" className="btn-primary">
+                Visit Project <ExternalLink size={15} />
+              </a>
+            )}
+            {project.repoUrl && (
+              <a href={project.repoUrl} target="_blank" rel="noreferrer" className="btn-secondary">
+                View code <ExternalLink size={15} />
+              </a>
+            )}
+            <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="btn-secondary">
+              Book a 15-min fit call
+            </a>
+          </div>
         )}
       </header>
 
       {(project.image || project.imageLight || project.imageDark) && (
-        <div className="relative mb-8 sm:mb-12 w-full overflow-hidden aspect-video rounded-md border border-[var(--color-border-default)] bg-[var(--color-bg-subtle)]">
+        <div className="relative mb-8 w-full overflow-hidden aspect-video rounded-md border border-[var(--color-border-default)] bg-[var(--color-bg-subtle)]">
           {project.image && (
             <Image
               src={project.image}
@@ -141,8 +167,8 @@ export default async function ProjectPage({ params }: Props) {
         </div>
       )}
 
-      <div className="grid gap-12 sm:grid-cols-[2fr_1fr]">
-        <div className="flex flex-col gap-8 text-base sm:text-lg">
+      <div className="grid gap-8 sm:gap-10 sm:grid-cols-[2fr_1fr]">
+        <div className="flex flex-col gap-7 text-base sm:text-lg">
           <section>
             <h2 className="text-mono mb-3 font-semibold" style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', letterSpacing: '0.12em' }}>
               PROBLEM
@@ -165,7 +191,7 @@ export default async function ProjectPage({ params }: Props) {
           </section>
         </div>
 
-        <div className="flex flex-col gap-8">
+        <div className="flex flex-col gap-7">
           {project.metrics.length > 0 && (
             <section>
               <h2 className="text-mono mb-4 font-semibold" style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', letterSpacing: '0.12em' }}>
@@ -216,7 +242,7 @@ export default async function ProjectPage({ params }: Props) {
       </div>
 
       {relatedHub && (
-        <section className="mt-12 surface-card p-5 sm:p-8 rounded-md">
+        <section className="mt-10 surface-card p-5 sm:p-7 rounded-md">
           <h2 className="text-2xl font-bold mb-3" style={{ color: 'var(--color-text-main)' }}>
             Need something like this built?
           </h2>

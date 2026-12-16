@@ -15,10 +15,10 @@ export function HeroSection() {
         variants={staggerContainer}
         initial="hidden"
         animate="visible"
-        className="hero-surface px-1 py-4 sm:p-8 lg:p-10"
+        className="hero-surface px-1 py-3 sm:p-6 lg:p-8"
       >
         {/* Availability badge — IDE style */}
-        <motion.div variants={fadeInUp} className="mb-6 flex items-start sm:items-center gap-2">
+        <motion.div variants={fadeInUp} className="mb-5 flex items-start sm:items-center gap-2">
           <span
             className="inline-flex items-center gap-2 px-2.5 py-1 text-xs font-medium text-left break-words"
             style={{
@@ -35,7 +35,7 @@ export function HeroSection() {
               style={{ background: 'var(--color-accent-green-text)' }}
               aria-hidden="true"
             />
-            AI Engineer · GM Labs founder · Open to senior roles + AI pilots
+            Senior full-stack & mobile · GM Labs founder · Open to senior roles + AI pilots
           </span>
         </motion.div>
 
@@ -49,9 +49,9 @@ export function HeroSection() {
               className="text-display font-bold"
               style={{ color: 'var(--color-text-main)', letterSpacing: '-0.03em' }}
             >
-              Senior full-stack &amp; mobile engineer.{' '}
+              AI Engineer.{' '}
               <span style={{ color: 'var(--color-accent-blue-text)' }}>
-                I build AI agents and RAG that don&apos;t break production.
+                I build agents &amp; RAG that don&apos;t break production.
               </span>
             </motion.h1>
 
@@ -61,12 +61,12 @@ export function HeroSection() {
               className="text-body-lg mt-4 max-w-2xl"
               style={{ color: 'var(--color-text-muted)' }}
             >
-              AI engineer specialising in LLM integration, agentic workflows and RAG — on React, React Native, Next.js and Node.js, 5+ years. Lumida Wealth, Udhaar Book (100K+ users), Dastgyr. Now running GM Labs and open to the right senior role.
+              Senior full-stack & mobile engineer specialising in LLM integration, agentic workflows and RAG — React, React Native, Next.js and Node.js, 5+ years. Lumida Wealth, Udhaar Book (100K+ users), Dastgyr. Now running GM Labs and open to the right senior role.
             </motion.p>
 
-            <div className="mt-8 max-w-2xl"><GateRail /></div>
+            <div className="mt-6 max-w-2xl"><GateRail /></div>
             {/* CTAs */}
-            <motion.div variants={fadeInUp} className="mt-6 flex flex-wrap items-center gap-3 [&>a]:flex-1 sm:[&>a]:flex-none">
+            <motion.div variants={fadeInUp} className="mt-5 flex flex-wrap items-center gap-3 [&>a]:flex-1 sm:[&>a]:flex-none">
               <a
                 href="/resume.pdf"
                 download="Ghulam_Mustafa_Resume.pdf"

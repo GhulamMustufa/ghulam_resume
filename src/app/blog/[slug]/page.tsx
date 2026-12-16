@@ -611,9 +611,9 @@ export default async function BlogArticlePage({ params }: Props) {
         <Image src="/photo.jpg" alt="Ghulam Mustafa" width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-md object-cover" />
         <div>
           <p className="font-display text-lg font-semibold" style={{ color: 'var(--color-text-main)' }}>Ghulam Mustafa</p>
-          <p className="text-sm" style={{ color: 'var(--color-accent-green-text)' }}>Founder &amp; Lead Engineer, GM Labs · Kuala Lumpur</p>
+          <p className="text-sm" style={{ color: 'var(--color-accent-green-text)' }}>AI Engineer · Senior Full-Stack &amp; Mobile Engineer · Kuala Lumpur</p>
           <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-            Senior full-stack and mobile engineer (React, Next.js, React Native, Node.js) building deterministic, safe AI systems: AI suggests, code checks, human approves. Previously Lumida Wealth and Udhaar Book (100K+ users).
+            I build AI agents, RAG and LLM features on React, Next.js, React Native and Node.js — AI suggests, code checks, human approves. Previously Lumida Wealth and Udhaar Book (100K+ users).
           </p>
         </div>
       </section>
