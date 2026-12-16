@@ -160,14 +160,14 @@ export default function AgencyHomePage() {
               href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all active:scale-[0.99] sm:hover:scale-[1.02]"
+              className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-blue-600 px-6 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all active:scale-[0.99] sm:hover:scale-[1.02]"
             >
               Book a 15-min fit call
               <ArrowRight size={15} />
             </a>
             <a
               href={`mailto:${agencyBrand.email}?subject=${encodeURIComponent('Safe AI Pilot — 7-day fixed scope')}`}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-6 py-3.5 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-white/[0.08] hover:border-white/20 transition-all text-center"
+              className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/10 bg-white/[0.04] px-6 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-white/[0.08] hover:border-white/20 transition-all text-center"
             >
               <Mail size={15} />
               {agencyBrand.email}
@@ -560,7 +560,7 @@ export default function AgencyHomePage() {
               <a
                 href={model.title === 'Safe AI Pilot' ? 'https://cal.com/ghulam-mustafa-ecxxcu/15min' : '#contact'}
                 {...(model.title === 'Safe AI Pilot' ? { target: '_blank', rel: 'noreferrer' } : {})}
-                className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.04] py-2.5 text-xs font-semibold text-white hover:bg-blue-600 hover:border-blue-600 transition-colors"
+                className="flex h-11 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-white/10 bg-white/[0.04] px-3 text-xs font-semibold text-white hover:bg-blue-600 hover:border-blue-600 transition-colors"
               >
                 {model.title === 'Safe AI Pilot' ? 'Book a 15-min fit call' : `Inquire for ${model.title}`}
                 <ArrowRight size={13} />
@@ -653,7 +653,7 @@ export default function AgencyHomePage() {
           </div>
           <a
             href="/agency/checklist"
-            className="shrink-0 inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all"
+            className="inline-flex h-12 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-blue-600 px-6 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all"
           >
             Get the free checklist
             <ArrowRight size={15} />
@@ -758,40 +758,40 @@ export default function AgencyHomePage() {
               </div>
             </div>
 
-            <div className="pt-4 sm:pt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-4">
+            <div className="pt-4 sm:pt-6 grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 w-full">
               <a
                 href="https://cal.com/ghulam-mustafa-ecxxcu/15min"
                 target="_blank"
                 rel="noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 px-5 py-3 sm:px-6 sm:py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 hover:bg-emerald-500 transition-all active:scale-[0.99] sm:hover:scale-[1.02]"
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-emerald-600 px-3 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 hover:bg-emerald-500 transition-all active:scale-[0.99]"
               >
-                Book a 15-min fit call
-                <ArrowRight size={15} />
+                Book 15-min call
+                <ArrowRight size={15} className="shrink-0" />
               </a>
               <a
                 href={`mailto:${agencyBrand.email}?subject=${encodeURIComponent(`Project Inquiry: ${selectedProjectType} via GM Labs`)}`}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 sm:px-6 sm:py-3.5 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all active:scale-[0.99] sm:hover:scale-[1.02]"
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-blue-600 px-3 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-blue-500/20 hover:bg-blue-500 transition-all active:scale-[0.99]"
               >
-                <Mail size={15} />
-                <span>Email for {selectedProjectType.split(' ')[0]}</span>
+                <Mail size={15} className="shrink-0" />
+                <span>Email us</span>
               </a>
 
               <a
                 href={`https://wa.me/60148130908?text=${encodeURIComponent(`Hi Ghulam, I am reaching out via GM Labs regarding: ${selectedProjectType}. Let's discuss technical requirements.`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-5 py-3 sm:px-6 sm:py-3.5 text-xs sm:text-sm font-semibold text-emerald-300 hover:bg-emerald-500/20 transition-all text-center"
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 text-xs sm:text-sm font-semibold text-emerald-300 hover:bg-emerald-500/20 transition-all text-center"
               >
-                <MessageCircle size={15} />
-                <span>WhatsApp Us</span>
+                <MessageCircle size={15} className="shrink-0" />
+                <span>WhatsApp</span>
               </a>
 
               <button
                 onClick={handleCopyEmail}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-5 py-3.5 text-xs sm:text-sm font-semibold text-slate-300 hover:bg-white/[0.08] transition-all"
+                className="flex h-12 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-white/10 bg-white/[0.04] px-3 text-xs sm:text-sm font-semibold text-slate-300 hover:bg-white/[0.08] transition-all"
               >
-                {copiedEmail ? <Check size={15} className="text-emerald-400" /> : <Copy size={15} />}
-                <span>{copiedEmail ? 'Email Copied!' : 'Copy Email'}</span>
+                {copiedEmail ? <Check size={15} className="shrink-0 text-emerald-400" /> : <Copy size={15} className="shrink-0" />}
+                <span>{copiedEmail ? 'Copied!' : 'Copy email'}</span>
               </button>
             </div>
 
