@@ -54,8 +54,8 @@ export const metadata: Metadata = {
 
   icons: {
     icon: [
-      { url: '/icon-light.png', media: '(prefers-color-scheme: light)' },
-      { url: '/icon-dark.png', media: '(prefers-color-scheme: dark)' },
+      { url: '/icon-light.svg', media: '(prefers-color-scheme: light)' },
+      { url: '/icon-dark.svg', media: '(prefers-color-scheme: dark)' },
     ],
   },
   robots: {
@@ -82,7 +82,7 @@ function buildJsonLd(isAgency: boolean) {
         name: 'GM Labs',
         alternateName: 'GM Labs Technology Consulting',
         url: 'https://agency.ghulam-mustafa.com',
-        logo: 'https://agency.ghulam-mustafa.com/logo.png',
+        logo: 'https://agency.ghulam-mustafa.com/logo.svg',
         image: 'https://agency.ghulam-mustafa.com/og-image.jpg',
         description:
           'AI agents, RAG and LLM features, plus mobile apps and web products for startups and growth-stage teams. You work with the founder directly.',
