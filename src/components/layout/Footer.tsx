@@ -2,7 +2,7 @@
 export function Footer() {
   return (
     <footer
-      className="mt-4 pb-10 pt-6"
+      className="mt-4 pb-8 pt-5"
       style={{ borderTop: '1px solid var(--color-border-default)' }}
     >
       <div className="flex flex-col items-center justify-between gap-3 sm:flex-row">
