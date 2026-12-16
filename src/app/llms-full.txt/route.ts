@@ -33,6 +33,8 @@ export async function GET() {
     `- Hubs: ${agencyBrand.hubs}`,
     '- GitHub: https://github.com/GhulamMustufa',
     '- LinkedIn: https://www.linkedin.com/in/ghulam909',
+    '- Availability: Currently building through GM Labs · Open to senior full-stack/mobile roles and selective AI pilots',
+    '- Previous role: Senior Software Engineer, Lumida Wealth (Aug 2025–Jun 2026)',
     '',
     '## Engineering Experience',
     ...experiences.flatMap((exp) => [

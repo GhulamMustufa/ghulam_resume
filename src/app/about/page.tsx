@@ -27,6 +27,9 @@ export default function AboutPage() {
         <p className="text-lg" style={{ color: 'var(--color-text-secondary)' }}>
           I am a Senior Software Engineer specializing in frontend and mobile development, with a strong focus on AI integration and scalable SaaS architectures. Here is a summary of my background, skills, and experience.
         </p>
+        <p className="text-lg mt-4" style={{ color: 'var(--color-text-secondary)' }}>
+          Most recently, I was a Senior Software Engineer at Lumida Wealth (US WealthTech), following three years at Udhaar Book building fintech products used by 100K+ people. I now build safe-AI products and take selective client pilots through GM Labs, my founder-led studio, while exploring my next senior full-time role — the right team where I can go deep on one product.
+        </p>
       </div>
       
       <div className="flex flex-col gap-12">

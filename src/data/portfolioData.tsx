@@ -415,11 +415,11 @@ export const skillGroups: SkillGroup[] = [
 /* 6 roles — Cloud Coherence and Independent Clients removed to match resume focus */
 export const experiences: Experience[] = [
   {
-    role: 'Senior Software Engineer (Contract/Consulting)',
-    company: 'Early-Stage Startups',
+    role: 'Founder & Lead Engineer',
+    company: 'GM Labs (founder-led studio)',
     period: 'Jun 2026 – Present',
-    mode: 'Contract / Consulting · Remote',
-    highlight: 'Architecting web apps, SaaS products, and AI integrations for growth businesses',
+    mode: 'Founder-led · Remote',
+    highlight: 'Building safe-AI products and selective client pilots for startups and founders',
     outcomes: [
       'Developing scalable web and mobile solutions using React, Next.js, Node.js, NestJS, TypeScript, and AWS.',
       'Integrating LLMs, RAG workflows, and custom AI APIs into existing product ecosystems.',
