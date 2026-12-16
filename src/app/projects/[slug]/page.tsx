@@ -1,4 +1,5 @@
 import { projects } from '@/data/portfolioData'
+import { serviceHubs } from '@/data/seoServices'
 import { notFound } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -41,6 +42,23 @@ export default async function ProjectPage({ params }: Props) {
   if (!project) {
     notFound()
   }
+
+  const hubByProject: Record<string, string> = {
+    'udhaar-book': 'fintech-saas-architecture',
+    'lumida-wealth': 'fintech-saas-architecture',
+    dastgyr: 'node-backend-development',
+    'borderless-ai': 'ai-llm-rag-development',
+    omnibid: 'ai-llm-rag-development',
+    devfix: 'ai-automation-agents',
+    'agentic-business-os': 'ai-automation-agents',
+    'leadiq-ai': 'ai-automation-agents',
+    saddar: 'nextjs-react-development',
+    'unilever-roll': 'react-native-development',
+    townshippulse: 'ai-automation-agents',
+    'asean-poc-architect': 'fintech-saas-architecture',
+    satolearn: 'full-stack-saas-mvp-development',
+  }
+  const relatedHub = serviceHubs.find((h) => h.slug === (hubByProject[project.slug] ?? 'hire-senior-software-engineer'))
 
   const appSchema = {
     '@context': 'https://schema.org',
@@ -113,7 +131,7 @@ export default async function ProjectPage({ params }: Props) {
           {project.image && (
             <Image
               src={project.image}
-              alt={project.title}
+              alt={`${project.title} project screenshot`}
               fill
               sizes="(max-width: 1024px) 100vw, 1024px"
               className="object-cover object-center"
@@ -196,6 +214,28 @@ export default async function ProjectPage({ params }: Props) {
           </section>
         </div>
       </div>
+
+      {relatedHub && (
+        <section className="mt-16 surface-card p-8 rounded-2xl">
+          <h2 className="text-2xl font-bold mb-3" style={{ color: 'var(--color-text-main)' }}>
+            Need something like this built?
+          </h2>
+          <p className="mb-6" style={{ color: 'var(--color-text-secondary)', lineHeight: 1.7 }}>
+            {relatedHub.description}
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <Link href={`/services/${relatedHub.slug}`} className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+              {relatedHub.title.split(' — ')[0]}
+            </Link>
+            <a href="https://agency.ghulam-mustafa.com/checklist" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
+              Free Safe AI Checklist
+            </a>
+            <a href="https://cal.com/ghulam-mustafa-ecxxcu/15min" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold border border-[var(--color-border-default)]" style={{ color: 'var(--color-text-main)' }}>
+              Book a 15-min fit call
+            </a>
+          </div>
+        </section>
+      )}
     </div>
   )
 }

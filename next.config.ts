@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next'
+import { legacyServiceRedirects } from './src/data/legacyServiceRedirects'
 
 const nextConfig: NextConfig = {
   async rewrites() {
@@ -18,6 +19,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Phase 3: 51 thin SEO service pages (+ older portfolio slugs)
+      // consolidated into 8 deep hubs; 301 to the hub anchor section.
+      ...legacyServiceRedirects.map((s) => ({
+        source: `/services/${s.slug}`,
+        destination: `/services/${s.hub}#${s.slug}`,
+        permanent: true,
+      })),
       {
         source: '/scanned',
         destination: '/?ref=qr_vcard',

@@ -10,6 +10,12 @@ export async function GET() {
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://agency.ghulam-mustafa.com/checklist</loc>
+    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://agency.ghulam-mustafa.com/terms</loc>
     <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
     <changefreq>monthly</changefreq>
