@@ -24,21 +24,12 @@ export const metadata: Metadata = {
     url: 'https://agency.ghulam-mustafa.com',
     siteName: 'GM Labs',
     type: 'website',
-    images: [
-      {
-        url: '/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'GM Labs — Ghulam Mustafa, Founder & Lead Engineer',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'GM Labs | Engineering High-Performance Software & AI Systems',
     description:
       'Mobile apps, web products and AI features for startups and growth-stage teams. You work with the founder directly.',
-    images: ['/og-image.jpg'],
   },
 }
 
