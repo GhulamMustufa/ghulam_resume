@@ -391,6 +391,32 @@ export default async function BlogArticlePage({ params }: Props) {
               </ul>
             )}
 
+            {section.links && (
+              <p className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+                {section.links.map((link) =>
+                  link.href.startsWith('http') ? (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      className="inline-flex min-h-[44px] items-center gap-1 underline underline-offset-4"
+                      style={{ color: 'var(--color-accent-green-text)' }}
+                    >
+                      {link.label} <ArrowUpRight size={13} aria-hidden="true" />
+                    </a>
+                  ) : (
+                    <Link
+                      key={link.href}
+                      href={link.href}
+                      className="inline-flex min-h-[44px] items-center gap-1 underline underline-offset-4"
+                      style={{ color: 'var(--color-accent-green-text)' }}
+                    >
+                      {link.label} <ArrowRight size={13} aria-hidden="true" />
+                    </Link>
+                  ),
+                )}
+              </p>
+            )}
+
             {section.codeSnippet && (
               <div
                 className="overflow-hidden rounded-md"

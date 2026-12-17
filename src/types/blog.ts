@@ -5,6 +5,7 @@ export interface BlogSection {
   heading: string
   paragraphs: string[]
   bullets?: string[]
+  links?: { label: string; href: string }[]
   codeSnippet?: {
     lang: string
     title: string

@@ -152,7 +152,7 @@ export const serviceHubs: Service[] = [
       'MERN-stack builds and rescues (MongoDB where it fits, PostgreSQL by default)',
     ],
     caseStudySlugs: ['borderless-ai', 'udhaar-book', 'agentic-business-os'],
-    relatedBlogSlugs: ['confidence-gated-human-approvals-agentic-saas'],
+    relatedBlogSlugs: ['how-much-does-it-cost-to-build-an-ai-saas', 'confidence-gated-human-approvals-agentic-saas'],
     process: pilotProcess,
     faqs: [
       { question: 'How fast can an MVP ship?', answer: 'A focused MVP slice typically ships in 2–6 weeks depending on scope. We agree the smallest sellable version first, then iterate with real users instead of building everything up front.' },
@@ -187,7 +187,7 @@ export const serviceHubs: Service[] = [
       'Also build with: LangChain.js, Anthropic/Claude, Pinecone where they fit',
     ],
     caseStudySlugs: ['borderless-ai', 'omnibid', 'devfix'],
-    relatedBlogSlugs: ['golden-benchmark-suites-for-production-ai-agents', 'pre-llm-deterministic-gates-stop-prompt-injection'],
+    relatedBlogSlugs: ['how-much-does-it-cost-to-build-an-ai-saas', 'golden-benchmark-suites-for-production-ai-agents', 'pre-llm-deterministic-gates-stop-prompt-injection'],
     process: pilotProcess,
     faqs: [
       { question: 'How do you stop the AI from hallucinating?', answer: 'Layers, not a trick: retrieval with citations, code checks before and after the model, structured-output validation, evals that fail CI on regression, and human approval for high-stakes actions.' },
