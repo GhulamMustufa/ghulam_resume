@@ -2,6 +2,161 @@ import type { BlogPost } from '@/types/blog'
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'rag-vs-fine-tuning-which-does-your-product-need',
+    title: 'RAG vs Fine-Tuning: Which Does Your AI Product Actually Need?',
+    subtitle:
+      'Most products need RAG first. Fine-tuning teaches behaviour, not facts — how I decide, and when using both makes sense.',
+    description:
+      'RAG vs fine-tuning for founders: freshness, citations, cost, data, privacy and updating — plus when fine-tuning wins and the hybrid pattern.',
+    pillar: 'AI Systems',
+    publishedAt: '2026-12-24',
+    updatedAt: '2026-12-24',
+    readingTime: '6 min read',
+    tags: ['RAG Development', 'Fine-Tuning', 'LLM Integration', 'AI Product', 'pgvector', 'AI Evals'],
+    relatedProjectSlug: 'borderless-ai',
+    relatedServiceSlug: 'ai-llm-rag-development',
+    relatedPostSlugs: [
+      'how-much-does-it-cost-to-build-an-ai-saas',
+      'golden-benchmark-suites-for-production-ai-agents',
+    ],
+    invariant: 'Teach facts with retrieval you can cite; teach behaviour with training you can test.',
+    tldr: [
+      'Most AI products need RAG first. If the model does not know your documents, prices or policies, that is a retrieval problem, not a training problem.',
+      'Fine-tuning changes behaviour — format, tone, classification habits. It is a poor way to store changing facts, and it cannot show sources.',
+      'Start with RAG plus evals. Add fine-tuning only for a measured behaviour problem that prompts and retrieval cannot fix.',
+    ],
+    architectureFlow: {
+      title: 'How I Decide: Facts First, Behaviour Second',
+      steps: [
+        { label: '1. Name the gap', detail: 'Missing facts, or wrong behaviour? Collect real failing examples' },
+        { label: '2. RAG for facts', detail: 'Retrieve from your documents, answer with citations' },
+        { label: '3. Measure', detail: 'Score retrieval and answers separately on an eval set' },
+        { label: '4. Fine-tune if earned', detail: 'Only for format, style or classification problems that remain' },
+      ],
+    },
+    comparisonTable: {
+      caption: 'RAG vs Fine-Tuning, Side by Side',
+      headers: ['Question', 'RAG', 'Fine-tuning'],
+      rows: [
+        ['Knowledge freshness', 'Update the index; new documents live in minutes', 'Facts frozen at training time; retrain to update'],
+        ['Citations', 'Points to the exact source passage used', 'No source trail; the answer just comes out'],
+        ['Cost and effort to start', 'Days to weeks: chunking, embeddings, search, evals', 'Weeks of data prep, training and re-testing'],
+        ['Data needed', 'Your existing documents, cleaned and chunked', 'Hundreds to thousands of good input/output examples'],
+        ['Behaviour and style', 'Steered by prompt; good, not always consistent', 'Strongest lever for format, tone and label habits'],
+        ['Privacy', 'Per-customer indexes and access checks in code', 'Training data baked in; hard to remove one record'],
+        ['Updating and fixing', 'Fix the document, re-index, done — and provable', 'Fix the dataset, retrain, hope nothing else shifted'],
+        ['Running cost', 'Longer prompts: you pay for retrieved context', 'Shorter prompts; a smaller model may do the job'],
+      ],
+    },
+    sections: [
+      {
+        id: 'most-products-need-rag-first',
+        heading: 'Most Products Need RAG First — Here Is Why',
+        paragraphs: [
+          'I am an AI engineer — Senior Full-Stack & Mobile, 5+ years, previously at Lumida Wealth and Udhaar Book (100K+ users), now running GM Labs. Founders ask me this almost every week, usually after someone sold them fine-tuning as the serious option. My answer is boring and saves money: most products need RAG first.',
+          'RAG — retrieval-augmented generation — means your code searches your documents or database first, hands the relevant passages to the model, and asks it to answer from those passages. Fine-tuning trains a base model further on your examples so its behaviour shifts. One gives the model the right facts at question time; the other changes the model itself. If users ask about your pricing, policies, their account, or last week’s product change, training cannot fix that — the facts move, and a trained model cannot move with them.',
+          'My rule, behind everything I build: AI suggests, code checks, human approves. RAG fits it because retrieval, permissions and citations live in code you control. Fine-tuning moves behaviour inside the model, where you can test it but never inspect it. That makes it the second tool, not the first.',
+        ],
+        links: [
+          { label: 'AI, LLM & RAG development — how I build it', href: '/services/ai-llm-rag-development' },
+        ],
+      },
+      {
+        id: 'what-each-one-actually-does',
+        heading: 'What Each One Actually Does (and Does Not Do)',
+        paragraphs: [
+          'Think of RAG as an open-book exam and fine-tuning as coaching. In the exam, an average model can still answer well because the right page is in front of it — and you can check which page it used. Coaching makes a model faster and more consistent at a style of answer, but it does not add pages to the book. Teams get burned coaching harder because pages were missing.',
+          'Both have honest limits. RAG is only as good as your documents and retrieval: messy PDFs and duplicate versions produce confident answers from the wrong passage, so I score retrieval separately from answers. Fine-tuning is only as good as your examples: a few hundred sloppy pairs teach sloppy habits reliably, and every model upgrade means redoing the work.',
+        ],
+        bullets: [
+          'Choose RAG when answers must come from your documents, facts change, users need citations, or customer data must stay separate.',
+          'Choose fine-tuning when output format must be exact, tone must hold across thousands of calls, or you classify similar inputs at scale.',
+          'Choose neither yet when a checked prompt already passes your eval set. That happens more often than vendors admit.',
+        ],
+      },
+      {
+        id: 'when-fine-tuning-wins',
+        heading: 'When Fine-Tuning Genuinely Wins',
+        paragraphs: [
+          'Fine-tuning earns its cost in three situations. Format and style at scale: if every output must follow a strict structure — support replies in your exact voice and layout, thousands of times a day — training holds that shape better than a long prompt, and shorter prompts cut running cost. Classification and extraction: labelling tickets, pulling fields from invoices, routing messages. Narrow, repeated judgement calls with clear right answers are what training is good at, and a smaller trained model can beat a big general one on speed and price. Latency: a smaller trained model replacing a large model plus long retrieved context answers faster and cheaper.',
+          'Notice what is missing: teaching the model your company knowledge. I will be plain about my own position — I build RAG systems in production, and I treat fine-tuning as a capability to apply when eval data says so, not a badge. Anyone recommending training before looking at your documents and failing examples is selling the training, not solving your problem.',
+        ],
+      },
+      {
+        id: 'the-hybrid-pattern',
+        heading: 'The Hybrid Pattern I Actually Recommend',
+        paragraphs: [
+          'Mature products often end up with both, in a specific order. RAG supplies facts and citations. A fine-tuned model — or, more often at first, a tight prompt plus output checks in code — supplies consistent format and tone. Code still validates: schema checks, permission checks, cost caps, and human approval anywhere money or customer messages are involved.',
+          'Order matters because each layer answers a different question, and you can test them separately. Wrong answers: was retrieval wrong, or did the model ignore good passages? Drifting format: a behaviour problem with a behaviour fix. Teams that fine-tune first cannot pull those apart — every failure looks the same, so every fix is another training run.',
+        ],
+        bullets: [
+          'Facts: RAG over your documents, per-customer access checks, citations on every answer.',
+          'Behaviour: prompt and output validation first; fine-tune only measured, repeated failures.',
+          'Safety: eval set in CI, confidence routing, human approval for risky actions.',
+        ],
+      },
+      {
+        id: 'borderless-ai-proof',
+        heading: 'How This Looks in a Real Product: Borderless AI',
+        paragraphs: [
+          'Borderless AI, my visa eligibility product, is the clearest example I own. The rules live in code — 1,454 pathways modeled across 70+ countries, the live checker covering 14 regions — and RAG over pgvector explains the result in plain language with sources. The model never decides whether you qualify. Code decides; the model explains; the user sees why.',
+          'Could I have fine-tuned on visa rules instead? Rules change, differ by country, and a wrong answer costs someone money and months. A trained model could not cite the rule it used, and updating it would mean retraining and re-testing everything. With rules in code and retrieval for explanations, a rule change is a code change with tests. Same discipline in OmniBid, my proposal-checking tool: 96.4% on a 28-case eval, 80% on a harder 125-case eval. I publish both because measured beats marketed — and measurement tells you whether you need RAG, fine-tuning, or neither.',
+        ],
+      },
+      {
+        id: 'common-mistakes',
+        heading: 'Common Mistakes That Waste the Budget',
+        paragraphs: ['The expensive mistakes are predictable, so here they are before you pay for them.'],
+        bullets: [
+          'Fine-tuning to teach facts: prices and policies baked into a model are stale on arrival, impossible to cite or delete.',
+          'Skipping evals: without real test questions, “the fine-tune feels better” is an opinion that dies at the next model upgrade.',
+          'Training on junk: outdated answers and inconsistent labels. The model learns your mess faithfully.',
+          'Ignoring privacy: customer data in training data is hard to remove. In RAG, delete the document, re-index, done.',
+          'Buying big model plus training plus RAG on day one: you cannot tell which layer fixed what, so you pay for all three forever.',
+        ],
+      },
+      {
+        id: 'cost-and-effort-honestly',
+        heading: 'Cost and Effort, Honestly',
+        paragraphs: [
+          'Qualitatively: a first RAG build over one document set is days to a few weeks — chunking, embeddings, a vector store such as pgvector, search checks, an eval set. Ongoing cost is retrieved context in every prompt, which you control by retrieving less, better. Fine-tuning looks cheap per training run and gets expensive around the edges: collecting and cleaning examples, labelling, training, evaluating, and redoing it when the base model changes. The training invoice is the smallest part.',
+          'So buy evidence before architecture. My Safe AI Pilot is one workflow in 7 days for USD 750–1,500: your real documents, RAG with citations and checks, and an eval set you keep. If behaviour is your real problem, the failing examples will prove it — and become the seed of a dataset worth training on. If RAG alone passes, you saved the training budget. Wider pilot, MVP and production ranges are in the cost article below.',
+        ],
+        links: [
+          { label: 'How much does it cost to build an AI SaaS?', href: '/blog/how-much-does-it-cost-to-build-an-ai-saas' },
+          { label: 'Free Safe AI Launch Checklist', href: 'https://agency.ghulam-mustafa.com/checklist' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Should I use RAG or fine-tuning for a chatbot over my company documents?',
+        answer:
+          'RAG. Documents change, users deserve citations, and customer data may need separate access checks. Fine-tuning cannot cite sources and goes stale when a document changes. Add training later only if tone or format still fails after retrieval and prompts are measured.',
+      },
+      {
+        question: 'Does fine-tuning teach the model new knowledge?',
+        answer:
+          'Poorly, and at high cost. Training shifts behaviour and can memorise patterns, but baked-in facts are hard to update, impossible to cite, and hard to delete. Keep facts in retrieval or code; train for format, style and classification.',
+      },
+      {
+        question: 'How much data do I need to fine-tune?',
+        answer:
+          'For narrow tasks, a few hundred clean, consistent input/output examples can show results; thousands suit broader behaviour. Quality beats volume. If you cannot produce clean examples yet, that is your first project, not the training run.',
+      },
+      {
+        question: 'Can I use RAG and fine-tuning together?',
+        answer:
+          'Yes — mature products often do. RAG supplies current facts with citations, a fine-tuned model supplies consistent format and tone, and code validates output. Build RAG first so you can measure which failures are facts and which are behaviour.',
+      },
+      {
+        question: 'What is the cheapest sensible way to decide?',
+        answer:
+          'Run one workflow on your real documents with RAG, citations and an eval set, then read the failures. My Safe AI Pilot does that in 7 days for USD 750–1,500 — evidence first, and failing examples to train on if training is justified.',
+      },
+    ],
+  },
+  {
     slug: 'how-much-does-it-cost-to-build-an-ai-saas',
     title: 'How Much Does It Cost to Build an AI SaaS in 2026?',
     subtitle:
