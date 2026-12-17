@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       tags: post.tags,
       images: [
         {
-          url: '/og-image.jpg',
+          url: '/opengraph-image',
           width: 1200,
           height: 630,
           alt: `${post.title} — Ghulam Mustafa`,
@@ -66,7 +66,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: 'summary_large_image',
       title: post.title,
       description: post.description,
-      images: ['/og-image.jpg'],
+      images: ['/opengraph-image'],
     },
   }
 }
@@ -111,7 +111,7 @@ export default async function BlogArticlePage({ params }: Props) {
     alternativeHeadline: post.subtitle,
     description: post.description,
     url: articleUrl,
-    image: 'https://ghulam-mustafa.com/og-image.jpg',
+    image: 'https://ghulam-mustafa.com/opengraph-image',
     datePublished: `${post.publishedAt}T00:00:00+08:00`,
     dateModified: `${post.updatedAt}T00:00:00+08:00`,
     articleSection: post.pillar,

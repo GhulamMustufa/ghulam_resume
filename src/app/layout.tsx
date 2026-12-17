@@ -33,14 +33,6 @@ export const metadata: Metadata = {
     type: 'website',
     url: SITE_URL,
     siteName: 'Ghulam Mustafa — Portfolio',
-    images: [
-      {
-        url: '/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Ghulam Mustafa | Senior Software Engineer',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
@@ -49,7 +41,6 @@ export const metadata: Metadata = {
       template: '%s | Ghulam Mustafa',
     },
     description: 'Senior full-stack, mobile and AI engineer. I build AI agents, RAG and LLM features with guardrails, evals and human approval — on React, React Native, Next.js and Node.js.',
-    images: ['/og-image.jpg'],
   },
 
   icons: {
@@ -83,7 +74,7 @@ function buildJsonLd(isAgency: boolean) {
         alternateName: 'GM Labs Technology Consulting',
         url: 'https://agency.ghulam-mustafa.com',
         logo: 'https://agency.ghulam-mustafa.com/logo.svg',
-        image: 'https://agency.ghulam-mustafa.com/og-image.jpg',
+        image: 'https://agency.ghulam-mustafa.com/opengraph-image',
         description:
           'AI agents, RAG and LLM features, plus mobile apps and web products for startups and growth-stage teams. You work with the founder directly.',
         email: 'hello@ghulam-mustafa.com',
