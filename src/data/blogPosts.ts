@@ -7,7 +7,7 @@ export const blogPosts: BlogPost[] = [
     subtitle:
       'Honest ranges by scope — pilot, MVP, production — and what actually drives the price: the AI workflow, your data, billing, and the checks that keep it safe.',
     description:
-      'AI SaaS development cost in 2026: pilot USD 750–5,000, MVP USD 8,000–35,000, production USD 35,000–120,000+. What drives price, timelines, and red flags in cheap quotes.',
+      'AI SaaS development cost in 2026: pilot USD 750–3,000, MVP USD 5,000–20,000, production USD 20,000–75,000+. What drives price, timelines, and red flags in cheap quotes.',
     pillar: 'AI Systems',
     publishedAt: '2026-12-17',
     updatedAt: '2026-12-17',
@@ -21,7 +21,7 @@ export const blogPosts: BlogPost[] = [
     ],
     invariant: 'Price the workflow and its checks, not the model demo.',
     tldr: [
-      'A fixed-scope AI pilot runs USD 750–5,000, a real MVP USD 8,000–35,000, and a production SaaS USD 35,000–120,000 or more. These are December 2026 estimates for a senior freelancer or small studio; US/EU agency rates can be two to three times higher, and scope moves the number more than location does.',
+      'A fixed-scope AI pilot runs USD 750–3,000, a real MVP USD 5,000–20,000, and a production SaaS USD 20,000–75,000 or more. These are December 2026 estimates for a senior freelancer or small studio; US/EU agency rates can be two to three times higher, and scope moves the number more than location does.',
       'The model is rarely the expensive part. Auth, billing, multi-tenancy, your data quality, integrations, and guardrails/evals are where the budget actually goes.',
       'My own entry point is a Safe AI Pilot: one workflow, 7 days, fixed scope, USD 750–1,500. It sits at the low end on purpose — one workflow, no platform around it.',
     ],
@@ -55,13 +55,13 @@ export const blogPosts: BlogPost[] = [
         heading: 'The Short Answer: Ranges by Scope',
         paragraphs: [
           'I am an AI engineer who builds AI agents, RAG and LLM features on React, Next.js, React Native and Node.js — previously at Lumida Wealth and Udhaar Book (100K+ users), now running GM Labs. Founders ask me this on almost every first call. Every range below is an estimate, not a quote: scope, data and region will move it.',
-          'A pilot or proof of concept — one AI workflow on your real data, with basic checks — typically runs USD 750–5,000 and takes one to two weeks. My Safe AI Pilot is USD 750–1,500 for 7 days because the scope is deliberately narrow: one workflow, fixed scope, no accounts or billing platform around it. If a quote for a pilot comes back at USD 20,000, you are probably being sold an MVP with a pilot label.',
-          'An MVP that paying users can actually use — signup, billing, one core AI workflow done well, basic admin — typically runs USD 8,000–35,000 over four to ten weeks with a senior freelancer or small studio. A production SaaS — multi-tenancy, team roles, usage billing, evals running in CI, audit trails, support tooling, maybe a mobile app — typically starts around USD 35,000 and passes USD 120,000 quickly once scope grows, over three to six months. Anyone who quotes production scope at MVP money is planning to cut the parts you cannot see in a demo.',
+          'A pilot or proof of concept — one AI workflow on your real data, with basic checks — typically runs USD 750–3,000 and takes one to two weeks. My Safe AI Pilot is USD 750–1,500 for 7 days because the scope is deliberately narrow: one workflow, fixed scope, no accounts or billing platform around it. If a quote for a pilot comes back at USD 10,000, you are probably being sold an MVP with a pilot label.',
+          'An MVP that paying users can actually use — signup, billing, one core AI workflow done well, basic admin — typically runs USD 5,000–20,000 over three to eight weeks with a senior freelancer or small studio. A production SaaS — multi-tenancy, team roles, usage billing, evals running in CI, audit trails, support tooling, maybe a mobile app — typically starts around USD 20,000 and passes USD 75,000 quickly once scope grows, over two to five months. Anyone who quotes production scope at MVP money is planning to cut the parts you cannot see in a demo.',
         ],
         bullets: [
-          'Pilot: USD 750–5,000 · 1–2 weeks · one workflow, real data, checks included.',
-          'MVP: USD 8,000–35,000 · 4–10 weeks · accounts, billing, one core workflow.',
-          'Production SaaS: USD 35,000–120,000+ · 3–6 months · multi-tenancy, evals, admin, scale.',
+          'Pilot: USD 750–3,000 · 1–2 weeks · one workflow, real data, checks included.',
+          'MVP: USD 5,000–20,000 · 3–8 weeks · accounts, billing, one core workflow.',
+          'Production SaaS: USD 20,000–75,000+ · 2–5 months · multi-tenancy, evals, admin, scale.',
           'Region matters: US/EU agency day rates can double or triple these ranges; the scope list matters more.',
         ],
         links: [
@@ -127,7 +127,7 @@ export const blogPosts: BlogPost[] = [
         id: 'ongoing-running-costs',
         heading: 'Ongoing Costs: APIs, Hosting, Maintenance',
         paragraphs: [
-          'Build cost is only the first invoice. Early running costs for a small AI SaaS — hosting, database, LLM API usage, email, monitoring — often land around USD 200–2,500 per month, then scale with usage. Illustrative math, not a price list: if one AI request costs you roughly USD 0.002–0.02 in model usage depending on model and context size, then 10,000 requests a month is roughly USD 20–200 of model cost — usually smaller than founders fear, and very sensitive to how much context you stuff into every call. Check current provider pricing before you budget; it changes often, and a cheaper model behind good checks beats an expensive model with none.',
+          'Build cost is only the first invoice. Early running costs for a small AI SaaS — hosting, database, LLM API usage, email, monitoring — often land around USD 100–1,500 per month, then scale with usage. Illustrative math, not a price list: if one AI request costs you roughly USD 0.002–0.02 in model usage depending on model and context size, then 10,000 requests a month is roughly USD 20–200 of model cost — usually smaller than founders fear, and very sensitive to how much context you stuff into every call. Check current provider pricing before you budget; it changes often, and a cheaper model behind good checks beats an expensive model with none.',
           'Maintenance is the other quiet line: budget roughly 10–20% of build cost per year for updates, dependency and model changes, small fixes and eval upkeep. Models get deprecated, APIs change, and your eval set needs new cases as real users find new ways to break things. A builder who quotes zero ongoing cost is telling you they will not be around for that part.',
           'If you want a fixed number for your idea instead of ranges, start with the pilot: one workflow, 7 days, USD 750–1,500, checks included — then decide on MVP money with evidence in hand. The free Safe AI Launch Checklist linked below is the same set of checks I run before quoting.',
         ],
@@ -141,12 +141,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'How much does it cost to build an AI SaaS MVP in 2026?',
         answer:
-          'Typically USD 8,000–35,000 with a senior freelancer or small studio, over four to ten weeks, for accounts, billing and one core AI workflow with guardrails and evals. US/EU agency rates can be two to three times higher. Scope and data quality move the number more than location.',
+          'Typically USD 5,000–20,000 with a senior freelancer or small studio, over three to eight weeks, for accounts, billing and one core AI workflow with guardrails and evals. US/EU agency rates can be two to three times higher. Scope and data quality move the number more than location.',
       },
       {
         question: 'What is the cheapest sensible way to start?',
         answer:
-          'A fixed-scope pilot on one workflow with your real data: USD 750–5,000 in general, and my Safe AI Pilot is USD 750–1,500 for 7 days. You learn whether the AI workflow works and what it needs before committing MVP budget.',
+          'A fixed-scope pilot on one workflow with your real data: USD 750–3,000 in general, and my Safe AI Pilot is USD 750–1,500 for 7 days. You learn whether the AI workflow works and what it needs before committing MVP budget.',
       },
       {
         question: 'Why do AI SaaS quotes vary so much for the same idea?',
@@ -156,7 +156,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'How much does the AI itself cost to run each month?',
         answer:
-          'For early products, total running costs (hosting, database, model APIs, email, monitoring) often land around USD 200–2,500 per month. Illustratively, at roughly USD 0.002–0.02 of model usage per request, 10,000 requests is about USD 20–200 — check current provider pricing, and cap context size and retries in code.',
+          'For early products, total running costs (hosting, database, model APIs, email, monitoring) often land around USD 100–1,500 per month. Illustratively, at roughly USD 0.002–0.02 of model usage per request, 10,000 requests is about USD 20–200 — check current provider pricing, and cap context size and retries in code.',
       },
       {
         question: 'Should I build RAG or an AI agent first?',
