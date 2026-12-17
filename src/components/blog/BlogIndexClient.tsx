@@ -44,13 +44,13 @@ export function BlogIndexClient({ posts }: { posts: BlogPost[] }) {
           className="text-mono mb-2"
           style={{ color: 'var(--color-accent-text)', fontSize: '0.7rem', letterSpacing: '0.16em' }}
         >
-          Engineering notes · {posts.length} articles · Updated 16 Dec 2026
+          Engineering notes · {posts.length} articles · Updated 17 Dec 2026
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight" style={{ color: 'var(--color-text-main)' }}>
           Architecture Notes &amp; Production Benchmarks
         </h1>
         <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed" style={{ color: 'var(--color-text-secondary)' }}>
-          Notes from building the stuff: keeping AI out of the ledger, checking agent output, and scaling React Native to 100K+ users.
+          Notes from building the stuff: what an AI SaaS really costs, keeping AI out of the ledger, checking agent output, and scaling React Native to 100K+ users.
         </p>
 
         {/* Controls */}

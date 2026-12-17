@@ -2,6 +2,170 @@ import type { BlogPost } from '@/types/blog'
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'how-much-does-it-cost-to-build-an-ai-saas',
+    title: 'How Much Does It Cost to Build an AI SaaS in 2026?',
+    subtitle:
+      'Honest ranges by scope — pilot, MVP, production — and what actually drives the price: the AI workflow, your data, billing, and the checks that keep it safe.',
+    description:
+      'AI SaaS development cost in 2026: pilot USD 750–3,000, MVP USD 5,000–20,000, production USD 20,000–75,000+. What drives price, timelines, and red flags in cheap quotes.',
+    pillar: 'AI Systems',
+    publishedAt: '2026-12-17',
+    updatedAt: '2026-12-17',
+    readingTime: '8 min read',
+    tags: ['AI SaaS Cost', 'AI MVP', 'RAG Development', 'AI Agents', 'SaaS Pricing', 'LLM Integration'],
+    relatedProjectSlug: 'borderless-ai',
+    relatedServiceSlug: 'full-stack-saas-mvp-development',
+    relatedPostSlugs: [
+      'golden-benchmark-suites-for-production-ai-agents',
+      'confidence-gated-human-approvals-agentic-saas',
+    ],
+    invariant: 'Price the workflow and its checks, not the model demo.',
+    tldr: [
+      'A fixed-scope AI pilot runs USD 750–3,000, a real MVP USD 5,000–20,000, and a production SaaS USD 20,000–75,000 or more. These are December 2026 estimates for a senior freelancer or small studio; US/EU agency rates can be two to three times higher, and scope moves the number more than location does.',
+      'The model is rarely the expensive part. Auth, billing, multi-tenancy, your data quality, integrations, and guardrails/evals are where the budget actually goes.',
+      'My own entry point is a Safe AI Pilot: one workflow, 7 days, fixed scope, USD 750–1,500. It sits at the low end on purpose — one workflow, no platform around it.',
+    ],
+    architectureFlow: {
+      title: 'The Honest Build Ladder',
+      steps: [
+        { label: '1. Pilot', detail: 'One AI workflow, real data, checks included — prove it works' },
+        { label: '2. MVP', detail: 'Accounts, billing, one core workflow paying users can use' },
+        { label: '3. Production', detail: 'Multi-tenancy, roles, evals in CI, admin, support tooling' },
+        { label: '4. Run', detail: 'API usage, hosting, monitoring, and steady improvement' },
+      ],
+    },
+    comparisonTable: {
+      caption: 'What Actually Drives AI SaaS Cost',
+      headers: ['Cost driver', 'Cheap end', 'Expensive end'],
+      rows: [
+        ['AI workflow', 'Single LLM call: summarise, classify, draft', 'Agents with tools, multi-step plans, retries, human approval queues'],
+        ['Your data', 'Clean documents or one API', 'Messy PDFs, duplicates, permissions per customer, data cleaning first'],
+        ['RAG pipeline', 'One document set, basic chunking and search', 'Per-tenant indexes, citations, freshness sync, retrieval evals'],
+        ['Accounts & billing', 'Email login, one plan, Stripe checkout', 'Teams, roles, usage metering, trials, dunning, invoices, tax'],
+        ['Multi-tenancy', 'Single workspace per user', 'Strict tenant isolation, row-level security, audit trails'],
+        ['Guardrails & evals', 'Input/output checks, a small eval set', 'Golden benchmarks in CI, confidence routing, review queues'],
+        ['Mobile app', 'Responsive web only', 'React Native iOS + Android, offline sync, store releases'],
+        ['Compliance & privacy', 'Standard privacy policy, no sensitive data', 'Health/finance data, data residency, retention and deletion rules'],
+        ['Integrations', 'One or two APIs (Stripe, email)', 'CRM, WhatsApp, calendars, legacy systems, webhooks everywhere'],
+      ],
+    },
+    sections: [
+      {
+        id: 'short-answer-ranges-by-scope',
+        heading: 'The Short Answer: Ranges by Scope',
+        paragraphs: [
+          'I am an AI engineer who builds AI agents, RAG and LLM features on React, Next.js, React Native and Node.js — previously at Lumida Wealth and Udhaar Book (100K+ users), now running GM Labs. Founders ask me this on almost every first call. Every range below is an estimate, not a quote: scope, data and region will move it.',
+          'A pilot or proof of concept — one AI workflow on your real data, with basic checks — typically runs USD 750–3,000 and takes one to two weeks. My Safe AI Pilot is USD 750–1,500 for 7 days because the scope is deliberately narrow: one workflow, fixed scope, no accounts or billing platform around it. If a quote for a pilot comes back at USD 10,000, you are probably being sold an MVP with a pilot label.',
+          'An MVP that paying users can actually use — signup, billing, one core AI workflow done well, basic admin — typically runs USD 5,000–20,000 over three to eight weeks with a senior freelancer or small studio. A production SaaS — multi-tenancy, team roles, usage billing, evals running in CI, audit trails, support tooling, maybe a mobile app — typically starts around USD 20,000 and passes USD 75,000 quickly once scope grows, over two to five months. Anyone who quotes production scope at MVP money is planning to cut the parts you cannot see in a demo.',
+        ],
+        bullets: [
+          'Pilot: USD 750–3,000 · 1–2 weeks · one workflow, real data, checks included.',
+          'MVP: USD 5,000–20,000 · 3–8 weeks · accounts, billing, one core workflow.',
+          'Production SaaS: USD 20,000–75,000+ · 2–5 months · multi-tenancy, evals, admin, scale.',
+          'Region matters: US/EU agency day rates can double or triple these ranges; the scope list matters more.',
+        ],
+        links: [
+          { label: 'Full-stack SaaS MVP development — scope and process', href: '/services/full-stack-saas-mvp-development' },
+        ],
+      },
+      {
+        id: 'chat-vs-rag-vs-agents',
+        heading: 'Chat, RAG, or Agents: The Cost Ladder Inside the AI',
+        paragraphs: [
+          '“Add AI” covers three very different builds. A chat or drafting feature — one LLM call that summarises, classifies or writes a first draft — is the cheapest rung: days of work, and the main cost is prompt design plus output checks. RAG costs more because the hard part is not the model, it is your data: chunking documents, embeddings, a vector store such as pgvector, keeping the index fresh, and proving retrieval actually finds the right passages. In Borderless AI, my visa eligibility product, the rules live in code and RAG only explains them — 1,454 pathways modeled across 70+ countries, with the live checker covering 14 regions. That split is what keeps answers grounded.',
+          'Agents are the top rung and the easiest to underprice. An agent that reads email, checks a CRM, drafts a reply and waits for human approval needs tool definitions, error handling for every tool, retries, cost caps, logging, and a review queue — before anyone argues about which model to use. Budget agents as workflow engineering with an LLM inside, not as a prompt with ambitions. If your idea works as RAG or a single checked LLM call, build that first; it is cheaper to run and far easier to test.',
+        ],
+        links: [
+          { label: 'AI, LLM & RAG development', href: '/services/ai-llm-rag-development' },
+          { label: 'AI automation & agents', href: '/services/ai-automation-agents' },
+        ],
+      },
+      {
+        id: 'guardrails-evals-cost-of-skipping',
+        heading: 'Guardrails and Evals: The Line Item Cheap Quotes Skip',
+        paragraphs: [
+          'Here is my bias, stated plainly: AI suggests, code checks, human approves. Guardrails (input and output validation, permission checks, cost caps), evals (a fixed set of test cases you re-run on every change), and human approval for risky actions typically add 15–30% to a build. That is real money, and it is also the difference between a demo and a product. Skipping it does not save the cost — it moves the cost to refunds, support tickets, wrong invoices, and the week you spend rebuilding trust after the AI sends something it should not have.',
+          'OmniBid, my proposal-checking tool, scored 96.4% on a 28-case eval and 80% on a harder 125-case eval. I publish both numbers because the second one is the honest one — and I only know it because the eval set exists. When you compare quotes, ask what eval set you will own at handover. If the answer is “we test it manually,” the checks are not in the price, whatever the total says.',
+        ],
+      },
+      {
+        id: 'what-an-mvp-should-include',
+        heading: 'What an MVP Should Include — and What It Should Not',
+        paragraphs: [
+          'A good AI MVP is one workflow, for one type of user, with money attached. Everything else is a tax on learning. I have watched founders spend half their budget on team invites, dashboards and settings pages before a single customer paid — none of that tells you whether the AI workflow is worth paying for.',
+        ],
+        bullets: [
+          'Include: signup and login, one paid plan with Stripe, the one core AI workflow, basic usage limits, an admin view you can debug from, and evals for the core workflow.',
+          'Include: a human approval step anywhere the AI touches money, messages to customers, or records that are expensive to undo.',
+          'Skip for now: team roles, multiple pricing tiers, a mobile app, integrations nobody has asked for, and a second AI workflow.',
+          'Skip forever: letting the model write directly to your database or send messages with no check in between.',
+        ],
+      },
+      {
+        id: 'diy-freelancer-studio',
+        heading: 'DIY, No-Code, Freelancer, or Studio?',
+        paragraphs: [
+          'Honest tradeoffs. DIY or no-code tools are genuinely fine for validating demand: a form, an automation tool and an LLM call can prove people want the outcome for almost no money. They break down on per-customer data isolation, billing edge cases, and anything needing approval queues or audit history — which is most B2B SaaS. A senior freelancer is usually the best value for a pilot or MVP if you can judge the work or get a fixed scope in writing; the risk is availability and bus-factor, so insist on your repo, your accounts, and documentation from day one. A studio or agency costs more and earns it when you need design, mobile and backend in parallel, or a team that survives one person being sick.',
+        ],
+      },
+      {
+        id: 'red-flags-and-questions',
+        heading: 'Red Flags in Cheap Quotes, and Questions to Ask',
+        paragraphs: [
+          'A quote far below the ranges above is not automatically a scam — it is automatically a question. Usually one of three things is missing: the checks, the boring platform work (billing, tenancy, admin), or the builder’s understanding of your data. All three surface later, priced as change requests.',
+        ],
+        bullets: [
+          'Red flag: no mention of evals, guardrails, or what happens when the model is wrong.',
+          'Red flag: price quoted before anyone looked at your data or your current systems.',
+          'Red flag: you do not own the repo, cloud accounts, or API keys from day one.',
+          'Ask: “Show me a workflow you shipped where a human approves the AI output.”',
+          'Ask: “What does this cost me per month to run at 100, 1,000 and 10,000 users?”',
+          'Ask: “What is explicitly out of scope, and what does adding it later cost?”',
+        ],
+      },
+      {
+        id: 'ongoing-running-costs',
+        heading: 'Ongoing Costs: APIs, Hosting, Maintenance',
+        paragraphs: [
+          'Build cost is only the first invoice. Early running costs for a small AI SaaS — hosting, database, LLM API usage, email, monitoring — often land around USD 100–1,500 per month, then scale with usage. Illustrative math, not a price list: if one AI request costs you roughly USD 0.002–0.02 in model usage depending on model and context size, then 10,000 requests a month is roughly USD 20–200 of model cost — usually smaller than founders fear, and very sensitive to how much context you stuff into every call. Check current provider pricing before you budget; it changes often, and a cheaper model behind good checks beats an expensive model with none.',
+          'Maintenance is the other quiet line: budget roughly 10–20% of build cost per year for updates, dependency and model changes, small fixes and eval upkeep. Models get deprecated, APIs change, and your eval set needs new cases as real users find new ways to break things. A builder who quotes zero ongoing cost is telling you they will not be around for that part.',
+          'If you want a fixed number for your idea instead of ranges, start with the pilot: one workflow, 7 days, USD 750–1,500, checks included — then decide on MVP money with evidence in hand. The free Safe AI Launch Checklist linked below is the same set of checks I run before quoting.',
+        ],
+        links: [
+          { label: 'Free Safe AI Launch Checklist', href: 'https://agency.ghulam-mustafa.com/checklist' },
+          { label: 'GM Labs Safe AI Pilot — one workflow in 7 days', href: 'https://agency.ghulam-mustafa.com' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How much does it cost to build an AI SaaS MVP in 2026?',
+        answer:
+          'Typically USD 5,000–20,000 with a senior freelancer or small studio, over three to eight weeks, for accounts, billing and one core AI workflow with guardrails and evals. US/EU agency rates can be two to three times higher. Scope and data quality move the number more than location.',
+      },
+      {
+        question: 'What is the cheapest sensible way to start?',
+        answer:
+          'A fixed-scope pilot on one workflow with your real data: USD 750–3,000 in general, and my Safe AI Pilot is USD 750–1,500 for 7 days. You learn whether the AI workflow works and what it needs before committing MVP budget.',
+      },
+      {
+        question: 'Why do AI SaaS quotes vary so much for the same idea?',
+        answer:
+          'Because “the same idea” hides different scope: chat vs RAG vs agents, clean vs messy data, single-user vs multi-tenant, and whether guardrails, evals and human approval are included. Compare the scope list and the checks, not just the total.',
+      },
+      {
+        question: 'How much does the AI itself cost to run each month?',
+        answer:
+          'For early products, total running costs (hosting, database, model APIs, email, monitoring) often land around USD 100–1,500 per month. Illustratively, at roughly USD 0.002–0.02 of model usage per request, 10,000 requests is about USD 20–200 — check current provider pricing, and cap context size and retries in code.',
+      },
+      {
+        question: 'Should I build RAG or an AI agent first?',
+        answer:
+          'Build the cheapest rung that solves the problem: a checked LLM call first, RAG when answers must come from your documents, agents only when the workflow truly needs multi-step tool use with human approval. Each rung up costs more to build, test and run.',
+      },
+    ],
+  },
+  {
     slug: 'why-ai-must-never-mutate-a-financial-ledger',
     title: 'Why AI Must Never Directly Mutate a Financial Ledger',
     subtitle:
