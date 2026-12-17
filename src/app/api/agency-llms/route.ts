@@ -13,7 +13,8 @@ import { blogPosts } from '@/data/blogPosts'
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url)
-  const isFull = searchParams.get('full') === '1'
+  const isFull =
+    searchParams.get('full') === '1' || request.headers.get('x-agency-llms-full') === '1'
 
   const baseLines: string[] = [
     `# ${agencyBrand.name} — Agentic AI, RAG & LLM builds, AI pilots, React Native & Next.js by Ghulam Mustafa`,
@@ -35,8 +36,11 @@ export async function GET(request: Request) {
     '',
     '## Primary Links',
     '- [GM Labs Storefront](https://agency.ghulam-mustafa.com)',
+    '- [Safe AI Pilot](https://agency.ghulam-mustafa.com): One agentic AI, RAG or LLM workflow in your product in 7 days, fixed scope, USD 750–1,500, with code checks, evals and human approval',
+    '- [Book a 15-min fit call](https://cal.com/ghulam-mustafa-ecxxcu/15min)',
+    '- [Free Safe AI Launch Checklist](https://agency.ghulam-mustafa.com/checklist): Guardrails, evals, human approval, cost/latency and privacy checks before you ship an AI feature',
     '- [Commercial Terms of Service](https://agency.ghulam-mustafa.com/terms)',
-    '- [Privacy Policy (GDPR/CCPA)](https://agency.ghulam-mustafa.com/privacy)',
+    '- [Privacy Policy (GDPR/CCPA-aware)](https://agency.ghulam-mustafa.com/privacy)',
     '- [Founder Engineering Portfolio](https://ghulam-mustafa.com)',
     '- [Engineering Architecture Blog](https://ghulam-mustafa.com/blog)',
     '- [Full Case Studies Vault](https://ghulam-mustafa.com/projects)',

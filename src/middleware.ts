@@ -43,7 +43,9 @@ export function middleware(request: NextRequest) {
       })
     }
     if (url.pathname === '/llms-full.txt') {
-      return NextResponse.rewrite(new URL('/api/agency-llms?full=1', request.url), {
+      // Header flag: rewrite query strings are not reliably forwarded.
+      requestHeaders.set('x-agency-llms-full', '1')
+      return NextResponse.rewrite(new URL('/api/agency-llms', request.url), {
         request: { headers: requestHeaders },
       })
     }
@@ -78,7 +80,14 @@ export function middleware(request: NextRequest) {
   return NextResponse.next()
 }
 
-// Run middleware on all paths except static assets
+// Run middleware on all paths except static assets. The three .txt files are
+// matched explicitly so the agency host can rewrite them to the agency
+// robots/llms routes above; other .txt downloads stay excluded.
 export const config = {
-  matcher: ['/((?!api|_next/static|_next/image|favicon.ico|assets|.*\\.(?:png|jpg|jpeg|svg|ico|md|txt|pdf|mp4|vtt)).*)'],
+  matcher: [
+    '/robots.txt',
+    '/llms.txt',
+    '/llms-full.txt',
+    '/((?!api|_next/static|_next/image|favicon.ico|assets|.*\\.(?:png|jpg|jpeg|svg|ico|md|txt|pdf|mp4|vtt)).*)',
+  ],
 }
