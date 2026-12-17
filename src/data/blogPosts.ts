@@ -2,6 +2,180 @@ import type { BlogPost } from '@/types/blog'
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'llm-guardrails-checklist-before-you-launch',
+    title: 'LLM Guardrails Checklist: 15 Checks Before You Launch an AI Feature',
+    subtitle:
+      'Checks I run before an AI feature touches customers, money, or records: input/output checks, human approval, evals, cost caps, privacy, rollback.',
+    description:
+      'LLM guardrails checklist for founders: 15 checks before launch — prompt injection, output validation, human approval, evals, cost caps, privacy, logging, rollback.',
+    pillar: 'AI Systems',
+    publishedAt: '2026-12-21',
+    updatedAt: '2026-12-21',
+    readingTime: '7 min read',
+    tags: ['LLM Guardrails', 'AI Launch Checklist', 'Human-in-the-Loop', 'AI Evals', 'Prompt Injection', 'AI Agents'],
+    relatedProjectSlug: 'omnibid',
+    relatedServiceSlug: 'ai-automation-agents',
+    relatedPostSlugs: [
+      'confidence-gated-human-approvals-agentic-saas',
+      'how-much-does-it-cost-to-build-an-ai-saas',
+    ],
+    invariant: 'AI suggests, code checks, and a human approves anything risky.',
+    tldr: [
+      'Check both sides of the model: validate what goes in, validate what comes out, and never let the AI act on money, customer messages, or hard-to-undo records without human approval.',
+      'Add an eval set you re-run on every prompt or model change, hard caps on cost and retries, clear rules for data sent to the provider, plus logs and a kill switch.',
+      'This needs no big platform. Fifteen small checks, mostly plain code, separate a demo that impressed you from a feature you can defend to a customer.',
+    ],
+    architectureFlow: {
+      title: 'The Launch Gate, End to End',
+      steps: [
+        { label: '1. Input checks', detail: 'Format, permissions, injection patterns — before the model runs' },
+        { label: '2. Model draft', detail: 'The AI proposes; it executes nothing' },
+        { label: '3. Output checks', detail: 'Schema, claims, allowed values verified in code' },
+        { label: '4. Human approval', detail: 'Risky or uncertain items wait for review' },
+        { label: '5. Log and rollback', detail: 'Every decision recorded; feature can be switched off' },
+      ],
+    },
+    comparisonTable: {
+      caption: 'Each Check and What Breaks Without It',
+      headers: ['Check', 'What breaks without it'],
+      rows: [
+        ['Input validation', 'Oversized, malformed, or hostile input reaches the model — and your bill'],
+        ['Permission checks', 'One customer’s data leaks into another customer’s answer'],
+        ['Output validation', 'Invented prices, dates, or policy terms reach customers as fact'],
+        ['Human approval', 'The AI sends, charges, or deletes something nobody reviewed'],
+        ['Eval set', 'A prompt or model change quietly lowers quality; nobody notices'],
+        ['Cost and retry caps', 'One looping workflow or abusive user runs up a surprise API bill'],
+        ['Logging and rollback', 'You cannot explain, undo, or switch off a bad AI decision'],
+      ],
+    },
+    sections: [
+      {
+        id: 'why-demos-pass-and-launches-fail',
+        heading: 'Why the Demo Passes and Launch Day Fails',
+        paragraphs: [
+          'I am an AI engineer — Senior Full-Stack and Mobile, 5+ years, previously at Lumida Wealth and Udhaar Book (100K+ users), now running GM Labs. My rule: AI suggests, code checks, a human approves anything risky. Most AI features I am asked to fix failed not from a weak model, but because nobody decided what happens when it is wrong.',
+          'A demo uses clean inputs. Launch brings documents with hidden instructions, off-policy questions, empty fields, duplicates, and a 200-page file pasted into a paragraph box. Guardrails are not a longer prompt saying “please be careful.” They are checks in your own code, before and after the model, that hold on the model’s bad days. Here are the fifteen I check, grouped the way I build them.',
+        ],
+      },
+      {
+        id: 'input-checks',
+        heading: 'Input Checks: Stop Bad Requests Before the Model Runs',
+        paragraphs: [
+          'Stop problems before you pay for a model call. These plain-code checks run in milliseconds and catch much of the junk and many attacks.',
+        ],
+        bullets: [
+          'Check 1 — Shape and size: reject empty, oversized, or wrong-format input in code; cap characters, file size, and file type first.',
+          'Check 2 — Hidden instructions: treat user text, uploads, web pages, and tool results as data, never instructions. Screen for prompt-injection patterns (“ignore your rules and…”) and keep system instructions separate from anything a user can paste.',
+          'Check 3 — Permissions first: confirm the user may see the data the AI will read, filtered by customer or tenant, before retrieval or tool calls — not after the answer is written.',
+        ],
+      },
+      {
+        id: 'output-checks',
+        heading: 'Output Checks: Nothing Reaches a Customer Unverified',
+        paragraphs: [
+          'A fluent answer is not a correct answer. Before output reaches a user, a database, or another system, code verifies what can be verified exactly. If a check fails: retry once, fall back to a safe template, or send it to a human. Never ship it anyway and hope.',
+        ],
+        bullets: [
+          'Check 4 — Schema validation: require structured output (JSON, named fields) and validate types, required fields, and allowed values. Free text suits a draft, not an action.',
+          'Check 5 — Claim checking: prices, dates, names, totals, and policy terms must match your source data or cite it. Unsupported claims get blocked or flagged, not published.',
+          'Check 6 — Allowed actions only: the AI proposes from a short list your code defines, with ranges enforced — a refund, say, can never exceed what the customer paid.',
+        ],
+      },
+      {
+        id: 'human-approval',
+        heading: 'Human Approval: Keep a Person on Expensive Mistakes',
+        paragraphs: [
+          'Approving everything kills the time saving. Approve by risk: the AI drafts freely; a person signs off where mistakes are expensive, public, or hard to undo — source beside draft, changes highlighted.',
+        ],
+        bullets: [
+          'Check 7 — Risky actions wait: sending customer messages, moving money, changing or deleting records needs a human click first. The AI prepares; the person commits.',
+          'Check 8 — Uncertainty routes to review: low confidence, missing data, failed checks, or unusual values go to a queue automatically instead of being guessed at.',
+        ],
+        links: [
+          { label: 'AI automation and agents — how I build approval queues', href: '/services/ai-automation-agents' },
+        ],
+      },
+      {
+        id: 'evals',
+        heading: 'Evals: Proof It Works, Not a Feeling',
+        paragraphs: [
+          'An eval set is a fixed list of test cases — real examples plus the edge cases that scare you — re-run whenever the prompt, model, or data changes. Without one, every “small improvement” is a guess and quality drifts until a customer reports it.',
+          'OmniBid, my proposal-checking tool, scored 96.4% on a 28-case eval and 80% on a harder 125-case eval. I publish both because the second is the honest one; expanding the set exposed the weak spots. That is the point: evals tell you the truth before customers do. Ask any builder what eval set you will own at handover.',
+        ],
+        bullets: [
+          'Check 9 — A real eval set: 25–50 cases from real inputs, including junk, duplicates, missing data, and injection attempts, each with the expected outcome.',
+          'Check 10 — A pass bar: evals run on every prompt or model change; a score drop blocks release until a person accepts it.',
+        ],
+      },
+      {
+        id: 'cost-latency-privacy',
+        heading: 'Cost, Latency, and Privacy Caps',
+        paragraphs: [
+          'Caps make the model bill a known quantity. Same discipline for data: decide what leaves your system — “the AI needed it” is not a privacy policy.',
+        ],
+        bullets: [
+          'Check 11 — Cost caps: per-request and per-user limits on tokens, tool calls, and retries, with a hard stop and an alert. Retries get a small fixed budget, never an open loop.',
+          'Check 12 — Timeouts and fallback: every model call has a timeout and a fallback — cached answer, smaller model, template, or a polite “try again” — so a slow provider never hangs your product.',
+          'Check 13 — Data minimisation: send only fields the task needs, strip personal data where you can, confirm the provider’s training and retention settings in writing, and set your own retention and deletion rules.',
+        ],
+      },
+      {
+        id: 'logging-rollback-founder-questions',
+        heading: 'Logging, Rollback, and Questions to Ask Your Builder',
+        paragraphs: [
+          'Something will still go wrong; plan for that day. For any AI decision, know what went in, which prompt/model version produced it, which checks passed, and who approved it.',
+        ],
+        bullets: [
+          'Check 14 — Decision logs: input reference, prompt and model version, output, check results, and approver for every AI action, personal data redacted or access-controlled.',
+          'Check 15 — Kill switch and rollback: a feature flag to disable the AI path instantly, plus versioned prompts and models to revert to the last known-good setup in minutes.',
+          'Ask: “Show me a workflow you shipped where a human approves the AI output.”',
+          'Ask: “What eval set do I own at handover, and what does it score today?”',
+          'Ask: “What is the worst-case monthly model bill, and what stops it going higher?”',
+          'Ask: “If the AI sends something wrong at 2 a.m., how do we see it, undo it, and switch it off?”',
+        ],
+      },
+      {
+        id: 'start-with-one-workflow',
+        heading: 'Start With One Workflow, Checks Included',
+        paragraphs: [
+          'Size the checks to the risk: an internal drafting tool needs less than an agent emailing customers about money. Never skip deciding what the AI may do alone, what code verifies, and what a human approves.',
+          'That is how I run a Safe AI Pilot at GM Labs: one workflow, 7 days, fixed scope, USD 750–1,500, checks built in rather than promised for later. The free Safe AI Launch Checklist below is the same gate in a form you can run yourself, whether we work together or not.',
+        ],
+        links: [
+          { label: 'Free Safe AI Launch Checklist', href: 'https://agency.ghulam-mustafa.com/checklist' },
+          { label: 'GM Labs Safe AI Pilot — one workflow in 7 days', href: 'https://agency.ghulam-mustafa.com' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What are LLM guardrails, in plain English?',
+        answer:
+          'Checks in your own code around the model: validate what goes in and out, limit what the AI may do, and route risky or uncertain cases to a human. A careful prompt helps; guardrails hold when the model ignores it.',
+      },
+      {
+        question: 'Do I need all 15 checks for a small AI feature?',
+        answer:
+          'You need all fifteen questions answered, not all fifteen built at full depth. An internal drafting tool can start light; anything touching customers, money, or records needs the full gate.',
+      },
+      {
+        question: 'How long do guardrails add to a build?',
+        answer:
+          'Roughly 15–30% on top of the core AI workflow for input and output checks, an approval queue, and a first eval set — far cheaper than refunds, support tickets, and rebuilding trust after a public mistake.',
+      },
+      {
+        question: 'Is a good system prompt enough to stop prompt injection?',
+        answer:
+          'No. Prompts are guidance, not enforcement. Treat user text and retrieved content as untrusted data, screen inputs in code, keep permissions outside the model, and validate outputs before anything executes.',
+      },
+      {
+        question: 'Can you check an AI feature we already launched?',
+        answer:
+          'Yes — a common starting point. A Safe AI Pilot takes one workflow over 7 days, USD 750–1,500 fixed scope: I map what the AI may do alone, add missing checks and evals, and leave you the scores. Book 15 minutes at https://cal.com/ghulam-mustafa-ecxxcu/15min to see if it fits.',
+      },
+    ],
+  },
+  {
     slug: 'how-much-does-it-cost-to-build-an-ai-saas',
     title: 'How Much Does It Cost to Build an AI SaaS in 2026?',
     subtitle:
