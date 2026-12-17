@@ -2,6 +2,145 @@ import type { BlogPost } from '@/types/blog'
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'offline-first-database-react-native-sqlite-watermelondb-realm',
+    title: 'Offline-First Database for React Native: SQLite vs WatermelonDB vs Realm',
+    subtitle:
+      'My pick by use case, after an offline-first ledger used by 100K+ people — and the sync rules that matter more than the logo.',
+    description:
+      'SQLite vs WatermelonDB vs Realm for offline-first React Native: data model, sync, Expo support, and maintenance risk, with a clear recommendation by use case.',
+    pillar: 'Mobile & Cloud',
+    publishedAt: '2026-12-28',
+    updatedAt: '2026-12-28',
+    readingTime: '7 min read',
+    tags: ['React Native', 'Offline-First', 'SQLite', 'WatermelonDB', 'Realm', 'Mobile Sync'],
+    relatedProjectSlug: 'udhaar-book',
+    relatedServiceSlug: 'react-native-development',
+    relatedPostSlugs: [
+      'offline-first-react-native-hermes-100k-users',
+      'how-much-does-it-cost-to-build-an-ai-saas',
+    ],
+    invariant: 'The local database is the product; sync is a queue with rules, not a magic switch.',
+    tldr: [
+      'For most new offline-first React Native apps, start with plain SQLite — expo-sqlite on Expo, op-sqlite when you need its extra speed — plus a small sync queue you fully understand. Boring, portable, still there in ten years.',
+      'Choose WatermelonDB for many related records and long lists that must stay fast, when you want reactive queries and a ready pull/push sync protocol. You still build the server side yourself.',
+      'Do not start a new app on Realm for sync. MongoDB deprecated the Atlas Device SDKs in September 2024 and ended Atlas Device Sync on 30 September 2025; the on-device database continues open source (checked December 2026).',
+    ],
+    architectureFlow: {
+      title: 'Offline-First Write Path I Trust',
+      steps: [
+        { label: '1. Write local first', detail: 'Save to SQLite and update the screen immediately, online or not' },
+        { label: '2. Queue the change', detail: 'Record an outbox entry with a unique ID for every change' },
+        { label: '3. Push when online', detail: 'Send queued changes; the server accepts each ID only once' },
+        { label: '4. Pull and reconcile', detail: 'Fetch server changes and apply the conflict rules you chose' },
+      ],
+    },
+    comparisonTable: {
+      caption: 'SQLite vs WatermelonDB vs Realm for Offline-First React Native',
+      headers: ['Area', 'SQLite (expo-sqlite / op-sqlite)', 'WatermelonDB', 'Realm'],
+      rows: [
+        ['Data model', 'Relational tables and SQL you write yourself', 'Relational tables under models, built on SQLite', 'Object model with its own query language'],
+        ['Sync', 'None — you build queue, push, pull, conflicts', 'Pull/push protocol built in; server is yours', 'Atlas Device Sync ended 30 Sep 2025'],
+        ['Performance approach', 'Your indexes and queries; op-sqlite is faster', 'Lazy loading, observable queries for long lists', 'Fast object reads; live objects update UI'],
+        ['Expo compatibility', 'expo-sqlite fits Expo; op-sqlite needs dev build', 'Native module — dev build, not Expo Go', 'Native module — dev build; check maintenance'],
+        ['Licensing / maintenance risk', 'SQLite is public domain and everywhere; lowest risk', 'Open source, smaller team — pin versions and test upgrades', 'On-device DB continues open source; hosted sync is gone'],
+        ['Best for', 'Ledgers, forms, field apps, exact data', 'Large related datasets, reactive lists', 'Existing Realm apps only'],
+      ],
+    },
+    sections: [
+      {
+        id: 'my-recommendation-by-use-case',
+        heading: 'My Recommendation, by Use Case',
+        paragraphs: [
+          'I am Ghulam Mustafa, a senior full-stack and mobile engineer with 5+ years of experience, previously at Udhaar Book and Lumida Wealth, now running GM Labs. At Udhaar Book I worked on an offline-first ledger used by 100K+ people, many on low-end Android phones with patchy connections. Honesty note: SQLite with an offline-first design and Hermes is what I know from production. WatermelonDB, Realm, MMKV, expo-sqlite and op-sqlite are comparison options here, not tools I claim to have shipped in every case.',
+          'If a wrong number costs money — ledger, point-of-sale, field forms — start with plain SQLite: your tables, indexes and queries, nothing hiding between you and your data. If you hold tens of thousands of related records and screens must react the moment data changes, WatermelonDB earns its learning curve. Starting fresh in late 2026, Realm is the one I would cross off first.',
+        ],
+        bullets: [
+          'Money, records, audits: plain SQLite, your own sync queue, server as final judge.',
+          'Big related datasets, reactive lists: WatermelonDB, with your own sync server.',
+          'Settings, tokens, small flags: MMKV — but note MMKV is key-value storage, not a database. No tables, no queries, no relations.',
+          'New app in 2026: avoid building your sync plan on Realm and Atlas Device Sync.',
+        ],
+        links: [
+          { label: 'React Native development — offline-first apps', href: '/services/react-native-development' },
+        ],
+      },
+      {
+        id: 'the-three-options-honestly',
+        heading: 'The Three Options, Honestly',
+        paragraphs: [
+          'SQLite is a small, proven database engine on the phone; in React Native you reach it through a driver. expo-sqlite fits Expo naturally and offers synchronous APIs that make local reads feel instant. op-sqlite is the faster native driver, with extras such as SQLCipher encryption, at the cost of leaving Expo Go behind. Either way the model is yours — tables, foreign keys, indexes — and so are sync, migrations and conflict handling.',
+          'WatermelonDB sits on SQLite and adds models, observable queries that re-render lists when data changes, lazy loading, and a sync protocol: pull changes since a timestamp, push your own back. It does not give you a server — pull/push endpoints, permissions and conflict rules are still yours. It is a native module, so plan on an Expo development build, not Expo Go, and check Expo SDK, React Native and WatermelonDB versions fit before you commit.',
+          'Realm was the easy answer for years: an object database with live-updating objects and hosted sync via MongoDB Atlas Device Sync. That hosted half is gone — deprecated September 2024, end-of-life 30 September 2025, sync removed; the on-device database continues open source (MongoDB docs, checked December 2026). A new Realm app today adopts an object database whose main advantage no longer exists. Existing apps can run locally, but budget a migration path.',
+        ],
+      },
+      {
+        id: 'sync-and-conflicts-the-real-work',
+        heading: 'Sync and Conflicts: The Real Work',
+        paragraphs: [
+          'The database is the easy part. Sync is a set of decisions: the same record changed on two phones, a push that succeeded but whose reply was lost, an edit to a record the server already locked. No library decides these for you. The common default, last-write-wins, quietly deletes data: a shopkeeper edits a balance offline at 9am, staff edit the same customer at 9:05, and one edit vanishes without a word. Fine for a draft note; not for money.',
+          'The pattern I trust is an outbox queue with server authority. Each change writes to SQLite first, with a queue entry carrying a device-generated unique ID. When the network returns, the app pushes entries in order; the server stores each ID and ignores repeats, so a retry can never double-apply a payment — idempotency, non-negotiable for anything financial. The server accepts, rejects or adjusts; the phone pulls the result. Conflicts become events you can log or show, not silent overwrites.',
+        ],
+        bullets: [
+          'Write local first, always. The screen never waits for the network.',
+          'Give every change a device-generated unique ID; the server accepts each ID once.',
+          'Treat the server as the final judge for money, stock and permissions.',
+          'Use last-write-wins only for data where losing an edit is harmless, like a draft note.',
+          'Keep a visible sync state in the app: pending, synced, failed — users trust what they can see.',
+        ],
+      },
+      {
+        id: 'what-udhaar-book-taught-me',
+        heading: 'What Udhaar Book Taught Me',
+        paragraphs: [
+          'Udhaar Book is a digital ledger for small shops; its users could not afford a spinner. A shopkeeper records a sale while the customer stands there — if the app waits for a network that is not coming, the sale goes back to paper. So SQLite on the device was what the screen read from, entries saved locally at once, and sync ran in the background. Hermes helped startup and memory on the low-end phones users actually owned.',
+          'The lessons were about restraint. Keep the schema simple enough to migrate safely — you cannot reach into a user phone to fix a bad migration. Index what your lists sort and filter by. Test on a cheap Android phone with the network off. Design failure screens first: if sync fails for three days and the user sees nothing, they will assume their data is gone, even while it sits safely in SQLite.',
+        ],
+        links: [
+          { label: 'Offline-first React Native with Hermes at 100K+ users', href: '/blog/offline-first-react-native-hermes-100k-users' },
+        ],
+      },
+      {
+        id: 'how-to-choose-and-what-i-would-build',
+        heading: 'How to Choose, and What I Would Build',
+        paragraphs: [
+          'Ask three questions. How exact must the data be? Money and stock point to SQLite and server authority. How much related data lives on-device, and how reactive must lists be? That is where WatermelonDB pays off. What if maintenance stops? SQLite will outlive us all; smaller projects need pinned versions and upgrade tests; deprecated hosted sync needs an exit plan.',
+          'Building an offline-first app and want sync rules designed before they become support tickets? That is my work at GM Labs. Start below, or bring your current setup and I will say plainly whether to keep it or migrate.',
+        ],
+        links: [
+          { label: 'React Native development services', href: '/services/react-native-development' },
+          { label: 'GM Labs — work with me', href: 'https://agency.ghulam-mustafa.com' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the best offline-first database for React Native in 2026?',
+        answer:
+          'For most apps, plain SQLite via expo-sqlite or op-sqlite, plus your own sync queue. Pick WatermelonDB for large related datasets with reactive queries. Avoid new Realm builds for sync — Atlas Device Sync ended 30 September 2025.',
+      },
+      {
+        question: 'Is MMKV a database I can use instead of SQLite?',
+        answer:
+          'No. MMKV is fast key-value storage — good for settings, tokens and small flags. It has no tables, relations or queries, so it cannot replace SQLite or WatermelonDB for app data. Many apps use MMKV alongside a real database, each for its own job.',
+      },
+      {
+        question: 'Does WatermelonDB sync to my backend automatically?',
+        answer:
+          'Partly. It tracks local changes and speaks a pull/push protocol, but you build the server: return changes, accept pushes, enforce permissions, resolve conflicts. That backend work decides sync quality.',
+      },
+      {
+        question: 'Can I use WatermelonDB or Realm with Expo?',
+        answer:
+          'Yes, but not in Expo Go. Both are native modules, so you need an Expo development build, and you should verify that your Expo SDK, React Native and library versions are compatible before committing. expo-sqlite is the option that fits the standard Expo flow most smoothly.',
+      },
+      {
+        question: 'What happened to Realm and Atlas Device Sync?',
+        answer:
+          'MongoDB deprecated the Atlas Device SDKs in September 2024; end-of-life was 30 September 2025 and Device Sync was removed. The on-device database continues open source (checked December 2026). New apps should not plan on managed Realm sync.',
+      },
+    ],
+  },
+  {
     slug: 'how-much-does-it-cost-to-build-an-ai-saas',
     title: 'How Much Does It Cost to Build an AI SaaS in 2026?',
     subtitle:
