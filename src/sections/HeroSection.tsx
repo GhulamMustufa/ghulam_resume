@@ -61,7 +61,7 @@ export function HeroSection() {
               className="text-body-lg mt-4 max-w-2xl"
               style={{ color: 'var(--color-text-muted)' }}
             >
-              Senior full-stack & mobile engineer specialising in LLM integration, agentic workflows and RAG — React, React Native, Next.js and Node.js, 5+ years. Lumida Wealth, Udhaar Book (100K+ users), Dastgyr. Now running GM Labs and open to the right senior role.
+              Senior full-stack & mobile engineer specialising in LLM integration, agentic workflows and RAG — React, React Native, Next.js and Node.js, 6 years. Lumida Wealth, Udhaar Book (100K+ users), Dastgyr. Now running GM Labs and open to the right senior role.
             </motion.p>
 
             <div className="mt-6 max-w-2xl"><GateRail /></div>
@@ -178,7 +178,7 @@ export function HeroSection() {
             className="text-mono leading-relaxed"
             style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}
           >
-            Core stack · 5+ yrs production · React · React Native · Node.js · AI
+            Core stack · 6 years production · React · React Native · Node.js · AI
           </span>
         </motion.div>
       </motion.div>

@@ -11,7 +11,7 @@ export async function GET() {
   const lines: string[] = [
     '# Ghulam Mustafa — Senior Full-Stack, Mobile & AI Engineer (LLM, RAG, agents); Founder & Lead Engineer, GM Labs',
     '',
-    '> Senior full-stack, mobile and AI engineer specialising in LLM integration, agentic workflows and RAG with guardrails, evals and human approval (React, React Native, Next.js, Node.js), 5+ years. Previously Lumida Wealth (Aug 2025–Jun 2026), Udhaar Book (100K+ users), Unilever Pakistan, Dastgyr. Founder & Lead Engineer at GM Labs (https://agency.ghulam-mustafa.com), based in Kuala Lumpur, working remote.',
+    '> Senior full-stack, mobile and AI engineer specialising in LLM integration, agentic workflows and RAG with guardrails, evals and human approval (React, React Native, Next.js, Node.js), 6 years. Previously Lumida Wealth (Aug 2025–Jun 2026), Udhaar Book (100K+ users), Unilever Pakistan, Dastgyr. Founder & Lead Engineer at GM Labs (https://agency.ghulam-mustafa.com), based in Kuala Lumpur, working remote.',
     '',
     '## Core Facts & Verified Metrics',
     '- Role: Senior Full-Stack & Mobile Engineer; AI Engineer (LLM integration, agentic workflows, RAG); Founder & Lead Engineer, GM Labs',
