@@ -24,7 +24,7 @@ export function IntroVideoSection() {
             onPlay={() => track('Play Intro Video')}
           >
             <source src="/intro_video.mp4" type="video/mp4" />
-            <track kind="captions" src="/intro-captions.vtt" srcLang="en" label="English" default />
+            <track kind="captions" src="/intro-captions.vtt" srcLang="en" label="English" />
             Your browser does not support the video tag.
           </video>
         </div>
