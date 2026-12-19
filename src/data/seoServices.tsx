@@ -29,7 +29,7 @@ export const serviceHubs: Service[] = [
     icon: Smartphone,
     metricDrivenHeader: 'Shipped mobile apps for 100K+ users',
     intro:
-      'I am Ghulam Mustafa, a senior React Native engineer with 5+ years shipping production iOS and Android apps from one TypeScript codebase. Most of my mobile work was for users on cheap phones and weak networks, so offline sync and startup time are where I start. Udhaar Book runs at 100K+ users that way; Lumida Wealth shipped 6+ sprints with zero rollbacks. If you need a freelance React Native developer or a performance fix, here is how I work and what it costs to start.',
+      'I am Ghulam Mustafa, a senior React Native engineer with 6 years shipping production iOS and Android apps from one TypeScript codebase. Most of my mobile work was for users on cheap phones and weak networks, so offline sync and startup time are where I start. Udhaar Book runs at 100K+ users that way; Lumida Wealth shipped 6+ sprints with zero rollbacks. If you need a freelance React Native developer or a performance fix, here is how I work and what it costs to start.',
     proof: [
       { value: '100K+ users', label: 'Udhaar Book mobile app' },
       { value: '0 rollbacks', label: '6+ consecutive sprints, Lumida Wealth' },
@@ -135,11 +135,11 @@ export const serviceHubs: Service[] = [
     icon: Layers,
     metricDrivenHeader: 'Idea to production SaaS, one senior engineer',
     intro:
-      'One senior engineer, idea to production: Next.js frontend, Node/NestJS API, PostgreSQL, auth, Stripe, deployment. No handoffs, no agency telephone game. My honest advice is usually to cut the first version in half. My own product Borderless AI is live in production, and I have shipped inside fintech, retail and logistics teams for 5+ years. If you are a founder who needs a startup MVP developer or a B2B SaaS developer for hire, start with a fixed-scope first slice.',
+      'One senior engineer, idea to production: Next.js frontend, Node/NestJS API, PostgreSQL, auth, Stripe, deployment. No handoffs, no agency telephone game. My honest advice is usually to cut the first version in half. My own product Borderless AI is live in production, and I have shipped inside fintech, retail and logistics teams for 6 years. If you are a founder who needs a startup MVP developer or a B2B SaaS developer for hire, start with a fixed-scope first slice.',
     proof: [
       { value: 'Live SaaS', label: 'Borderless AI in production' },
       { value: '100K+ users', label: 'Largest product served' },
-      { value: '5+ years', label: 'Fintech, retail, logistics, WealthTech' },
+      { value: '6 years', label: 'Fintech, retail, logistics, WealthTech' },
     ],
     capabilities: [
       'MVP scoping: smallest sellable slice, fixed price, weekly demos',
@@ -271,14 +271,14 @@ export const serviceHubs: Service[] = [
     slug: 'hire-senior-software-engineer',
     title: 'Hire a Senior Software Engineer — Remote, Full-Stack & Mobile',
     description:
-      'Hire a remote senior software engineer (5+ years, React/Next.js/React Native/Node, practical AI integration). Previously Lumida Wealth & Udhaar Book; now building through GM Labs, open to senior roles and selective pilots.',
+      'Hire a remote senior software engineer (6 years, React/Next.js/React Native/Node, practical AI integration). Previously Lumida Wealth & Udhaar Book; now building through GM Labs, open to senior roles and selective pilots.',
     tags: ['Senior Software Engineer', 'Remote', 'Full-Stack', 'React Native', 'Next.js', 'Node.js', 'AI Integration'],
     icon: Code,
     metricDrivenHeader: 'Senior engineer, founder-led, direct access',
     intro:
-      'I am Ghulam Mustafa, senior full-stack and mobile engineer, 5+ years: Lumida Wealth, Udhaar Book at 100K+ users, Unilever, Dastgyr. I now run GM Labs and take selective AI pilots while exploring my next senior full-time role. Whether you are hiring a remote senior engineer, a freelance software architect, or a fractional technical lead, you work directly with me.',
+      'I am Ghulam Mustafa, senior full-stack and mobile engineer, 6 years: Lumida Wealth, Udhaar Book at 100K+ users, Unilever, Dastgyr. I now run GM Labs and take selective AI pilots while exploring my next senior full-time role. Whether you are hiring a remote senior engineer, a freelance software architect, or a fractional technical lead, you work directly with me.',
     proof: [
-      { value: '5+ years', label: 'Production web, mobile & AI' },
+      { value: '6 years', label: 'Production web, mobile & AI' },
       { value: '100K+ users', label: 'Largest product served' },
       { value: '0 rollbacks', label: '6+ sprints at Lumida Wealth' },
     ],
@@ -324,7 +324,7 @@ const variantBody: Record<string, string> = {
   'fintech-saas-architecture':
     'This is covered by the fintech architecture practice above: ledger invariants, tenant isolation, idempotent Stripe flows and audit trails, proven at 100K+ users with 0-rollback releases.',
   'hire-senior-software-engineer':
-    'This is covered by the senior-engineer profile above: 5+ years across WealthTech, fintech, retail and logistics, direct communication, and a fixed-scope first step so fit is proven before commitment.',
+    'This is covered by the senior-engineer profile above: 6 years across WealthTech, fintech, retail and logistics, direct communication, and a fixed-scope first step so fit is proven before commitment.',
 }
 
 export function variantSectionsFor(hubSlug: string): VariantSection[] {

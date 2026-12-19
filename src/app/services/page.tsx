@@ -23,7 +23,7 @@ export default function ServicesIndexPage() {
         Services
       </h1>
       <p className="text-lg mb-12 max-w-2xl" style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8 }}>
-        I am Ghulam Mustafa, a senior full-stack and mobile engineer (5+ years, 100K+ users served,
+        I am Ghulam Mustafa, a senior full-stack and mobile engineer (6 years, 100K+ users served,
         0-rollback releases) building through GM Labs. Eight deep service areas — pick the one that
         matches your problem, or start with the Safe AI Pilot: one workflow in 7 days, fixed scope,
         USD 750–1,500.

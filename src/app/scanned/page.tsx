@@ -107,7 +107,7 @@ END:VCARD`
           Senior Full-Stack & AI Systems Engineer
         </p>
         <p className="text-xs sm:text-sm text-[var(--color-text-muted)] max-w-md mx-auto mt-2 leading-relaxed">
-          5+ years shipping mobile apps (100K+ users), backends and AI features with checks and human approval.
+          6 years shipping mobile apps (100K+ users), backends and AI features with checks and human approval.
         </p>
 
         {/* 1-Tap Save Contact Button */}
