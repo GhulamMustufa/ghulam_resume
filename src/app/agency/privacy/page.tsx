@@ -135,6 +135,22 @@ export default function AgencyPrivacyPage() {
           </p>
         </section>
 
+        {/* TicketShield Plus */}
+        <section className="space-y-3">
+          <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">TicketShield Plus for Jira</h2>
+          <p>
+            TicketShield Plus checks a Jira ticket before work starts. Only when a person presses
+            Check ticket, it reads that ticket title, description, assignee name, and due date,
+            using app permissions granted at install.
+          </p>
+          <p>
+            The app stores nothing and has no database. It keeps no copy of tickets. If a secret
+            is found, the app says a secret was found. It never shows, posts, or stores the secret
+            value. Nothing is posted until a person presses Approve and post. Ticket data is not
+            sold and is not sent to advertisers. The check runs on Atlassian Forge.
+          </p>
+        </section>
+
         {/* Section 8 */}
         <section className="space-y-3">
           <h2 className="text-lg font-bold text-[var(--color-text-main)] tracking-tight">8. Contact &amp; Privacy Officer</h2>
