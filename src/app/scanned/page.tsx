@@ -66,10 +66,10 @@ END:VCARD`
     {
       title: 'Borderless AI 🌍',
       category: 'Global Immigration Advisory',
-      desc: '1,454 visa pathways modelled across 70+ countries; live checker covers 14 regions. Points by code, answers from official docs.',
+      desc: '1,454 visa pathways modelled across 70+ countries; live checker covers 16 countries. Points by code, answers from official docs.',
       liveUrl: 'https://borderless.ghulam-mustafa.com',
       githubUrl: 'https://github.com/GhulamMustufa/ai-visa-advisor',
-      badge: '14 Live Regions · 70+ Countries Modeled',
+      badge: '16 Live Countries · 70+ Countries Modeled',
     },
   ]
 

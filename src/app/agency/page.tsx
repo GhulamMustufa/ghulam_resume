@@ -429,7 +429,7 @@ export default function AgencyHomePage() {
                   <p className="text-xs font-bold text-[var(--color-text-main)] group-hover:text-[var(--color-accent-text)] flex items-center justify-between">
                     Borderless AI 🌍 <ExternalLink size={12} />
                   </p>
-                  <p className="text-xs text-[var(--color-text-muted)] mt-0.5">1,454 Pathways Modeled · Live: 14 Regions</p>
+                  <p className="text-xs text-[var(--color-text-muted)] mt-0.5">1,454 Pathways Modeled · Live: 16 Countries</p>
                 </a>
               </div>
             </div>
