@@ -172,7 +172,7 @@ export const serviceHubs: Service[] = [
     intro:
       'I add AI features to real products without the hallucination roulette: search over your data (RAG with pgvector), code checks before and after the model, evals in CI, human approval where stakes are high. The model is the easy part; the checks are the product. Borderless AI (live RAG SaaS) and OmniBid (eval-gated claim checking: 96.4% on 28 cases, 80% on a harder 125-case suite) are my public proof. Hire me as a freelance AI engineer, OpenAI API developer, RAG developer or LLM integration consultant — usually starting with the 7-day Safe AI Pilot.',
     proof: [
-      { value: 'Live RAG SaaS', label: 'Borderless AI, 14-region checker' },
+      { value: 'Live RAG SaaS', label: 'Borderless AI, 16-country checker' },
       { value: '125-case evals', label: 'OmniBid benchmark suite in CI' },
       { value: '7-day pilot', label: 'USD 750–1,500 fixed scope' },
     ],

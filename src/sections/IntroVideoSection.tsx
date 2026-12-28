@@ -34,7 +34,7 @@ export function IntroVideoSection() {
           </summary>
           <p className="mt-2 text-xs leading-relaxed text-[var(--color-text-muted)]">
             Hi, I am Ghulam Mustafa, a senior software engineer focused on AI, full-stack development and
-            product engineering. Over the past five years, I have worked in web and mobile applications, SaaS
+            product engineering. Over the past 6 years, I have worked in web and mobile applications, SaaS
             products, APIs and AI-powered solutions. What I enjoy most is taking an idea or a complex problem
             and turning it into something that people can actually use, from prototype to production-ready
             product. These days, I am combining software engineering with AI to build more efficient and

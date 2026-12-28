@@ -195,15 +195,15 @@ export const projects: Project[] = [
     ),
     result: (
       <div className="flex flex-col gap-4">
-        <p>Modeled 1,454 distinct visa pathways across 70+ countries into a unified mathematical scoring engine; the live checker covers 14 regions.</p>
-        <p>It is live as a real product: Stripe payments, Clerk auth, Next.js. The checker covers 14 regions today.</p>
+        <p>Modeled 1,454 distinct visa pathways across 70+ countries into a unified mathematical scoring engine; the live checker covers 16 countries.</p>
+        <p>It is live as a real product: Clerk auth, Next.js. The checker covers 16 countries today.</p>
       </div>
     ),
     shortProblem: "Immigration rules are overly complex, constantly changing, and finding qualified visa pathways often requires expensive legal consultation.",
     shortSolution: "Next.js product: eligibility points from code, answers from pgvector search over official documents.",
-    shortResult: "1,454 visa pathways modeled across 70+ countries; live checker covers 14 regions.",
-    metrics: ['1,454 Pathways Modeled', '70+ Countries Modeled', 'Live Checker: 14 Regions', 'Rules in code + RAG'],
-    stack: ['Next.js 14', 'Neon (pgvector)', 'Clerk', 'Stripe', 'OpenAI'],
+    shortResult: "1,454 visa pathways modeled across 70+ countries; live checker covers 16 countries.",
+    metrics: ['1,454 Pathways Modeled', '70+ Countries Modeled', 'Live Checker: 16 Countries', 'Rules in code + RAG'],
+    stack: ['Next.js 14', 'Neon (pgvector)', 'Clerk', 'OpenAI'],
     url: 'https://borderless.ghulam-mustafa.com',
     image: '/projects/borderless.jpg',
   },

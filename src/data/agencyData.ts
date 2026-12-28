@@ -305,7 +305,7 @@ export const agencyAccelerators: AgencyAccelerator[] = [
     id: 'multimodal-ops-rag',
     eyebrow: 'FROM BORDERLESS AI (LIVE)',
     title: 'RAG Over Official Documents',
-    proofMetric: '1,454 Pathways Modeled · Live Checker: 14 Regions · 28/28 Tests',
+    proofMetric: '1,454 Pathways Modeled · Live Checker: 16 Countries · 28/28 Tests',
     description:
       'Borderless AI is live: pgvector search over official government documents, points calculated by plain rules in code, and answers that cite their source. The same shape works for policy, support and compliance docs.',
     capabilities: [
